@@ -1,0 +1,4884 @@
+[
+  {
+    "id": "d01",
+    "title": "En kaffe, takk",
+    "titleEn": "A coffee, please",
+    "level": "A0",
+    "situation": "You order at a café in Oslo.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Barista",
+        "no": "Hei! Hva skal det være?",
+        "en": "Hi! What can I get you?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Hei! En kaffe, takk.",
+        "en": "Hi! A coffee, please."
+      },
+      {
+        "s": "A",
+        "name": "Barista",
+        "no": "Vanlig kaffe eller en latte?",
+        "en": "Regular coffee or a latte?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "En latte, takk.",
+        "en": "A latte, please."
+      },
+      {
+        "s": "A",
+        "name": "Barista",
+        "no": "Skal du ha den her eller ta med?",
+        "en": "For here or to take away?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ta med, takk.",
+        "en": "To take away, please."
+      },
+      {
+        "s": "A",
+        "name": "Barista",
+        "no": "Det blir femtifem kroner.",
+        "en": "That'll be fifty-five kroner."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Kan jeg betale med kort?",
+        "en": "Can I pay by card?"
+      },
+      {
+        "s": "A",
+        "name": "Barista",
+        "no": "Ja da. Værsågod!",
+        "en": "Sure. Here you go!"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Tusen takk!",
+        "en": "Thanks a lot!"
+      },
+      {
+        "s": "A",
+        "name": "Barista",
+        "no": "Ha en fin dag!",
+        "en": "Have a nice day!"
+      }
+    ],
+    "notes": [
+      "Hva skal det være? = the standard 'what would you like?' at a counter.",
+      "Ta med = takeaway. Spise her = eat in.",
+      "Ja da = a friendly, relaxed 'yes, sure'.",
+      "Norway is almost cashless. Card or phone payment works nearly everywhere."
+    ],
+    "glossary": [
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "hva",
+        "base": "hva",
+        "en": "what"
+      },
+      {
+        "w": "skal",
+        "base": "skulle",
+        "en": "shall (Hva skal det være? = What would you like?)"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it"
+      },
+      {
+        "w": "være",
+        "base": "være",
+        "en": "be (være med = join in)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a"
+      },
+      {
+        "w": "kaffe",
+        "base": "kaffe",
+        "en": "coffee"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks, please"
+      },
+      {
+        "w": "vanlig",
+        "base": "vanlig",
+        "en": "regular, normal"
+      },
+      {
+        "w": "eller",
+        "base": "eller",
+        "en": "or"
+      },
+      {
+        "w": "latte",
+        "base": "latte",
+        "en": "latte"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "ha",
+        "base": "ha",
+        "en": "have"
+      },
+      {
+        "w": "den",
+        "base": "den",
+        "en": "it"
+      },
+      {
+        "w": "her",
+        "base": "her",
+        "en": "here"
+      },
+      {
+        "w": "ta",
+        "base": "ta",
+        "en": "take (ta med = take away)"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with / along (ta med = take away)"
+      },
+      {
+        "w": "blir",
+        "base": "bli",
+        "en": "will be, comes to"
+      },
+      {
+        "w": "femtifem",
+        "base": "femtifem",
+        "en": "fifty-five"
+      },
+      {
+        "w": "kroner",
+        "base": "krone",
+        "en": "kroner (Norwegian money)"
+      },
+      {
+        "w": "kan",
+        "base": "kunne",
+        "en": "can"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "betale",
+        "base": "betale",
+        "en": "pay"
+      },
+      {
+        "w": "kort",
+        "base": "kort",
+        "en": "card"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "(friendly particle: ja da = sure)"
+      },
+      {
+        "w": "værsågod",
+        "base": "værsågod",
+        "en": "here you go"
+      },
+      {
+        "w": "tusen",
+        "base": "tusen",
+        "en": "thousand (tusen takk = thanks a lot)"
+      },
+      {
+        "w": "fin",
+        "base": "fin",
+        "en": "nice, fine"
+      },
+      {
+        "w": "dag",
+        "base": "dag",
+        "en": "day (i dag = today)"
+      }
+    ]
+  },
+  {
+    "id": "d02",
+    "title": "Den nye naboen",
+    "titleEn": "The new neighbour",
+    "level": "A0",
+    "situation": "You meet your neighbour in the stairwell.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Kari",
+        "no": "Hei! Er du den nye naboen?",
+        "en": "Hi! Are you the new neighbour?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ja, hei! Jeg bor i tredje etasje.",
+        "en": "Yes, hi! I live on the third floor."
+      },
+      {
+        "s": "A",
+        "name": "Kari",
+        "no": "Så hyggelig! Jeg heter Kari. Velkommen!",
+        "en": "How nice! My name is Kari. Welcome!"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Takk! Hyggelig å hilse på deg.",
+        "en": "Thanks! Nice to meet you."
+      },
+      {
+        "s": "A",
+        "name": "Kari",
+        "no": "Hvor kommer du fra?",
+        "en": "Where are you from?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Fra Ukraina. Og du?",
+        "en": "From Ukraine. And you?"
+      },
+      {
+        "s": "A",
+        "name": "Kari",
+        "no": "Jeg er fra Bergen, men jeg har bodd her i ti år.",
+        "en": "I'm from Bergen, but I've lived here for ten years."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Så fint.",
+        "en": "How nice."
+      },
+      {
+        "s": "A",
+        "name": "Kari",
+        "no": "Bare si fra hvis du trenger noe.",
+        "en": "Just let me know if you need anything."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Tusen takk, det er snilt av deg.",
+        "en": "Thank you so much, that's kind of you."
+      },
+      {
+        "s": "A",
+        "name": "Kari",
+        "no": "Ha det bra!",
+        "en": "Bye, take care!"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ha det!",
+        "en": "Bye!"
+      }
+    ],
+    "notes": [
+      "Hyggelig å hilse på deg = nice to meet you (lit. 'nice to greet you').",
+      "Bare si fra = just let me know. Norwegians say this often, but rarely expect you to ask.",
+      "Ha det bra is a warm goodbye; ha det is the short everyday version.",
+      "Small talk between neighbours is short in Norway. That's normal, not cold."
+    ],
+    "glossary": [
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "den",
+        "base": "den",
+        "en": "the (before adjective)"
+      },
+      {
+        "w": "nye",
+        "base": "ny",
+        "en": "new"
+      },
+      {
+        "w": "naboen",
+        "base": "nabo",
+        "en": "the neighbour"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "bor",
+        "base": "bo",
+        "en": "live"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "on / for (i tredje etasje = on the third floor; i ti år = for ten years)"
+      },
+      {
+        "w": "tredje",
+        "base": "tredje",
+        "en": "third"
+      },
+      {
+        "w": "etasje",
+        "base": "etasje",
+        "en": "floor, storey"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "how, so (så hyggelig = how nice)"
+      },
+      {
+        "w": "hyggelig",
+        "base": "hyggelig",
+        "en": "nice, pleasant, friendly"
+      },
+      {
+        "w": "heter",
+        "base": "hete",
+        "en": "am called, is called"
+      },
+      {
+        "w": "kari",
+        "base": "Kari",
+        "en": "Kari (name)"
+      },
+      {
+        "w": "velkommen",
+        "base": "velkommen",
+        "en": "welcome"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks, please"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "hilse",
+        "base": "hilse",
+        "en": "greet (hilse på = meet, say hello to)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on (hilse på = greet)"
+      },
+      {
+        "w": "deg",
+        "base": "deg",
+        "en": "you"
+      },
+      {
+        "w": "hvor",
+        "base": "hvor",
+        "en": "where / how (hvor lenge = how long)"
+      },
+      {
+        "w": "kommer",
+        "base": "komme",
+        "en": "come(s)"
+      },
+      {
+        "w": "fra",
+        "base": "fra",
+        "en": "from / (si fra = let know)"
+      },
+      {
+        "w": "ukraina",
+        "base": "Ukraina",
+        "en": "Ukraine"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "bergen",
+        "base": "Bergen",
+        "en": "Bergen (city)"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "have"
+      },
+      {
+        "w": "bodd",
+        "base": "bo",
+        "en": "lived"
+      },
+      {
+        "w": "her",
+        "base": "her",
+        "en": "here"
+      },
+      {
+        "w": "ti",
+        "base": "ti",
+        "en": "ten"
+      },
+      {
+        "w": "år",
+        "base": "år",
+        "en": "year(s)"
+      },
+      {
+        "w": "fint",
+        "base": "fin",
+        "en": "nice, fine"
+      },
+      {
+        "w": "bare",
+        "base": "bare",
+        "en": "just, only"
+      },
+      {
+        "w": "si",
+        "base": "si",
+        "en": "say (si fra = let know)"
+      },
+      {
+        "w": "hvis",
+        "base": "hvis",
+        "en": "if"
+      },
+      {
+        "w": "trenger",
+        "base": "trenge",
+        "en": "need(s)"
+      },
+      {
+        "w": "noe",
+        "base": "noe",
+        "en": "anything"
+      },
+      {
+        "w": "tusen",
+        "base": "tusen",
+        "en": "thousand (tusen takk = thanks a lot)"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "that / it (ha det = bye)"
+      },
+      {
+        "w": "snilt",
+        "base": "snill",
+        "en": "kind, nice"
+      },
+      {
+        "w": "av",
+        "base": "av",
+        "en": "of"
+      },
+      {
+        "w": "ha",
+        "base": "ha",
+        "en": "have (ha det = bye)"
+      },
+      {
+        "w": "bra",
+        "base": "bra",
+        "en": "good, well"
+      }
+    ]
+  },
+  {
+    "id": "d03",
+    "title": "I kassa",
+    "titleEn": "At the checkout",
+    "level": "A0",
+    "situation": "You pay for groceries at a supermarket.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Kassabetjent",
+        "no": "Hei!",
+        "en": "Hi!"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Hei.",
+        "en": "Hi."
+      },
+      {
+        "s": "A",
+        "name": "Kassabetjent",
+        "no": "Trenger du pose?",
+        "en": "Do you need a bag?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ja, takk. En pose.",
+        "en": "Yes, please. One bag."
+      },
+      {
+        "s": "A",
+        "name": "Kassabetjent",
+        "no": "Det blir hundre og tjue kroner.",
+        "en": "That'll be a hundred and twenty kroner."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Kan jeg vippse?",
+        "en": "Can I pay with Vipps?"
+      },
+      {
+        "s": "A",
+        "name": "Kassabetjent",
+        "no": "Nei, dessverre. Bare kort eller kontanter her.",
+        "en": "No, sorry. Only card or cash here."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ok, kort da.",
+        "en": "OK, card then."
+      },
+      {
+        "s": "A",
+        "name": "Kassabetjent",
+        "no": "Vil du ha kvitteringen?",
+        "en": "Do you want the receipt?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Nei takk.",
+        "en": "No thanks."
+      },
+      {
+        "s": "A",
+        "name": "Kassabetjent",
+        "no": "Ha en fin dag!",
+        "en": "Have a nice day!"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "I like måte!",
+        "en": "Same to you!"
+      }
+    ],
+    "notes": [
+      "Trenger du pose? You pay a few kroner for a bag, so they always ask.",
+      "Vipps is Norway's payment app, mostly used between people. Å vippse = to send money with Vipps. Many shops only take card.",
+      "Da at the end (kort da) = 'then', softening the answer.",
+      "I like måte = same to you, the standard reply to 'ha en fin dag'."
+    ],
+    "glossary": [
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "trenger",
+        "base": "trenge",
+        "en": "need(s)"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "pose",
+        "base": "pose",
+        "en": "bag"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks, please"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a / one"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it"
+      },
+      {
+        "w": "blir",
+        "base": "bli",
+        "en": "will be, comes to"
+      },
+      {
+        "w": "hundre",
+        "base": "hundre",
+        "en": "hundred"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "tjue",
+        "base": "tjue",
+        "en": "twenty"
+      },
+      {
+        "w": "kroner",
+        "base": "krone",
+        "en": "kroner (Norwegian money)"
+      },
+      {
+        "w": "kan",
+        "base": "kunne",
+        "en": "can"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "vippse",
+        "base": "vippse",
+        "en": "pay with Vipps"
+      },
+      {
+        "w": "nei",
+        "base": "nei",
+        "en": "no"
+      },
+      {
+        "w": "dessverre",
+        "base": "dessverre",
+        "en": "unfortunately, sorry"
+      },
+      {
+        "w": "bare",
+        "base": "bare",
+        "en": "just, only"
+      },
+      {
+        "w": "kort",
+        "base": "kort",
+        "en": "card"
+      },
+      {
+        "w": "eller",
+        "base": "eller",
+        "en": "or"
+      },
+      {
+        "w": "kontanter",
+        "base": "kontanter",
+        "en": "cash"
+      },
+      {
+        "w": "her",
+        "base": "her",
+        "en": "here"
+      },
+      {
+        "w": "ok",
+        "base": "ok",
+        "en": "OK"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "then"
+      },
+      {
+        "w": "vil",
+        "base": "ville",
+        "en": "want(s), will"
+      },
+      {
+        "w": "ha",
+        "base": "ha",
+        "en": "have"
+      },
+      {
+        "w": "kvitteringen",
+        "base": "kvittering",
+        "en": "the receipt"
+      },
+      {
+        "w": "fin",
+        "base": "fin",
+        "en": "nice, fine"
+      },
+      {
+        "w": "dag",
+        "base": "dag",
+        "en": "day (i dag = today)"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in (i like måte = same to you)"
+      },
+      {
+        "w": "like",
+        "base": "lik",
+        "en": "same (i like måte = same to you)"
+      },
+      {
+        "w": "måte",
+        "base": "måte",
+        "en": "way (i like måte = same to you)"
+      }
+    ]
+  },
+  {
+    "id": "d04",
+    "title": "Hvor er museet?",
+    "titleEn": "Where is the museum?",
+    "level": "A1",
+    "situation": "You ask a stranger for directions in Oslo.",
+    "lines": [
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Unnskyld, vet du hvor Nasjonalmuseet er?",
+        "en": "Excuse me, do you know where the National Museum is?"
+      },
+      {
+        "s": "A",
+        "name": "Mann",
+        "no": "Ja da. Gå rett fram her, og ta til venstre ved lyskrysset.",
+        "en": "Sure. Go straight ahead here, and turn left at the traffic lights."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Til venstre ved lyskrysset. Og så?",
+        "en": "Left at the traffic lights. And then?"
+      },
+      {
+        "s": "A",
+        "name": "Mann",
+        "no": "Så går du ned mot sjøen. Det er et stort, grått bygg på høyre side.",
+        "en": "Then you walk down towards the sea. It's a big grey building on the right-hand side."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Er det langt?",
+        "en": "Is it far?"
+      },
+      {
+        "s": "A",
+        "name": "Mann",
+        "no": "Nei, sånn ti minutter å gå.",
+        "en": "No, about ten minutes' walk."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Supert. Tusen takk!",
+        "en": "Great. Thanks a lot!"
+      },
+      {
+        "s": "A",
+        "name": "Mann",
+        "no": "Bare hyggelig. Kos deg på museet!",
+        "en": "You're welcome. Enjoy the museum!"
+      }
+    ],
+    "notes": [
+      "Unnskyld = excuse me, the polite way to start talking to a stranger.",
+      "Til venstre = left, til høyre = right, rett fram = straight ahead.",
+      "Sånn before a number = 'about, roughly' (very common in speech).",
+      "Bare hyggelig = you're welcome (lit. 'just nice')."
+    ],
+    "glossary": [
+      {
+        "w": "unnskyld",
+        "base": "unnskyld",
+        "en": "excuse me, sorry"
+      },
+      {
+        "w": "vet",
+        "base": "vite",
+        "en": "know"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "hvor",
+        "base": "hvor",
+        "en": "where / how (hvor lenge = how long)"
+      },
+      {
+        "w": "nasjonalmuseet",
+        "base": "Nasjonalmuseet",
+        "en": "the National Museum"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "(friendly particle: ja da = sure)"
+      },
+      {
+        "w": "gå",
+        "base": "gå",
+        "en": "go / walk"
+      },
+      {
+        "w": "rett",
+        "base": "rett",
+        "en": "straight"
+      },
+      {
+        "w": "fram",
+        "base": "fram",
+        "en": "ahead (rett fram = straight ahead)"
+      },
+      {
+        "w": "her",
+        "base": "her",
+        "en": "here"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "ta",
+        "base": "ta",
+        "en": "take, turn (ta til venstre = turn left)"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "to (til venstre = to the left)"
+      },
+      {
+        "w": "venstre",
+        "base": "venstre",
+        "en": "left"
+      },
+      {
+        "w": "ved",
+        "base": "ved",
+        "en": "at, by"
+      },
+      {
+        "w": "lyskrysset",
+        "base": "lyskryss",
+        "en": "the traffic lights (junction)"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "then"
+      },
+      {
+        "w": "går",
+        "base": "gå",
+        "en": "walk, go"
+      },
+      {
+        "w": "ned",
+        "base": "ned",
+        "en": "down"
+      },
+      {
+        "w": "mot",
+        "base": "mot",
+        "en": "towards"
+      },
+      {
+        "w": "sjøen",
+        "base": "sjø",
+        "en": "the sea"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it / there (det er = there is)"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a, an (neuter)"
+      },
+      {
+        "w": "stort",
+        "base": "stor",
+        "en": "big (neuter)"
+      },
+      {
+        "w": "grått",
+        "base": "grå",
+        "en": "grey"
+      },
+      {
+        "w": "bygg",
+        "base": "bygg",
+        "en": "building"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on / at"
+      },
+      {
+        "w": "høyre",
+        "base": "høyre",
+        "en": "right (side)"
+      },
+      {
+        "w": "side",
+        "base": "side",
+        "en": "side"
+      },
+      {
+        "w": "langt",
+        "base": "lang",
+        "en": "far"
+      },
+      {
+        "w": "nei",
+        "base": "nei",
+        "en": "no"
+      },
+      {
+        "w": "sånn",
+        "base": "sånn",
+        "en": "about, roughly"
+      },
+      {
+        "w": "ti",
+        "base": "ti",
+        "en": "ten"
+      },
+      {
+        "w": "minutter",
+        "base": "minutt",
+        "en": "minutes"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "supert",
+        "base": "super",
+        "en": "great"
+      },
+      {
+        "w": "tusen",
+        "base": "tusen",
+        "en": "thousand (tusen takk = thanks a lot)"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks, please"
+      },
+      {
+        "w": "bare",
+        "base": "bare",
+        "en": "just, only"
+      },
+      {
+        "w": "hyggelig",
+        "base": "hyggelig",
+        "en": "nice, pleasant, friendly"
+      },
+      {
+        "w": "kos",
+        "base": "kose",
+        "en": "(kos deg = enjoy yourself)"
+      },
+      {
+        "w": "deg",
+        "base": "deg",
+        "en": "yourself (kos deg = enjoy yourself)"
+      },
+      {
+        "w": "museet",
+        "base": "museum",
+        "en": "the museum"
+      }
+    ]
+  },
+  {
+    "id": "d05",
+    "title": "Planer i helga",
+    "titleEn": "Weekend plans",
+    "level": "A1",
+    "situation": "You text a friend about the weekend.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Ida",
+        "no": "Heisann! Har du planer i helga?",
+        "en": "Hey there! Do you have plans this weekend?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ikke egentlig. Hva tenker du?",
+        "en": "Not really. What are you thinking?"
+      },
+      {
+        "s": "A",
+        "name": "Ida",
+        "no": "Vi skal på tur til Sognsvann på lørdag. Vil du bli med?",
+        "en": "We're going on a hike to Sognsvann on Saturday. Do you want to come?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ja, gjerne! Når drar dere?",
+        "en": "Yes, I'd love to! When are you leaving?"
+      },
+      {
+        "s": "A",
+        "name": "Ida",
+        "no": "Vi møtes på T-banen klokka elleve.",
+        "en": "We're meeting at the metro at eleven."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Perfekt. Skal jeg ta med noe?",
+        "en": "Perfect. Should I bring anything?"
+      },
+      {
+        "s": "A",
+        "name": "Ida",
+        "no": "Matpakke og kaffe på termos. Og varme klær!",
+        "en": "A packed lunch and coffee in a thermos. And warm clothes!"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Blir det kaldt?",
+        "en": "Will it be cold?"
+      },
+      {
+        "s": "A",
+        "name": "Ida",
+        "no": "Det er november, da. Selvfølgelig blir det kaldt, haha.",
+        "en": "It's November, you know. Of course it'll be cold, haha."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Haha, greit. Vi ses på lørdag!",
+        "en": "Haha, fair enough. See you on Saturday!"
+      },
+      {
+        "s": "A",
+        "name": "Ida",
+        "no": "Gleder meg!",
+        "en": "Can't wait!"
+      }
+    ],
+    "notes": [
+      "Skal på tur = going on a walk/hike. Tur is a national hobby, in all weather.",
+      "Bli med = come along, join. Vil du bli med? is the standard invite.",
+      "Gleder meg! = I'm looking forward to it. In texts the 'jeg' is often dropped.",
+      "Da at the end of a sentence can mean 'obviously, you know' (Det er november, da)."
+    ],
+    "glossary": [
+      {
+        "w": "heisann",
+        "base": "heisann",
+        "en": "hey there"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "has, have"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "planer",
+        "base": "plan",
+        "en": "plans"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "this (i helga = this weekend)"
+      },
+      {
+        "w": "helga",
+        "base": "helg",
+        "en": "the weekend"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "egentlig",
+        "base": "egentlig",
+        "en": "actually, really"
+      },
+      {
+        "w": "hva",
+        "base": "hva",
+        "en": "what"
+      },
+      {
+        "w": "tenker",
+        "base": "tenke",
+        "en": "think(s)"
+      },
+      {
+        "w": "vi",
+        "base": "vi",
+        "en": "we"
+      },
+      {
+        "w": "skal",
+        "base": "skulle",
+        "en": "are going (to)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on / at / in (på tur = on a hike; på lørdag = on Saturday; på termos = in a thermos)"
+      },
+      {
+        "w": "tur",
+        "base": "tur",
+        "en": "trip, hike, walk"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "to"
+      },
+      {
+        "w": "sognsvann",
+        "base": "Sognsvann",
+        "en": "Sognsvann (lake in Oslo)"
+      },
+      {
+        "w": "lørdag",
+        "base": "lørdag",
+        "en": "Saturday"
+      },
+      {
+        "w": "vil",
+        "base": "ville",
+        "en": "want(s), will"
+      },
+      {
+        "w": "bli",
+        "base": "bli",
+        "en": "become (bli med = come along)"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "along (bli med = join; ta med = bring)"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "gjerne",
+        "base": "gjerne",
+        "en": "gladly, I'd love to"
+      },
+      {
+        "w": "når",
+        "base": "når",
+        "en": "when"
+      },
+      {
+        "w": "drar",
+        "base": "dra",
+        "en": "leave, go"
+      },
+      {
+        "w": "dere",
+        "base": "dere",
+        "en": "you (plural)"
+      },
+      {
+        "w": "møtes",
+        "base": "møtes",
+        "en": "meet (each other)"
+      },
+      {
+        "w": "t-banen",
+        "base": "T-bane",
+        "en": "the metro"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "elleve",
+        "base": "elleve",
+        "en": "eleven"
+      },
+      {
+        "w": "perfekt",
+        "base": "perfekt",
+        "en": "perfect"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "ta",
+        "base": "ta",
+        "en": "take (ta med = bring)"
+      },
+      {
+        "w": "noe",
+        "base": "noe",
+        "en": "anything"
+      },
+      {
+        "w": "matpakke",
+        "base": "matpakke",
+        "en": "packed lunch"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "kaffe",
+        "base": "kaffe",
+        "en": "coffee"
+      },
+      {
+        "w": "termos",
+        "base": "termos",
+        "en": "thermos"
+      },
+      {
+        "w": "varme",
+        "base": "varm",
+        "en": "warm"
+      },
+      {
+        "w": "klær",
+        "base": "klær",
+        "en": "clothes"
+      },
+      {
+        "w": "blir",
+        "base": "bli",
+        "en": "will be"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it"
+      },
+      {
+        "w": "kaldt",
+        "base": "kald",
+        "en": "cold"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "november",
+        "base": "november",
+        "en": "November"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "(particle: you know, obviously)"
+      },
+      {
+        "w": "selvfølgelig",
+        "base": "selvfølgelig",
+        "en": "of course"
+      },
+      {
+        "w": "haha",
+        "base": "haha",
+        "en": "haha"
+      },
+      {
+        "w": "greit",
+        "base": "grei",
+        "en": "fine, OK"
+      },
+      {
+        "w": "ses",
+        "base": "ses",
+        "en": "see each other (vi ses = see you)"
+      },
+      {
+        "w": "gleder",
+        "base": "glede",
+        "en": "(gleder meg = I'm looking forward to it)"
+      },
+      {
+        "w": "meg",
+        "base": "meg",
+        "en": "myself (glede seg = look forward)"
+      }
+    ]
+  },
+  {
+    "id": "d06",
+    "title": "Fredagstaco",
+    "titleEn": "Friday taco",
+    "level": "A1",
+    "situation": "A friend invites you to a typical Norwegian Friday dinner.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Emma",
+        "no": "Hei! Hva skjer på fredag?",
+        "en": "Hi! What's happening on Friday?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ingenting spesielt. Hvorfor?",
+        "en": "Nothing special. Why?"
+      },
+      {
+        "s": "A",
+        "name": "Emma",
+        "no": "Vi har taco hjemme hos meg. Vil du komme?",
+        "en": "We're having tacos at my place. Do you want to come?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Taco? Jeg trodde taco var meksikansk.",
+        "en": "Tacos? I thought tacos were Mexican."
+      },
+      {
+        "s": "A",
+        "name": "Emma",
+        "no": "Ikke i Norge, ass. Fredagstaco er like norsk som brunost.",
+        "en": "Not in Norway, seriously. Friday taco is as Norwegian as brown cheese."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Haha, ok. Da kommer jeg gjerne! Skal jeg ta med noe?",
+        "en": "Haha, OK. Then I'd love to come! Should I bring anything?"
+      },
+      {
+        "s": "A",
+        "name": "Emma",
+        "no": "Du kan ta med rømme eller noe å drikke.",
+        "en": "You can bring sour cream or something to drink."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Klart. Når skal jeg komme?",
+        "en": "Sure. When should I come?"
+      },
+      {
+        "s": "A",
+        "name": "Emma",
+        "no": "Rundt sju. Og kom sulten!",
+        "en": "Around seven. And come hungry!"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Det skal jeg!",
+        "en": "I will!"
+      }
+    ],
+    "notes": [
+      "Fredagstaco is a real Norwegian tradition: tacos with minced meat, sour cream, corn and cucumber, at home on Friday.",
+      "Ass (from 'altså') = an Oslo slang intensifier, like 'seriously' or 'honestly'.",
+      "Hjemme hos meg = at my place.",
+      "Klart = sure, of course."
+    ],
+    "glossary": [
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "hva",
+        "base": "hva",
+        "en": "what"
+      },
+      {
+        "w": "skjer",
+        "base": "skje",
+        "en": "happens (hva skjer = what's up)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on"
+      },
+      {
+        "w": "fredag",
+        "base": "fredag",
+        "en": "Friday"
+      },
+      {
+        "w": "ingenting",
+        "base": "ingenting",
+        "en": "nothing"
+      },
+      {
+        "w": "spesielt",
+        "base": "spesiell",
+        "en": "special"
+      },
+      {
+        "w": "hvorfor",
+        "base": "hvorfor",
+        "en": "why"
+      },
+      {
+        "w": "vi",
+        "base": "vi",
+        "en": "we"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "has, have"
+      },
+      {
+        "w": "taco",
+        "base": "taco",
+        "en": "taco(s)"
+      },
+      {
+        "w": "hjemme",
+        "base": "hjemme",
+        "en": "at home"
+      },
+      {
+        "w": "hos",
+        "base": "hos",
+        "en": "at (someone's place)"
+      },
+      {
+        "w": "meg",
+        "base": "meg",
+        "en": "me"
+      },
+      {
+        "w": "vil",
+        "base": "ville",
+        "en": "want(s), will"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "komme",
+        "base": "komme",
+        "en": "come"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "trodde",
+        "base": "tro",
+        "en": "thought, believed"
+      },
+      {
+        "w": "var",
+        "base": "være",
+        "en": "was, were"
+      },
+      {
+        "w": "meksikansk",
+        "base": "meksikansk",
+        "en": "Mexican"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in"
+      },
+      {
+        "w": "norge",
+        "base": "Norge",
+        "en": "Norway"
+      },
+      {
+        "w": "ass",
+        "base": "ass",
+        "en": "(slang intensifier: seriously, honestly)"
+      },
+      {
+        "w": "fredagstaco",
+        "base": "fredagstaco",
+        "en": "Friday taco"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "like",
+        "base": "like",
+        "en": "as (like norsk som = as Norwegian as)"
+      },
+      {
+        "w": "norsk",
+        "base": "norsk",
+        "en": "Norwegian"
+      },
+      {
+        "w": "som",
+        "base": "som",
+        "en": "as"
+      },
+      {
+        "w": "brunost",
+        "base": "brunost",
+        "en": "brown cheese (sweet Norwegian cheese)"
+      },
+      {
+        "w": "haha",
+        "base": "haha",
+        "en": "haha"
+      },
+      {
+        "w": "ok",
+        "base": "ok",
+        "en": "OK"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "then"
+      },
+      {
+        "w": "kommer",
+        "base": "komme",
+        "en": "come(s)"
+      },
+      {
+        "w": "gjerne",
+        "base": "gjerne",
+        "en": "gladly, I'd love to"
+      },
+      {
+        "w": "skal",
+        "base": "skulle",
+        "en": "should / will"
+      },
+      {
+        "w": "ta",
+        "base": "ta",
+        "en": "take (ta med = bring)"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "along (ta med = bring)"
+      },
+      {
+        "w": "noe",
+        "base": "noe",
+        "en": "anything / something"
+      },
+      {
+        "w": "kan",
+        "base": "kunne",
+        "en": "can"
+      },
+      {
+        "w": "rømme",
+        "base": "rømme",
+        "en": "sour cream"
+      },
+      {
+        "w": "eller",
+        "base": "eller",
+        "en": "or"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "drikke",
+        "base": "drikke",
+        "en": "drink"
+      },
+      {
+        "w": "klart",
+        "base": "klar",
+        "en": "sure, of course"
+      },
+      {
+        "w": "når",
+        "base": "når",
+        "en": "when"
+      },
+      {
+        "w": "rundt",
+        "base": "rundt",
+        "en": "around"
+      },
+      {
+        "w": "sju",
+        "base": "sju",
+        "en": "seven"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "kom",
+        "base": "komme",
+        "en": "come (imperative)"
+      },
+      {
+        "w": "sulten",
+        "base": "sulten",
+        "en": "hungry"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it, that"
+      }
+    ]
+  },
+  {
+    "id": "d07",
+    "title": "På treningssenteret",
+    "titleEn": "At the gym",
+    "level": "A1",
+    "situation": "Someone at the gym wants to use the bench you're on.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Jonas",
+        "no": "Unnskyld, er du ferdig med benken?",
+        "en": "Excuse me, are you done with the bench?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Nesten. Jeg har ett sett igjen.",
+        "en": "Almost. I have one set left."
+      },
+      {
+        "s": "A",
+        "name": "Jonas",
+        "no": "Ok, ingen stress.",
+        "en": "OK, no stress."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Vi kan bytte på, hvis du vil.",
+        "en": "We can take turns, if you want."
+      },
+      {
+        "s": "A",
+        "name": "Jonas",
+        "no": "Ja, gjerne! Kan du spotte meg på det siste settet?",
+        "en": "Yes, great! Can you spot me on the last set?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Klart. Hvor mye er det på stanga?",
+        "en": "Sure. How much is on the bar?"
+      },
+      {
+        "s": "A",
+        "name": "Jonas",
+        "no": "Åtti kilo. Jeg prøver å klare ti reps.",
+        "en": "Eighty kilos. I'm trying to do ten reps."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Kom igjen! Du klarer det!",
+        "en": "Come on! You can do it!"
+      },
+      {
+        "s": "A",
+        "name": "Jonas",
+        "no": "Puh. Takk for hjelpen!",
+        "en": "Phew. Thanks for the help!"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Bare hyggelig. Lykke til med resten av økta.",
+        "en": "No problem. Good luck with the rest of your workout."
+      }
+    ],
+    "notes": [
+      "Gym talk borrows from English: sett, reps, spotte.",
+      "Bytte på = take turns.",
+      "Kom igjen! = Come on! (encouragement).",
+      "Økt = a session (treningsøkt = workout)."
+    ],
+    "glossary": [
+      {
+        "w": "unnskyld",
+        "base": "unnskyld",
+        "en": "excuse me, sorry"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "ferdig",
+        "base": "ferdig",
+        "en": "finished, done"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "benken",
+        "base": "benk",
+        "en": "the bench"
+      },
+      {
+        "w": "nesten",
+        "base": "nesten",
+        "en": "almost"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "has, have"
+      },
+      {
+        "w": "ett",
+        "base": "en",
+        "en": "one"
+      },
+      {
+        "w": "sett",
+        "base": "sette",
+        "en": "sit (sett deg = sit down)"
+      },
+      {
+        "w": "igjen",
+        "base": "igjen",
+        "en": "left / again (kom igjen = come on)"
+      },
+      {
+        "w": "ok",
+        "base": "ok",
+        "en": "OK"
+      },
+      {
+        "w": "ingen",
+        "base": "ingen",
+        "en": "no, nobody, none"
+      },
+      {
+        "w": "stress",
+        "base": "stress",
+        "en": "stress"
+      },
+      {
+        "w": "vi",
+        "base": "vi",
+        "en": "we"
+      },
+      {
+        "w": "kan",
+        "base": "kunne",
+        "en": "can"
+      },
+      {
+        "w": "bytte",
+        "base": "bytte",
+        "en": "swap, change (bytte på = take turns)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on (bytte på = take turns)"
+      },
+      {
+        "w": "hvis",
+        "base": "hvis",
+        "en": "if"
+      },
+      {
+        "w": "vil",
+        "base": "ville",
+        "en": "want(s), will"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "gjerne",
+        "base": "gjerne",
+        "en": "gladly, I'd love to"
+      },
+      {
+        "w": "spotte",
+        "base": "spotte",
+        "en": "spot (at the gym)"
+      },
+      {
+        "w": "meg",
+        "base": "meg",
+        "en": "me"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "the / it (det siste settet = the last set)"
+      },
+      {
+        "w": "siste",
+        "base": "siste",
+        "en": "last"
+      },
+      {
+        "w": "settet",
+        "base": "sett",
+        "en": "the set"
+      },
+      {
+        "w": "klart",
+        "base": "klar",
+        "en": "sure, of course"
+      },
+      {
+        "w": "hvor",
+        "base": "hvor",
+        "en": "where / how (hvor lenge = how long)"
+      },
+      {
+        "w": "mye",
+        "base": "mye",
+        "en": "much"
+      },
+      {
+        "w": "stanga",
+        "base": "stang",
+        "en": "the bar"
+      },
+      {
+        "w": "åtti",
+        "base": "åtti",
+        "en": "eighty"
+      },
+      {
+        "w": "kilo",
+        "base": "kilo",
+        "en": "kilo(s)"
+      },
+      {
+        "w": "prøver",
+        "base": "prøve",
+        "en": "try, am trying"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "klare",
+        "base": "klare",
+        "en": "manage, do"
+      },
+      {
+        "w": "ti",
+        "base": "ti",
+        "en": "ten"
+      },
+      {
+        "w": "reps",
+        "base": "rep",
+        "en": "reps (repetitions)"
+      },
+      {
+        "w": "kom",
+        "base": "komme",
+        "en": "come (kom igjen = come on)"
+      },
+      {
+        "w": "klarer",
+        "base": "klare",
+        "en": "manage, can"
+      },
+      {
+        "w": "puh",
+        "base": "puh",
+        "en": "phew"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks, please"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "for"
+      },
+      {
+        "w": "hjelpen",
+        "base": "hjelp",
+        "en": "the help"
+      },
+      {
+        "w": "bare",
+        "base": "bare",
+        "en": "just, only"
+      },
+      {
+        "w": "hyggelig",
+        "base": "hyggelig",
+        "en": "nice, pleasant, friendly"
+      },
+      {
+        "w": "lykke",
+        "base": "lykke",
+        "en": "luck (lykke til = good luck)"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "(lykke til = good luck)"
+      },
+      {
+        "w": "resten",
+        "base": "rest",
+        "en": "the rest"
+      },
+      {
+        "w": "av",
+        "base": "av",
+        "en": "of"
+      },
+      {
+        "w": "økta",
+        "base": "økt",
+        "en": "the (workout) session"
+      }
+    ]
+  },
+  {
+    "id": "d08",
+    "title": "Lunsj med en kollega",
+    "titleEn": "Lunch with a colleague",
+    "level": "A1",
+    "situation": "A colleague sits down next to you in the canteen.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Martin",
+        "no": "Hei! Er det ledig her?",
+        "en": "Hi! Is this seat free?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ja, bare sett deg.",
+        "en": "Yes, go ahead and sit down."
+      },
+      {
+        "s": "A",
+        "name": "Martin",
+        "no": "Takk. Hadde du en fin helg?",
+        "en": "Thanks. Did you have a nice weekend?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ja, jeg var på tur i Nordmarka. Og du?",
+        "en": "Yes, I went hiking in Nordmarka. And you?"
+      },
+      {
+        "s": "A",
+        "name": "Martin",
+        "no": "Jeg var på hytta. Det var helt nydelig, ass.",
+        "en": "I was at the cabin. It was absolutely lovely, honestly."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Så deilig! Hvor ligger hytta?",
+        "en": "How lovely! Where is the cabin?"
+      },
+      {
+        "s": "A",
+        "name": "Martin",
+        "no": "På Geilo. Du må bli med en gang.",
+        "en": "In Geilo. You should come along some time."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Gjerne! Men jeg kan ikke gå på ski.",
+        "en": "I'd love to! But I can't ski."
+      },
+      {
+        "s": "A",
+        "name": "Martin",
+        "no": "Det lærer du fort, da.",
+        "en": "Oh, you'll learn that quickly."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Vi får se, haha.",
+        "en": "We'll see, haha."
+      }
+    ],
+    "notes": [
+      "Er det ledig her? = Is this seat free? Good to know for canteens, buses and cafés.",
+      "Monday small talk is almost always about the weekend: tur, hytta, weather.",
+      "En gang = some time (here). Du må bli med en gang = you should come some time.",
+      "Vi får se = we'll see, a polite non-committal answer."
+    ],
+    "glossary": [
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it"
+      },
+      {
+        "w": "ledig",
+        "base": "ledig",
+        "en": "free, available"
+      },
+      {
+        "w": "her",
+        "base": "her",
+        "en": "here"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "bare",
+        "base": "bare",
+        "en": "just, only"
+      },
+      {
+        "w": "sett",
+        "base": "sette",
+        "en": "sit (sett deg = sit down)"
+      },
+      {
+        "w": "deg",
+        "base": "deg",
+        "en": "yourself (sett deg = sit down)"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks, please"
+      },
+      {
+        "w": "hadde",
+        "base": "ha",
+        "en": "had"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "one / a (en gang = some time)"
+      },
+      {
+        "w": "fin",
+        "base": "fin",
+        "en": "nice, fine"
+      },
+      {
+        "w": "helg",
+        "base": "helg",
+        "en": "weekend"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "var",
+        "base": "være",
+        "en": "was, were"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on / at / in (på tur = hiking; på hytta = at the cabin; på Geilo = in Geilo; på ski = on skis)"
+      },
+      {
+        "w": "tur",
+        "base": "tur",
+        "en": "trip, hike, walk"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in"
+      },
+      {
+        "w": "nordmarka",
+        "base": "Nordmarka",
+        "en": "Nordmarka (forest north of Oslo)"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "hytta",
+        "base": "hytte",
+        "en": "the cabin"
+      },
+      {
+        "w": "helt",
+        "base": "helt",
+        "en": "completely, totally"
+      },
+      {
+        "w": "nydelig",
+        "base": "nydelig",
+        "en": "lovely, beautiful"
+      },
+      {
+        "w": "ass",
+        "base": "ass",
+        "en": "(slang intensifier: seriously, honestly)"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "how, so"
+      },
+      {
+        "w": "deilig",
+        "base": "deilig",
+        "en": "lovely, delicious"
+      },
+      {
+        "w": "hvor",
+        "base": "hvor",
+        "en": "where / how (hvor lenge = how long)"
+      },
+      {
+        "w": "ligger",
+        "base": "ligge",
+        "en": "is located (lit. lies)"
+      },
+      {
+        "w": "geilo",
+        "base": "Geilo",
+        "en": "Geilo (ski resort)"
+      },
+      {
+        "w": "må",
+        "base": "måtte",
+        "en": "must, should"
+      },
+      {
+        "w": "bli",
+        "base": "bli",
+        "en": "become (bli med = come along)"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "along"
+      },
+      {
+        "w": "gang",
+        "base": "gang",
+        "en": "time (occasion)"
+      },
+      {
+        "w": "gjerne",
+        "base": "gjerne",
+        "en": "gladly, I'd love to"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "kan",
+        "base": "kunne",
+        "en": "can, know how to"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "gå",
+        "base": "gå",
+        "en": "go (gå på ski = ski)"
+      },
+      {
+        "w": "ski",
+        "base": "ski",
+        "en": "ski(s)"
+      },
+      {
+        "w": "lærer",
+        "base": "lære",
+        "en": "learn(s)"
+      },
+      {
+        "w": "fort",
+        "base": "fort",
+        "en": "fast, quickly"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "(softening particle)"
+      },
+      {
+        "w": "vi",
+        "base": "vi",
+        "en": "we"
+      },
+      {
+        "w": "får",
+        "base": "få",
+        "en": "get (vi får se = we'll see)"
+      },
+      {
+        "w": "se",
+        "base": "se",
+        "en": "see"
+      },
+      {
+        "w": "haha",
+        "base": "haha",
+        "en": "haha"
+      }
+    ]
+  },
+  {
+    "id": "d09",
+    "title": "Togbillett til Bergen",
+    "titleEn": "Train ticket to Bergen",
+    "level": "A1",
+    "situation": "You buy a train ticket at Oslo Central Station.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Vy-ansatt",
+        "no": "Hei! Hva kan jeg hjelpe deg med?",
+        "en": "Hi! How can I help you?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Hei. Jeg skal til Bergen i morgen. Hva koster en billett?",
+        "en": "Hi. I'm going to Bergen tomorrow. How much is a ticket?"
+      },
+      {
+        "s": "A",
+        "name": "Vy-ansatt",
+        "no": "Det kommer an på tiden. Vil du reise om morgenen eller om kvelden?",
+        "en": "It depends on the time. Do you want to travel in the morning or in the evening?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Om morgenen, helst.",
+        "en": "In the morning, preferably."
+      },
+      {
+        "s": "A",
+        "name": "Vy-ansatt",
+        "no": "Det går et tog klokka åtte tjuefem. Det koster seks hundre kroner.",
+        "en": "There's a train at eight twenty-five. It costs six hundred kroner."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Er det billigere i appen?",
+        "en": "Is it cheaper in the app?"
+      },
+      {
+        "s": "A",
+        "name": "Vy-ansatt",
+        "no": "Ofte, ja. Hvis du kjøper tidlig, får du lavprisbillett.",
+        "en": "Often, yes. If you buy early, you get a low-price ticket."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ok, men jeg tar den her nå. Tur-retur, takk.",
+        "en": "OK, but I'll take it here now. Return, please."
+      },
+      {
+        "s": "A",
+        "name": "Vy-ansatt",
+        "no": "Når vil du reise tilbake?",
+        "en": "When do you want to travel back?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "På søndag.",
+        "en": "On Sunday."
+      },
+      {
+        "s": "A",
+        "name": "Vy-ansatt",
+        "no": "Værsågod. Toget går fra spor fire. God tur!",
+        "en": "Here you go. The train leaves from platform four. Have a good trip!"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Takk!",
+        "en": "Thanks!"
+      }
+    ],
+    "notes": [
+      "Vy is the main train company. Most people buy tickets in the Vy app.",
+      "Det kommer an på = it depends on.",
+      "Tur-retur = return ticket. Enkeltbillett = one-way.",
+      "Spor = platform. The Oslo-Bergen line takes about 7 hours and is famous for the views."
+    ],
+    "glossary": [
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "hva",
+        "base": "hva",
+        "en": "what"
+      },
+      {
+        "w": "kan",
+        "base": "kunne",
+        "en": "can"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "hjelpe",
+        "base": "hjelpe",
+        "en": "help"
+      },
+      {
+        "w": "deg",
+        "base": "deg",
+        "en": "you"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "skal",
+        "base": "skulle",
+        "en": "am going (to)"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "to"
+      },
+      {
+        "w": "bergen",
+        "base": "Bergen",
+        "en": "Bergen (city)"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in (i morgen = tomorrow; i appen = in the app)"
+      },
+      {
+        "w": "morgen",
+        "base": "morgen",
+        "en": "morning (i morgen = tomorrow)"
+      },
+      {
+        "w": "koster",
+        "base": "koste",
+        "en": "cost(s)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "billett",
+        "base": "billett",
+        "en": "ticket"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it / there (det går = there is)"
+      },
+      {
+        "w": "kommer",
+        "base": "komme",
+        "en": "comes (det kommer an på = it depends on)"
+      },
+      {
+        "w": "an",
+        "base": "an",
+        "en": "(kommer an på = depends on)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on"
+      },
+      {
+        "w": "tiden",
+        "base": "tid",
+        "en": "the time"
+      },
+      {
+        "w": "vil",
+        "base": "ville",
+        "en": "want(s), will"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "reise",
+        "base": "reise",
+        "en": "travel"
+      },
+      {
+        "w": "om",
+        "base": "om",
+        "en": "in (om morgenen = in the morning)"
+      },
+      {
+        "w": "morgenen",
+        "base": "morgen",
+        "en": "the morning"
+      },
+      {
+        "w": "eller",
+        "base": "eller",
+        "en": "or"
+      },
+      {
+        "w": "kvelden",
+        "base": "kveld",
+        "en": "the evening"
+      },
+      {
+        "w": "helst",
+        "base": "helst",
+        "en": "preferably"
+      },
+      {
+        "w": "går",
+        "base": "gå",
+        "en": "goes, leaves, runs"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a"
+      },
+      {
+        "w": "tog",
+        "base": "tog",
+        "en": "train"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "åtte",
+        "base": "åtte",
+        "en": "eight"
+      },
+      {
+        "w": "tjuefem",
+        "base": "tjuefem",
+        "en": "twenty-five"
+      },
+      {
+        "w": "seks",
+        "base": "seks",
+        "en": "six"
+      },
+      {
+        "w": "hundre",
+        "base": "hundre",
+        "en": "hundred"
+      },
+      {
+        "w": "kroner",
+        "base": "krone",
+        "en": "kroner (Norwegian money)"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "billigere",
+        "base": "billig",
+        "en": "cheaper"
+      },
+      {
+        "w": "appen",
+        "base": "app",
+        "en": "the app"
+      },
+      {
+        "w": "ofte",
+        "base": "ofte",
+        "en": "often"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "hvis",
+        "base": "hvis",
+        "en": "if"
+      },
+      {
+        "w": "kjøper",
+        "base": "kjøpe",
+        "en": "buy(s)"
+      },
+      {
+        "w": "tidlig",
+        "base": "tidlig",
+        "en": "early"
+      },
+      {
+        "w": "får",
+        "base": "få",
+        "en": "get"
+      },
+      {
+        "w": "lavprisbillett",
+        "base": "lavprisbillett",
+        "en": "low-price ticket"
+      },
+      {
+        "w": "ok",
+        "base": "ok",
+        "en": "OK"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "tar",
+        "base": "ta",
+        "en": "take"
+      },
+      {
+        "w": "den",
+        "base": "den",
+        "en": "it"
+      },
+      {
+        "w": "her",
+        "base": "her",
+        "en": "here"
+      },
+      {
+        "w": "nå",
+        "base": "nå",
+        "en": "now"
+      },
+      {
+        "w": "tur-retur",
+        "base": "tur-retur",
+        "en": "return (ticket)"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks, please"
+      },
+      {
+        "w": "når",
+        "base": "når",
+        "en": "when"
+      },
+      {
+        "w": "tilbake",
+        "base": "tilbake",
+        "en": "back"
+      },
+      {
+        "w": "søndag",
+        "base": "søndag",
+        "en": "Sunday"
+      },
+      {
+        "w": "værsågod",
+        "base": "værsågod",
+        "en": "here you go"
+      },
+      {
+        "w": "toget",
+        "base": "tog",
+        "en": "the train"
+      },
+      {
+        "w": "fra",
+        "base": "fra",
+        "en": "from"
+      },
+      {
+        "w": "spor",
+        "base": "spor",
+        "en": "platform, track"
+      },
+      {
+        "w": "fire",
+        "base": "fire",
+        "en": "four"
+      },
+      {
+        "w": "god",
+        "base": "god",
+        "en": "good"
+      },
+      {
+        "w": "tur",
+        "base": "tur",
+        "en": "trip (god tur = have a good trip)"
+      }
+    ]
+  },
+  {
+    "id": "d10",
+    "title": "Hos legen",
+    "titleEn": "At the doctor's",
+    "level": "A1",
+    "situation": "You see your GP because you feel ill.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Legen",
+        "no": "Hei, kom inn. Hva kan jeg hjelpe deg med?",
+        "en": "Hi, come in. What can I help you with?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Jeg har vondt i halsen, og jeg har feber.",
+        "en": "I have a sore throat, and I have a fever."
+      },
+      {
+        "s": "A",
+        "name": "Legen",
+        "no": "Hvor lenge har du hatt det sånn?",
+        "en": "How long have you been like this?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "I tre dager.",
+        "en": "For three days."
+      },
+      {
+        "s": "A",
+        "name": "Legen",
+        "no": "Har du hoste også?",
+        "en": "Do you have a cough too?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ja, litt. Og jeg er veldig sliten.",
+        "en": "Yes, a little. And I'm very tired."
+      },
+      {
+        "s": "A",
+        "name": "Legen",
+        "no": "Ok. Kan du åpne munnen og si «a»?",
+        "en": "OK. Can you open your mouth and say 'ah'?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Aaa.",
+        "en": "Ahh."
+      },
+      {
+        "s": "A",
+        "name": "Legen",
+        "no": "Det ser ut som et vanlig virus. Du trenger ikke antibiotika.",
+        "en": "It looks like a normal virus. You don't need antibiotics."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Hva skal jeg gjøre da?",
+        "en": "What should I do then?"
+      },
+      {
+        "s": "A",
+        "name": "Legen",
+        "no": "Hvil, drikk mye vann, og ta Paracet hvis du trenger det. Kom tilbake om en uke hvis det ikke blir bedre.",
+        "en": "Rest, drink lots of water, and take Paracet if you need it. Come back in a week if it doesn't get better."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Takk skal du ha.",
+        "en": "Thank you very much."
+      }
+    ],
+    "notes": [
+      "Everyone in Norway has a fastlege (regular GP). You book through Helsenorge.",
+      "Vondt i + body part = pain in: vondt i halsen (sore throat), vondt i hodet (headache).",
+      "Norwegian doctors rarely give antibiotics for viruses. Rest and Paracet is the classic advice.",
+      "Takk skal du ha = a warm, slightly formal 'thank you'."
+    ],
+    "glossary": [
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "kom",
+        "base": "komme",
+        "en": "come (imperative)"
+      },
+      {
+        "w": "inn",
+        "base": "inn",
+        "en": "in (direction)"
+      },
+      {
+        "w": "hva",
+        "base": "hva",
+        "en": "what"
+      },
+      {
+        "w": "kan",
+        "base": "kunne",
+        "en": "can"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "hjelpe",
+        "base": "hjelpe",
+        "en": "help"
+      },
+      {
+        "w": "deg",
+        "base": "deg",
+        "en": "you"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "has, have"
+      },
+      {
+        "w": "vondt",
+        "base": "vond",
+        "en": "pain, sore (ha vondt i = have pain in)"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in / for (vondt i halsen = sore throat; i tre dager = for three days)"
+      },
+      {
+        "w": "halsen",
+        "base": "hals",
+        "en": "the throat"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "feber",
+        "base": "feber",
+        "en": "fever"
+      },
+      {
+        "w": "hvor",
+        "base": "hvor",
+        "en": "where / how (hvor lenge = how long)"
+      },
+      {
+        "w": "lenge",
+        "base": "lenge",
+        "en": "long (time)"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "hatt",
+        "base": "ha",
+        "en": "had"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it"
+      },
+      {
+        "w": "sånn",
+        "base": "sånn",
+        "en": "like this, like that"
+      },
+      {
+        "w": "tre",
+        "base": "tre",
+        "en": "three"
+      },
+      {
+        "w": "dager",
+        "base": "dag",
+        "en": "days"
+      },
+      {
+        "w": "hoste",
+        "base": "hoste",
+        "en": "cough"
+      },
+      {
+        "w": "også",
+        "base": "også",
+        "en": "also, too"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "litt",
+        "base": "litt",
+        "en": "a little, a bit"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "veldig",
+        "base": "veldig",
+        "en": "very"
+      },
+      {
+        "w": "sliten",
+        "base": "sliten",
+        "en": "tired"
+      },
+      {
+        "w": "ok",
+        "base": "ok",
+        "en": "OK"
+      },
+      {
+        "w": "åpne",
+        "base": "åpne",
+        "en": "open"
+      },
+      {
+        "w": "munnen",
+        "base": "munn",
+        "en": "the mouth"
+      },
+      {
+        "w": "si",
+        "base": "si",
+        "en": "say"
+      },
+      {
+        "w": "a",
+        "base": "a",
+        "en": "ah (the sound)"
+      },
+      {
+        "w": "aaa",
+        "base": "aaa",
+        "en": "ahh"
+      },
+      {
+        "w": "ser",
+        "base": "se",
+        "en": "looks (ser ut som = looks like)"
+      },
+      {
+        "w": "ut",
+        "base": "ut",
+        "en": "(se ut = look, seem)"
+      },
+      {
+        "w": "som",
+        "base": "som",
+        "en": "like"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a"
+      },
+      {
+        "w": "vanlig",
+        "base": "vanlig",
+        "en": "regular, normal"
+      },
+      {
+        "w": "virus",
+        "base": "virus",
+        "en": "virus"
+      },
+      {
+        "w": "trenger",
+        "base": "trenge",
+        "en": "need(s)"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "antibiotika",
+        "base": "antibiotika",
+        "en": "antibiotics"
+      },
+      {
+        "w": "skal",
+        "base": "skulle",
+        "en": "should / shall"
+      },
+      {
+        "w": "gjøre",
+        "base": "gjøre",
+        "en": "do"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "then"
+      },
+      {
+        "w": "hvil",
+        "base": "hvile",
+        "en": "rest (imperative)"
+      },
+      {
+        "w": "drikk",
+        "base": "drikke",
+        "en": "drink (imperative)"
+      },
+      {
+        "w": "mye",
+        "base": "mye",
+        "en": "a lot of"
+      },
+      {
+        "w": "vann",
+        "base": "vann",
+        "en": "water"
+      },
+      {
+        "w": "ta",
+        "base": "ta",
+        "en": "take"
+      },
+      {
+        "w": "paracet",
+        "base": "Paracet",
+        "en": "Paracet (paracetamol)"
+      },
+      {
+        "w": "hvis",
+        "base": "hvis",
+        "en": "if"
+      },
+      {
+        "w": "tilbake",
+        "base": "tilbake",
+        "en": "back"
+      },
+      {
+        "w": "om",
+        "base": "om",
+        "en": "in (om en uke = in a week)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a"
+      },
+      {
+        "w": "uke",
+        "base": "uke",
+        "en": "week"
+      },
+      {
+        "w": "blir",
+        "base": "bli",
+        "en": "gets, becomes"
+      },
+      {
+        "w": "bedre",
+        "base": "god",
+        "en": "better"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks, please"
+      },
+      {
+        "w": "ha",
+        "base": "ha",
+        "en": "have"
+      }
+    ]
+  },
+  {
+    "id": "d11",
+    "title": "Bestille time hos frisøren",
+    "titleEn": "Booking a haircut",
+    "level": "A2",
+    "situation": "You phone a hair salon to book an appointment.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Line",
+        "no": "Salong Klipp, det er Line.",
+        "en": "Salon Klipp, this is Line."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Hei! Jeg vil gjerne bestille time for klipp.",
+        "en": "Hi! I'd like to book an appointment for a haircut."
+      },
+      {
+        "s": "A",
+        "name": "Line",
+        "no": "Ja, det kan vi fikse. Når passer det for deg?",
+        "en": "Yes, we can sort that out. When suits you?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Har dere noe ledig på torsdag?",
+        "en": "Do you have anything free on Thursday?"
+      },
+      {
+        "s": "A",
+        "name": "Line",
+        "no": "Torsdag, la meg se... Jeg har ledig klokka to eller halv fem.",
+        "en": "Thursday, let me see... I have two o'clock or half past four free."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Halv fem passer fint.",
+        "en": "Half past four suits me fine."
+      },
+      {
+        "s": "A",
+        "name": "Line",
+        "no": "Supert. Skal du bare klippe, eller vaske også?",
+        "en": "Great. Just a cut, or a wash too?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Bare klipp, takk. Hva koster det?",
+        "en": "Just a cut, thanks. How much is it?"
+      },
+      {
+        "s": "A",
+        "name": "Line",
+        "no": "Det blir sju hundre kroner. Hva er navnet ditt?",
+        "en": "That'll be seven hundred kroner. What's your name?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Det er Alex. A-L-E-X.",
+        "en": "It's Alex. A-L-E-X."
+      },
+      {
+        "s": "A",
+        "name": "Line",
+        "no": "Takk, Alex. Da ses vi på torsdag klokka halv fem.",
+        "en": "Thanks, Alex. See you on Thursday at half past four, then."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Flott. Ha det bra!",
+        "en": "Great. Bye!"
+      }
+    ],
+    "notes": [
+      "Halv fem = 4:30. Norwegians count the half towards the next hour (half to five).",
+      "Time = appointment here (bestille time = book an appointment), not 'time'.",
+      "Businesses answer the phone with their name: 'Salong Klipp, det er Line.'",
+      "Det kan vi fikse = we can sort that out, very common and friendly."
+    ],
+    "glossary": [
+      {
+        "w": "salong",
+        "base": "salong",
+        "en": "salon"
+      },
+      {
+        "w": "klipp",
+        "base": "klipp",
+        "en": "haircut, cut"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it / this (det er Line = this is Line)"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "line",
+        "base": "Line",
+        "en": "Line (name)"
+      },
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "vil",
+        "base": "ville",
+        "en": "want(s), will"
+      },
+      {
+        "w": "gjerne",
+        "base": "gjerne",
+        "en": "gladly, I'd love to"
+      },
+      {
+        "w": "bestille",
+        "base": "bestille",
+        "en": "book, order"
+      },
+      {
+        "w": "time",
+        "base": "time",
+        "en": "appointment"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "for"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "kan",
+        "base": "kunne",
+        "en": "can"
+      },
+      {
+        "w": "vi",
+        "base": "vi",
+        "en": "we"
+      },
+      {
+        "w": "fikse",
+        "base": "fikse",
+        "en": "fix, sort out"
+      },
+      {
+        "w": "når",
+        "base": "når",
+        "en": "when"
+      },
+      {
+        "w": "passer",
+        "base": "passe",
+        "en": "suit(s), fit(s)"
+      },
+      {
+        "w": "deg",
+        "base": "deg",
+        "en": "you"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "has, have"
+      },
+      {
+        "w": "dere",
+        "base": "dere",
+        "en": "you (plural)"
+      },
+      {
+        "w": "noe",
+        "base": "noe",
+        "en": "anything"
+      },
+      {
+        "w": "ledig",
+        "base": "ledig",
+        "en": "free, available"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on"
+      },
+      {
+        "w": "torsdag",
+        "base": "torsdag",
+        "en": "Thursday"
+      },
+      {
+        "w": "la",
+        "base": "la",
+        "en": "let"
+      },
+      {
+        "w": "meg",
+        "base": "meg",
+        "en": "me"
+      },
+      {
+        "w": "se",
+        "base": "se",
+        "en": "see"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "to",
+        "base": "to",
+        "en": "two"
+      },
+      {
+        "w": "eller",
+        "base": "eller",
+        "en": "or"
+      },
+      {
+        "w": "halv",
+        "base": "halv",
+        "en": "half (halv fem = 4:30)"
+      },
+      {
+        "w": "fem",
+        "base": "fem",
+        "en": "five (halv fem = 4:30)"
+      },
+      {
+        "w": "fint",
+        "base": "fin",
+        "en": "nice, fine"
+      },
+      {
+        "w": "supert",
+        "base": "super",
+        "en": "great"
+      },
+      {
+        "w": "skal",
+        "base": "skulle",
+        "en": "will, shall"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "bare",
+        "base": "bare",
+        "en": "just, only"
+      },
+      {
+        "w": "klippe",
+        "base": "klippe",
+        "en": "cut (hair)"
+      },
+      {
+        "w": "vaske",
+        "base": "vaske",
+        "en": "wash"
+      },
+      {
+        "w": "også",
+        "base": "også",
+        "en": "also, too"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks, please"
+      },
+      {
+        "w": "hva",
+        "base": "hva",
+        "en": "what"
+      },
+      {
+        "w": "koster",
+        "base": "koste",
+        "en": "cost(s)"
+      },
+      {
+        "w": "blir",
+        "base": "bli",
+        "en": "will be, comes to"
+      },
+      {
+        "w": "sju",
+        "base": "sju",
+        "en": "seven"
+      },
+      {
+        "w": "hundre",
+        "base": "hundre",
+        "en": "hundred"
+      },
+      {
+        "w": "kroner",
+        "base": "krone",
+        "en": "kroner (Norwegian money)"
+      },
+      {
+        "w": "navnet",
+        "base": "navn",
+        "en": "the name"
+      },
+      {
+        "w": "ditt",
+        "base": "din",
+        "en": "your"
+      },
+      {
+        "w": "alex",
+        "base": "Alex",
+        "en": "Alex (name)"
+      },
+      {
+        "w": "a-l-e-x",
+        "base": "A-L-E-X",
+        "en": "A-L-E-X (spelling)"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "then"
+      },
+      {
+        "w": "ses",
+        "base": "ses",
+        "en": "see each other (vi ses = see you)"
+      },
+      {
+        "w": "flott",
+        "base": "flott",
+        "en": "great"
+      },
+      {
+        "w": "ha",
+        "base": "ha",
+        "en": "have (ha det bra = goodbye)"
+      },
+      {
+        "w": "bra",
+        "base": "bra",
+        "en": "good, well"
+      }
+    ]
+  },
+  {
+    "id": "d12",
+    "title": "Kald suppe",
+    "titleEn": "Cold soup",
+    "level": "A2",
+    "situation": "Your food in a restaurant is not right, and you complain politely.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Servitør",
+        "no": "Hei! Smaker det?",
+        "en": "Hi! Is everything OK with the food?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ja, takk, men... suppa er dessverre ganske kald.",
+        "en": "Yes, thanks, but... unfortunately the soup is quite cold."
+      },
+      {
+        "s": "A",
+        "name": "Servitør",
+        "no": "Å nei, det beklager jeg virkelig! Jeg tar den med tilbake til kjøkkenet.",
+        "en": "Oh no, I'm really sorry about that! I'll take it back to the kitchen."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Takk, det er snilt.",
+        "en": "Thanks, that's kind."
+      },
+      {
+        "s": "A",
+        "name": "Servitør",
+        "no": "Vil du ha en ny, eller vil du heller ha noe annet?",
+        "en": "Would you like a new one, or would you rather have something else?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "En ny suppe er fint.",
+        "en": "A new soup is fine."
+      },
+      {
+        "s": "A",
+        "name": "Servitør",
+        "no": "Værsågod, her er en varm suppe. Og vi spanderer dessert, siden du måtte vente.",
+        "en": "Here you go, here's a hot soup. And dessert is on us, since you had to wait."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Å, så hyggelig! Det var ikke nødvendig.",
+        "en": "Oh, how nice! That wasn't necessary."
+      },
+      {
+        "s": "A",
+        "name": "Servitør",
+        "no": "Jo da, selvfølgelig. Smaker det bedre nå?",
+        "en": "Of course it was. Does it taste better now?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ja, mye bedre. Tusen takk!",
+        "en": "Yes, much better. Thanks a lot!"
+      }
+    ],
+    "notes": [
+      "Smaker det? = the waiter's standard check (lit. 'does it taste?').",
+      "Start with 'ja, takk, men...' and add 'dessverre' (unfortunately). Polite complaints are the norm.",
+      "Spandere = to treat someone, pay for them. Vi spanderer = it's on the house.",
+      "Jo da = 'yes, of course', used to contradict a negative (here: 'it wasn't necessary')."
+    ],
+    "glossary": [
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "smaker",
+        "base": "smake",
+        "en": "taste(s) (smaker det? = is the food good?)"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it / that"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks, please"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "suppa",
+        "base": "suppe",
+        "en": "the soup"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "dessverre",
+        "base": "dessverre",
+        "en": "unfortunately, sorry"
+      },
+      {
+        "w": "ganske",
+        "base": "ganske",
+        "en": "quite, rather"
+      },
+      {
+        "w": "kald",
+        "base": "kald",
+        "en": "cold"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "oh"
+      },
+      {
+        "w": "nei",
+        "base": "nei",
+        "en": "no"
+      },
+      {
+        "w": "beklager",
+        "base": "beklage",
+        "en": "apologise, am sorry"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "virkelig",
+        "base": "virkelig",
+        "en": "really"
+      },
+      {
+        "w": "tar",
+        "base": "ta",
+        "en": "take (ta med = take along)"
+      },
+      {
+        "w": "den",
+        "base": "den",
+        "en": "it"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "along"
+      },
+      {
+        "w": "tilbake",
+        "base": "tilbake",
+        "en": "back"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "to"
+      },
+      {
+        "w": "kjøkkenet",
+        "base": "kjøkken",
+        "en": "the kitchen"
+      },
+      {
+        "w": "snilt",
+        "base": "snill",
+        "en": "kind, nice"
+      },
+      {
+        "w": "vil",
+        "base": "ville",
+        "en": "want(s), will"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "ha",
+        "base": "ha",
+        "en": "have"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a / one"
+      },
+      {
+        "w": "ny",
+        "base": "ny",
+        "en": "new"
+      },
+      {
+        "w": "eller",
+        "base": "eller",
+        "en": "or"
+      },
+      {
+        "w": "heller",
+        "base": "heller",
+        "en": "rather"
+      },
+      {
+        "w": "noe",
+        "base": "noe",
+        "en": "something"
+      },
+      {
+        "w": "annet",
+        "base": "annen",
+        "en": "else, other"
+      },
+      {
+        "w": "suppe",
+        "base": "suppe",
+        "en": "soup"
+      },
+      {
+        "w": "fint",
+        "base": "fin",
+        "en": "nice, fine"
+      },
+      {
+        "w": "værsågod",
+        "base": "værsågod",
+        "en": "here you go"
+      },
+      {
+        "w": "her",
+        "base": "her",
+        "en": "here"
+      },
+      {
+        "w": "varm",
+        "base": "varm",
+        "en": "warm, hot"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "vi",
+        "base": "vi",
+        "en": "we"
+      },
+      {
+        "w": "spanderer",
+        "base": "spandere",
+        "en": "treat, pay for (vi spanderer = it's on us)"
+      },
+      {
+        "w": "dessert",
+        "base": "dessert",
+        "en": "dessert"
+      },
+      {
+        "w": "siden",
+        "base": "siden",
+        "en": "since, because / (ved siden av = next to)"
+      },
+      {
+        "w": "måtte",
+        "base": "måtte",
+        "en": "had to"
+      },
+      {
+        "w": "vente",
+        "base": "vente",
+        "en": "wait"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "how, so"
+      },
+      {
+        "w": "hyggelig",
+        "base": "hyggelig",
+        "en": "nice, pleasant, friendly"
+      },
+      {
+        "w": "var",
+        "base": "være",
+        "en": "was, were"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "nødvendig",
+        "base": "nødvendig",
+        "en": "necessary"
+      },
+      {
+        "w": "jo",
+        "base": "jo",
+        "en": "yes (contradicting a negative)"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "(particle: jo da = oh yes, of course)"
+      },
+      {
+        "w": "selvfølgelig",
+        "base": "selvfølgelig",
+        "en": "of course"
+      },
+      {
+        "w": "bedre",
+        "base": "god",
+        "en": "better"
+      },
+      {
+        "w": "nå",
+        "base": "nå",
+        "en": "now"
+      },
+      {
+        "w": "mye",
+        "base": "mye",
+        "en": "much"
+      },
+      {
+        "w": "tusen",
+        "base": "tusen",
+        "en": "thousand (tusen takk = thanks a lot)"
+      }
+    ]
+  },
+  {
+    "id": "d13",
+    "title": "Jobbintervju",
+    "titleEn": "Job interview",
+    "level": "A2",
+    "situation": "You have a job interview at a small tech company.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Hanne",
+        "no": "Velkommen! Fant du fram greit?",
+        "en": "Welcome! Did you find your way OK?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ja, takk. Det var lett å finne.",
+        "en": "Yes, thanks. It was easy to find."
+      },
+      {
+        "s": "A",
+        "name": "Hanne",
+        "no": "Flott. Kan du fortelle litt om deg selv?",
+        "en": "Great. Can you tell me a bit about yourself?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ja. Jeg jobber med automatisering og AI. Jeg lager systemer som sparer tid for små bedrifter.",
+        "en": "Yes. I work with automation and AI. I build systems that save time for small businesses."
+      },
+      {
+        "s": "A",
+        "name": "Hanne",
+        "no": "Spennende! Hvilke verktøy bruker du?",
+        "en": "Exciting! Which tools do you use?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Mest Make og n8n, og jeg bygger chatboter med AI.",
+        "en": "Mostly Make and n8n, and I build chatbots with AI."
+      },
+      {
+        "s": "A",
+        "name": "Hanne",
+        "no": "Du snakker godt norsk! Hvor lenge har du lært?",
+        "en": "You speak good Norwegian! How long have you been learning?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Takk! I ett år. Jeg forstår mer enn jeg kan si.",
+        "en": "Thanks! For one year. I understand more than I can say."
+      },
+      {
+        "s": "A",
+        "name": "Hanne",
+        "no": "Det er helt normalt. Har du noen spørsmål til oss?",
+        "en": "That's completely normal. Do you have any questions for us?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ja. Hvordan ser en vanlig arbeidsdag ut?",
+        "en": "Yes. What does a normal working day look like?"
+      },
+      {
+        "s": "A",
+        "name": "Hanne",
+        "no": "Vi begynner som regel klokka åtte og går hjem rundt fire. Og på fredag er det kake!",
+        "en": "We usually start at eight and go home around four. And on Fridays there's cake!"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Det høres perfekt ut.",
+        "en": "That sounds perfect."
+      }
+    ],
+    "notes": [
+      "Norwegian interviews are informal: first names, a relaxed tone, a flat hierarchy.",
+      "Fant du fram greit? = did you find the place OK? A typical opener.",
+      "Som regel = usually, as a rule. Workdays often run 8-16.",
+      "Det høres ... ut = that sounds ... (høres bra ut = sounds good)."
+    ],
+    "glossary": [
+      {
+        "w": "velkommen",
+        "base": "velkommen",
+        "en": "welcome"
+      },
+      {
+        "w": "fant",
+        "base": "finne",
+        "en": "found (finne fram = find the way)"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "fram",
+        "base": "fram",
+        "en": "(finne fram = find the way)"
+      },
+      {
+        "w": "greit",
+        "base": "grei",
+        "en": "fine, OK"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks, please"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it / that / there"
+      },
+      {
+        "w": "var",
+        "base": "være",
+        "en": "was, were"
+      },
+      {
+        "w": "lett",
+        "base": "lett",
+        "en": "easy"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "finne",
+        "base": "finne",
+        "en": "find"
+      },
+      {
+        "w": "flott",
+        "base": "flott",
+        "en": "great"
+      },
+      {
+        "w": "kan",
+        "base": "kunne",
+        "en": "can"
+      },
+      {
+        "w": "fortelle",
+        "base": "fortelle",
+        "en": "tell"
+      },
+      {
+        "w": "litt",
+        "base": "litt",
+        "en": "a little, a bit"
+      },
+      {
+        "w": "om",
+        "base": "om",
+        "en": "about"
+      },
+      {
+        "w": "deg",
+        "base": "deg",
+        "en": "yourself (deg selv = yourself)"
+      },
+      {
+        "w": "selv",
+        "base": "selv",
+        "en": "self, himself (deg selv = yourself)"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "jobber",
+        "base": "jobbe",
+        "en": "work(s)"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "automatisering",
+        "base": "automatisering",
+        "en": "automation"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "ai",
+        "base": "AI",
+        "en": "AI"
+      },
+      {
+        "w": "lager",
+        "base": "lage",
+        "en": "make(s), build(s)"
+      },
+      {
+        "w": "systemer",
+        "base": "system",
+        "en": "systems"
+      },
+      {
+        "w": "som",
+        "base": "som",
+        "en": "that, which / as (som regel = usually)"
+      },
+      {
+        "w": "sparer",
+        "base": "spare",
+        "en": "save(s)"
+      },
+      {
+        "w": "tid",
+        "base": "tid",
+        "en": "time"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "for"
+      },
+      {
+        "w": "små",
+        "base": "liten",
+        "en": "small (plural)"
+      },
+      {
+        "w": "bedrifter",
+        "base": "bedrift",
+        "en": "businesses, companies"
+      },
+      {
+        "w": "spennende",
+        "base": "spennende",
+        "en": "exciting"
+      },
+      {
+        "w": "hvilke",
+        "base": "hvilken",
+        "en": "which (plural)"
+      },
+      {
+        "w": "verktøy",
+        "base": "verktøy",
+        "en": "tools"
+      },
+      {
+        "w": "bruker",
+        "base": "bruke",
+        "en": "use"
+      },
+      {
+        "w": "mest",
+        "base": "mest",
+        "en": "mostly, most"
+      },
+      {
+        "w": "make",
+        "base": "Make",
+        "en": "Make (automation tool)"
+      },
+      {
+        "w": "n8n",
+        "base": "n8n",
+        "en": "n8n (automation tool)"
+      },
+      {
+        "w": "bygger",
+        "base": "bygge",
+        "en": "build"
+      },
+      {
+        "w": "chatboter",
+        "base": "chatbot",
+        "en": "chatbots"
+      },
+      {
+        "w": "snakker",
+        "base": "snakke",
+        "en": "talk(s), speak(s)"
+      },
+      {
+        "w": "godt",
+        "base": "god",
+        "en": "good, well"
+      },
+      {
+        "w": "norsk",
+        "base": "norsk",
+        "en": "Norwegian"
+      },
+      {
+        "w": "hvor",
+        "base": "hvor",
+        "en": "where / how (hvor lenge = how long)"
+      },
+      {
+        "w": "lenge",
+        "base": "lenge",
+        "en": "long (time)"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "have (har du lært = have you been learning)"
+      },
+      {
+        "w": "lært",
+        "base": "lære",
+        "en": "learned"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "for (i ett år = for one year)"
+      },
+      {
+        "w": "ett",
+        "base": "en",
+        "en": "one"
+      },
+      {
+        "w": "år",
+        "base": "år",
+        "en": "year(s)"
+      },
+      {
+        "w": "forstår",
+        "base": "forstå",
+        "en": "understand(s)"
+      },
+      {
+        "w": "mer",
+        "base": "mer",
+        "en": "more"
+      },
+      {
+        "w": "enn",
+        "base": "enn",
+        "en": "than"
+      },
+      {
+        "w": "si",
+        "base": "si",
+        "en": "say"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "helt",
+        "base": "helt",
+        "en": "completely, totally"
+      },
+      {
+        "w": "normalt",
+        "base": "normal",
+        "en": "normal"
+      },
+      {
+        "w": "noen",
+        "base": "noen",
+        "en": "any"
+      },
+      {
+        "w": "spørsmål",
+        "base": "spørsmål",
+        "en": "question(s)"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "for, to"
+      },
+      {
+        "w": "oss",
+        "base": "oss",
+        "en": "us"
+      },
+      {
+        "w": "hvordan",
+        "base": "hvordan",
+        "en": "how"
+      },
+      {
+        "w": "ser",
+        "base": "se",
+        "en": "looks (ser ut = looks)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a"
+      },
+      {
+        "w": "vanlig",
+        "base": "vanlig",
+        "en": "regular, normal"
+      },
+      {
+        "w": "arbeidsdag",
+        "base": "arbeidsdag",
+        "en": "working day"
+      },
+      {
+        "w": "ut",
+        "base": "ut",
+        "en": "(se ut / høres ut = look / sound)"
+      },
+      {
+        "w": "vi",
+        "base": "vi",
+        "en": "we"
+      },
+      {
+        "w": "begynner",
+        "base": "begynne",
+        "en": "begin, start"
+      },
+      {
+        "w": "regel",
+        "base": "regel",
+        "en": "rule (som regel = usually)"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "åtte",
+        "base": "åtte",
+        "en": "eight"
+      },
+      {
+        "w": "går",
+        "base": "gå",
+        "en": "go"
+      },
+      {
+        "w": "hjem",
+        "base": "hjem",
+        "en": "home (direction)"
+      },
+      {
+        "w": "rundt",
+        "base": "rundt",
+        "en": "around"
+      },
+      {
+        "w": "fire",
+        "base": "fire",
+        "en": "four"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on"
+      },
+      {
+        "w": "fredag",
+        "base": "fredag",
+        "en": "Friday"
+      },
+      {
+        "w": "kake",
+        "base": "kake",
+        "en": "cake"
+      },
+      {
+        "w": "høres",
+        "base": "høres",
+        "en": "sounds (høres ut = sounds)"
+      },
+      {
+        "w": "perfekt",
+        "base": "perfekt",
+        "en": "perfect"
+      }
+    ]
+  },
+  {
+    "id": "d14",
+    "title": "Første date",
+    "titleEn": "First date",
+    "level": "A2",
+    "situation": "You meet your date at a bar in Oslo.",
+    "lines": [
+      {
+        "s": "A",
+        "name": "Sara",
+        "no": "Hei! Er det du som er Alex?",
+        "en": "Hi! Are you Alex?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Ja! Hei, Sara. Så hyggelig å møte deg.",
+        "en": "Yes! Hi, Sara. So nice to meet you."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "no": "I like måte. Har du ventet lenge?",
+        "en": "Likewise. Have you been waiting long?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Nei da, jeg kom akkurat. Hva vil du ha å drikke?",
+        "en": "No, not at all, I just got here. What would you like to drink?"
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "no": "Jeg tar et glass hvitvin, tror jeg.",
+        "en": "I'll have a glass of white wine, I think."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Da tar jeg det samme.",
+        "en": "Then I'll have the same."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "no": "Du skrev at du jobber med AI. Hva gjør du egentlig?",
+        "en": "You wrote that you work with AI. What do you actually do?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Jeg lager systemer som gjør kjedelige oppgaver automatisk. Liksom en digital assistent.",
+        "en": "I build systems that do boring tasks automatically. Kind of like a digital assistant."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "no": "Kult! Kan du lage en som vasker opp også?",
+        "en": "Cool! Can you make one that does the dishes too?"
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Haha, ikke ennå. Men jeg jobber med saken.",
+        "en": "Haha, not yet. But I'm working on it."
+      },
+      {
+        "s": "A",
+        "name": "Sara",
+        "no": "Haha! Skål, da.",
+        "en": "Haha! Cheers, then."
+      },
+      {
+        "s": "B",
+        "name": "Du",
+        "no": "Skål!",
+        "en": "Cheers!"
+      }
+    ],
+    "notes": [
+      "Er det du som er ...? = the natural way to check if someone is the person you're meeting.",
+      "Nei da = 'no, not at all', a friendly reassuring no.",
+      "Liksom = 'like, sort of'. Very common filler in casual speech.",
+      "Jeg jobber med saken = I'm on it (lit. 'I'm working on the case')."
+    ],
+    "glossary": [
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it / the (det samme = the same)"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "som",
+        "base": "som",
+        "en": "who / that"
+      },
+      {
+        "w": "alex",
+        "base": "Alex",
+        "en": "Alex (name)"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "sara",
+        "base": "Sara",
+        "en": "Sara (name)"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "so"
+      },
+      {
+        "w": "hyggelig",
+        "base": "hyggelig",
+        "en": "nice, pleasant, friendly"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "møte",
+        "base": "møte",
+        "en": "meet"
+      },
+      {
+        "w": "deg",
+        "base": "deg",
+        "en": "you"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in (i like måte = likewise)"
+      },
+      {
+        "w": "like",
+        "base": "lik",
+        "en": "same (i like måte = likewise)"
+      },
+      {
+        "w": "måte",
+        "base": "måte",
+        "en": "way (i like måte = same to you)"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "has, have"
+      },
+      {
+        "w": "ventet",
+        "base": "vente",
+        "en": "waited"
+      },
+      {
+        "w": "lenge",
+        "base": "lenge",
+        "en": "long (time)"
+      },
+      {
+        "w": "nei",
+        "base": "nei",
+        "en": "no"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "(nei da = not at all) / then"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "kom",
+        "base": "komme",
+        "en": "came, arrived"
+      },
+      {
+        "w": "akkurat",
+        "base": "akkurat",
+        "en": "just (now)"
+      },
+      {
+        "w": "hva",
+        "base": "hva",
+        "en": "what"
+      },
+      {
+        "w": "vil",
+        "base": "ville",
+        "en": "want(s), will"
+      },
+      {
+        "w": "ha",
+        "base": "ha",
+        "en": "have"
+      },
+      {
+        "w": "drikke",
+        "base": "drikke",
+        "en": "drink"
+      },
+      {
+        "w": "tar",
+        "base": "ta",
+        "en": "take, have (ordering)"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a"
+      },
+      {
+        "w": "glass",
+        "base": "glass",
+        "en": "glass"
+      },
+      {
+        "w": "hvitvin",
+        "base": "hvitvin",
+        "en": "white wine"
+      },
+      {
+        "w": "tror",
+        "base": "tro",
+        "en": "think, believe"
+      },
+      {
+        "w": "samme",
+        "base": "samme",
+        "en": "same"
+      },
+      {
+        "w": "skrev",
+        "base": "skrive",
+        "en": "wrote"
+      },
+      {
+        "w": "at",
+        "base": "at",
+        "en": "that"
+      },
+      {
+        "w": "jobber",
+        "base": "jobbe",
+        "en": "work(s)"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with / on (jobbe med = work with / on)"
+      },
+      {
+        "w": "ai",
+        "base": "AI",
+        "en": "AI"
+      },
+      {
+        "w": "gjør",
+        "base": "gjøre",
+        "en": "do(es)"
+      },
+      {
+        "w": "egentlig",
+        "base": "egentlig",
+        "en": "actually, really"
+      },
+      {
+        "w": "lager",
+        "base": "lage",
+        "en": "make(s), build(s)"
+      },
+      {
+        "w": "systemer",
+        "base": "system",
+        "en": "systems"
+      },
+      {
+        "w": "kjedelige",
+        "base": "kjedelig",
+        "en": "boring"
+      },
+      {
+        "w": "oppgaver",
+        "base": "oppgave",
+        "en": "tasks"
+      },
+      {
+        "w": "automatisk",
+        "base": "automatisk",
+        "en": "automatically"
+      },
+      {
+        "w": "liksom",
+        "base": "liksom",
+        "en": "like, sort of"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a / one"
+      },
+      {
+        "w": "digital",
+        "base": "digital",
+        "en": "digital"
+      },
+      {
+        "w": "assistent",
+        "base": "assistent",
+        "en": "assistant"
+      },
+      {
+        "w": "kult",
+        "base": "kul",
+        "en": "cool"
+      },
+      {
+        "w": "kan",
+        "base": "kunne",
+        "en": "can"
+      },
+      {
+        "w": "lage",
+        "base": "lage",
+        "en": "make"
+      },
+      {
+        "w": "vasker",
+        "base": "vaske",
+        "en": "washes (vaske opp = do the dishes)"
+      },
+      {
+        "w": "opp",
+        "base": "opp",
+        "en": "up (vaske opp = do the dishes)"
+      },
+      {
+        "w": "også",
+        "base": "også",
+        "en": "also, too"
+      },
+      {
+        "w": "haha",
+        "base": "haha",
+        "en": "haha"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "ennå",
+        "base": "ennå",
+        "en": "yet"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "saken",
+        "base": "sak",
+        "en": "the case, the matter"
+      },
+      {
+        "w": "skål",
+        "base": "skål",
+        "en": "cheers"
+      }
+    ]
+  }
+]

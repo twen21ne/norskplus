@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "g01",
+    "title": "I am, you are: å være",
+    "level": "A0",
+    "summary": "Say who you are and where you're from with jeg er, du er, vi er.",
+    "sections": [
+      {
+        "h": "The personal pronouns",
+        "body": "These are the words for I, you, he and so on: **jeg** (I), **du** (you), **han** (he), **hun** (she), **den/det** (it), **vi** (we), **dere** (you, more than one person), **de** (they).",
+        "examples": [
+          {"no": "Jeg er Anna.", "en": "I am Anna."},
+          {"no": "Hun er fra Bergen.", "en": "She is from Bergen."}
+        ]
+      },
+      {
+        "h": "One form for everyone: er",
+        "body": "**Å være** means to be. In the present tense it is **er** for every person: jeg er, du er, vi er, de er. No am / is / are to learn!",
+        "examples": [
+          {"no": "Jeg er fra Ukraina.", "en": "I am from Ukraine."},
+          {"no": "Du er hyggelig.", "en": "You are nice."},
+          {"no": "Vi er i Oslo.", "en": "We are in Oslo."},
+          {"no": "De er hjemme.", "en": "They are at home."}
+        ]
+      },
+      {
+        "h": "dere or de?",
+        "body": "**Dere** is 'you' when you talk to two or more people. **De** means 'they' and is pronounced like 'dee'.",
+        "examples": [
+          {"no": "Hvor er dere?", "en": "Where are you (all)?"},
+          {"no": "De er studenter.", "en": "They are students."}
+        ]
+      },
+      {
+        "h": "it: den or det",
+        "body": "Use **den** for en/ei words and **det** for et words (you'll learn these in lesson 3). **Det** is also the general 'it': Det er kaldt.",
+        "examples": [
+          {"no": "Bilen? Den er ny.", "en": "The car? It is new."},
+          {"no": "Det er kaldt i dag.", "en": "It is cold today."}
+        ]
+      }
+    ],
+    "tip": "Jobs come without 'a': **Jeg er lærer** (I am a teacher), not 'Jeg er en lærer'. Also: jeg sounds like 'yai'.",
+    "quiz": [
+      {"type": "mc", "q": "Choose: Hun ___ lærer.", "options": ["er", "være", "erer"], "answer": 0, "explain": "The present tense of å være is er for everyone. And no 'en' before a job."},
+      {"type": "mc", "q": "Which word means 'we'?", "options": ["vi", "dere", "de"], "answer": 0, "explain": "vi = we, dere = you (plural), de = they."},
+      {"type": "mc", "q": "You ask three friends: 'Where are you?'", "options": ["Hvor er dere?", "Hvor er de?", "Hvor er du?"], "answer": 0, "explain": "dere is 'you' for more than one person."},
+      {"type": "fill", "q": "Jeg ___ fra Ukraina.", "answer": "er", "alts": [], "en": "I am from Ukraine.", "explain": "er is the only present form of å være."},
+      {"type": "fill", "q": "Bilen er gammel, men ___ er fin.", "answer": "den", "alts": [], "en": "The car is old, but it is nice.", "explain": "en bil is an en word, so 'it' is den."},
+      {"type": "order", "no": "Vi er fra Ukraina", "en": "We are from Ukraine", "explain": "Subject, then er, then the rest."}
+    ]
+  },
+  {
+    "id": "g02",
+    "title": "Present tense: just add -r",
+    "level": "A0",
+    "summary": "Use any regular verb in the present tense, for every person, with one simple rule.",
+    "sections": [
+      {
+        "h": "The basic form: å + verb",
+        "body": "In the dictionary, verbs have **å** (to) in front: å snakke (to speak), å bo (to live), å spise (to eat).",
+        "examples": [
+          {"no": "Jeg liker å lese.", "en": "I like to read."},
+          {"no": "Det er fint å bo her.", "en": "It's nice to live here."}
+        ]
+      },
+      {
+        "h": "Add -r. That's it.",
+        "body": "For the present tense, drop å and add **-r**: snakke → snakker, bo → bor. The form is the **same for every person**.",
+        "examples": [
+          {"no": "Jeg snakker engelsk.", "en": "I speak English."},
+          {"no": "Hun bor i Bergen.", "en": "She lives in Bergen."},
+          {"no": "Vi jobber i dag.", "en": "We are working today."},
+          {"no": "De spiser lunsj.", "en": "They are eating lunch."}
+        ]
+      },
+      {
+        "h": "A few short irregulars",
+        "body": "Some very common verbs are irregular: **er** (være), **har** (ha), **gjør** (gjøre), **sier** (si), **vet** (vite), **spør** (spørre).",
+        "examples": [
+          {"no": "Jeg har en katt.", "en": "I have a cat."},
+          {"no": "Hva gjør du?", "en": "What are you doing?"},
+          {"no": "Jeg vet ikke.", "en": "I don't know."}
+        ]
+      },
+      {
+        "h": "One tense, many meanings",
+        "body": "There is no -ing form. **Jeg spiser** means 'I eat' and 'I am eating'. With a time word, it can even mean the future.",
+        "examples": [
+          {"no": "Jeg spiser nå.", "en": "I'm eating now."},
+          {"no": "Jeg reiser i morgen.", "en": "I'm leaving tomorrow."}
+        ]
+      }
+    ],
+    "tip": "Unlike Ukrainian, verbs never change by person: jeg snakker, vi snakker, de snakker. Enjoy the break!",
+    "quiz": [
+      {"type": "fill", "q": "Vi ___ (bo) i Oslo.", "answer": "bor", "alts": [], "en": "We live in Oslo.", "explain": "bo + r = bor, same for all persons."},
+      {"type": "fill", "q": "Hun ___ (snakke) norsk.", "answer": "snakker", "alts": [], "en": "She speaks Norwegian.", "explain": "snakke + r = snakker."},
+      {"type": "mc", "q": "How do you say 'I am reading'?", "options": ["Jeg leser.", "Jeg er leser.", "Jeg er lesing."], "answer": 0, "explain": "Norwegian has no -ing form. 'Jeg er leser' would mean 'I am a reader'."},
+      {"type": "mc", "q": "Hva ___ du? (What are you doing?)", "options": ["gjør", "gjører", "gjøre"], "answer": 0, "explain": "gjøre is irregular: the present is gjør."},
+      {"type": "fill", "q": "Jeg ___ (ha) to barn.", "answer": "har", "alts": [], "en": "I have two children.", "explain": "ha → har."},
+      {"type": "order", "no": "Hva gjør du i dag", "en": "What are you doing today", "explain": "Question word, verb, subject, then time."}
+    ]
+  },
+  {
+    "id": "g03",
+    "title": "a / an: en, ei, et",
+    "level": "A0",
+    "summary": "Know the three Norwegian words for 'a' and which nouns take which.",
+    "sections": [
+      {
+        "h": "Three genders",
+        "body": "Every noun is **en** (masculine), **ei** (feminine) or **et** (neuter). It's just a grammar label, not about meaning. Learn the article with each new word.",
+        "examples": [
+          {"no": "en bil", "en": "a car"},
+          {"no": "ei bok", "en": "a book"},
+          {"no": "et hus", "en": "a house"}
+        ]
+      },
+      {
+        "h": "en is the biggest group",
+        "body": "Most nouns are en words. In Bokmål you may use **en** for all feminine words too: en bok is also correct. Many people still say ei jente, ei hytte.",
+        "examples": [
+          {"no": "Jeg har en bil.", "en": "I have a car."},
+          {"no": "Vi har ei hytte på fjellet.", "en": "We have a cabin in the mountains."},
+          {"no": "Hun leser en bok.", "en": "She is reading a book."}
+        ]
+      },
+      {
+        "h": "et words",
+        "body": "About one in four nouns is an et word. Many are very common: et hus, et barn, et eple, et år, et land.",
+        "examples": [
+          {"no": "Vi har et barn.", "en": "We have a child."},
+          {"no": "Jeg spiser et eple.", "en": "I am eating an apple."}
+        ]
+      },
+      {
+        "h": "ett = one",
+        "body": "The number one is **en** with en words, but **ett** (two t's) with et words.",
+        "examples": [
+          {"no": "Vi har ett barn og en hund.", "en": "We have one child and a dog."},
+          {"no": "Det tar en time.", "en": "It takes one hour."}
+        ]
+      }
+    ],
+    "tip": "Learn nouns as pairs: not 'hus' but '**et hus**'. If you guess wrong, natives still understand you.",
+    "quiz": [
+      {"type": "mc", "q": "___ hus", "options": ["et", "en", "ei"], "answer": 0, "explain": "hus is an et word."},
+      {"type": "mc", "q": "Which is true in Bokmål?", "options": ["en bok and ei bok are both correct", "only ei bok is correct", "et bok is correct"], "answer": 0, "explain": "Feminine words may always use en in Bokmål."},
+      {"type": "fill", "q": "Jeg har ___ bil.", "answer": "en", "alts": [], "en": "I have a car.", "explain": "bil is an en word."},
+      {"type": "fill", "q": "Hun spiser ___ eple.", "answer": "et", "alts": [], "en": "She is eating an apple.", "explain": "eple is an et word."},
+      {"type": "mc", "q": "'one child' is...", "options": ["ett barn", "en barn", "ei barn"], "answer": 0, "explain": "barn is an et word, so 'one' is written ett."},
+      {"type": "order", "no": "Vi har et hus i Bergen", "en": "We have a house in Bergen", "explain": "Subject, verb, object, place."}
+    ]
+  },
+  {
+    "id": "g04",
+    "title": "The car, the book, the house",
+    "level": "A0",
+    "summary": "Say 'the' the Norwegian way: as an ending on the noun.",
+    "sections": [
+      {
+        "h": "'The' goes at the end",
+        "body": "There is no separate word for 'the'. You add an ending: **-en** for en words, **-a** for ei words, **-et** for et words.",
+        "examples": [
+          {"no": "en bil → bilen", "en": "a car → the car"},
+          {"no": "ei bok → boka", "en": "a book → the book"},
+          {"no": "et hus → huset", "en": "a house → the house"}
+        ]
+      },
+      {
+        "h": "Feminine: -a or -en",
+        "body": "Feminine words get **-a**: boka, jenta, hytta. If you treat them as en words, you write **-en**: boken. Both are correct; -a is more common in speech.",
+        "examples": [
+          {"no": "Boka ligger på bordet.", "en": "The book is on the table."},
+          {"no": "Jenta heter Ida.", "en": "The girl is called Ida."}
+        ]
+      },
+      {
+        "h": "Words ending in -e",
+        "body": "If the noun ends in -e, just add -n, -t, or swap -e for -a: en time → timen, et eple → eplet, ei jente → jenta.",
+        "examples": [
+          {"no": "Eplet er rødt.", "en": "The apple is red."},
+          {"no": "Timen begynner nå.", "en": "The lesson starts now."}
+        ]
+      },
+      {
+        "h": "When to use it",
+        "body": "Just like English 'the': for something specific or already mentioned.",
+        "examples": [
+          {"no": "Jeg har en hund. Hunden heter Max.", "en": "I have a dog. The dog is called Max."},
+          {"no": "Hvor er toalettet?", "en": "Where is the toilet?"}
+        ]
+      }
+    ],
+    "tip": "Never combine them: 'et huset' is wrong. It's either **et hus** (a house) or **huset** (the house).",
+    "quiz": [
+      {"type": "mc", "q": "the car", "options": ["bilen", "en bil", "bilet"], "answer": 0, "explain": "bil is an en word: add -en."},
+      {"type": "mc", "q": "the house", "options": ["huset", "husen", "et huset"], "answer": 0, "explain": "hus is an et word: add -et."},
+      {"type": "fill", "q": "Jeg har en katt, og ___ er svart. (the cat)", "answer": "katten", "alts": [], "en": "I have a cat, and the cat is black.", "explain": "Already mentioned, so definite: katt + en."},
+      {"type": "fill", "q": "Hvor er ___? (the toilet: et toalett)", "answer": "toalettet", "alts": [], "en": "Where is the toilet?", "explain": "et word: add -et."},
+      {"type": "fill", "q": "Kan du lese ___? (the book: ei bok)", "answer": "boka", "alts": ["boken"], "en": "Can you read the book?", "explain": "Feminine: boka, or boken if you use en."},
+      {"type": "order", "no": "Boka ligger på bordet", "en": "The book is lying on the table", "explain": "Both nouns are definite: boka, bordet."}
+    ]
+  },
+  {
+    "id": "g05",
+    "title": "More than one: plurals",
+    "level": "A0",
+    "summary": "Make nouns plural, and say 'the cars', 'the children'.",
+    "sections": [
+      {
+        "h": "Most nouns: -er",
+        "body": "Most nouns add **-er** in the plural: en bil → biler, ei jente → jenter, en dag → dager.",
+        "examples": [
+          {"no": "Vi har to biler.", "en": "We have two cars."},
+          {"no": "Det er mange jenter i klassen.", "en": "There are many girls in the class."}
+        ]
+      },
+      {
+        "h": "Short et words: no ending",
+        "body": "One-syllable et words usually don't change: et hus → hus, et barn → barn, et år → år. Longer et words take -er: et eple → epler.",
+        "examples": [
+          {"no": "De har to barn.", "en": "They have two children."},
+          {"no": "Vi kjøper fire epler.", "en": "We're buying four apples."}
+        ]
+      },
+      {
+        "h": "'The cars': -ene",
+        "body": "For the definite plural, add **-ene**: bilene, jentene, husene. Watch out: et barn → **barna** (the children).",
+        "examples": [
+          {"no": "Bilene er nye.", "en": "The cars are new."},
+          {"no": "Barna sover.", "en": "The children are sleeping."}
+        ]
+      },
+      {
+        "h": "Irregular ones",
+        "body": "Some common nouns change the vowel: en mann → **menn**, ei bok → **bøker**, en bror → **brødre**, en fot → **føtter**. Nouns ending in -er add -e: en lærer → lærere → lærerne.",
+        "examples": [
+          {"no": "Det er tre menn her.", "en": "There are three men here."},
+          {"no": "Jeg har mange bøker.", "en": "I have many books."},
+          {"no": "Lærerne er snille.", "en": "The teachers are kind."}
+        ]
+      }
+    ],
+    "tip": "Learn four forms at once: **en bil – bilen – biler – bilene**. Say them out loud for each new noun.",
+    "quiz": [
+      {"type": "mc", "q": "two cars", "options": ["to biler", "to bil", "to bilene"], "answer": 0, "explain": "Most nouns add -er."},
+      {"type": "mc", "q": "three houses", "options": ["tre hus", "tre huser", "tre huset"], "answer": 0, "explain": "Short et words have no plural ending."},
+      {"type": "fill", "q": "Nå leker ___ ute. (the children)", "answer": "barna", "alts": [], "en": "Now the children are playing outside.", "explain": "barn has the special definite plural barna."},
+      {"type": "fill", "q": "Jeg har mange ___ (bok).", "answer": "bøker", "alts": [], "en": "I have many books.", "explain": "bok is irregular: bøker."},
+      {"type": "mc", "q": "the cars", "options": ["bilene", "bilerne", "bilen"], "answer": 0, "explain": "Definite plural: -ene."},
+      {"type": "fill", "q": "Det er to ___ (mann) i bilen.", "answer": "menn", "alts": [], "en": "There are two men in the car.", "explain": "mann → menn, like English man → men."},
+      {"type": "order", "no": "Barna spiser epler i hagen", "en": "The children are eating apples in the garden", "explain": "Subject, verb, object, place."}
+    ]
+  },
+  {
+    "id": "g06",
+    "title": "Saying no: ikke",
+    "level": "A0",
+    "summary": "Make negative sentences and put ikke in the right place.",
+    "sections": [
+      {
+        "h": "ikke comes after the verb",
+        "body": "**Ikke** means not. In a normal sentence it comes right **after the verb**.",
+        "examples": [
+          {"no": "Jeg snakker ikke svensk.", "en": "I don't speak Swedish."},
+          {"no": "Hun er ikke hjemme.", "en": "She isn't at home."},
+          {"no": "Vi liker ikke kaffe.", "en": "We don't like coffee."}
+        ]
+      },
+      {
+        "h": "Two verbs? After the first",
+        "body": "With helper verbs like kan, vil, må or har, ikke comes after the **first** verb. No 'do' needed, ever.",
+        "examples": [
+          {"no": "Jeg kan ikke komme i dag.", "en": "I can't come today."},
+          {"no": "Jeg har ikke spist.", "en": "I haven't eaten."}
+        ]
+      },
+      {
+        "h": "Sentence starts with something else",
+        "body": "If the sentence starts with a time word like I dag, the verb comes second, then the subject, then ikke.",
+        "examples": [
+          {"no": "I dag jobber jeg ikke.", "en": "I'm not working today."},
+          {"no": "Nå regner det ikke.", "en": "It's not raining now."}
+        ]
+      },
+      {
+        "h": "ingen = no, none",
+        "body": "**Ingen** means no / not any / nobody. With some nouns, natives just use ikke: Jeg har ikke tid.",
+        "examples": [
+          {"no": "Det er ingen her.", "en": "There's nobody here."},
+          {"no": "Jeg har ikke tid.", "en": "I don't have time."}
+        ]
+      }
+    ],
+    "tip": "Common mistake: 'Jeg ikke snakker'. In a main sentence it's always verb first, then ikke: **Jeg snakker ikke**.",
+    "quiz": [
+      {"type": "mc", "q": "I don't speak Swedish.", "options": ["Jeg snakker ikke svensk.", "Jeg ikke snakker svensk.", "Ikke jeg snakker svensk."], "answer": 0, "explain": "ikke goes right after the verb."},
+      {"type": "mc", "q": "I can't come.", "options": ["Jeg kan ikke komme.", "Jeg kan komme ikke.", "Jeg ikke kan komme."], "answer": 0, "explain": "ikke goes after the first verb (kan)."},
+      {"type": "fill", "q": "Hun er ___ hjemme.", "answer": "ikke", "alts": [], "en": "She is not at home.", "explain": "ikke = not, right after er."},
+      {"type": "mc", "q": "It's not raining now.", "options": ["Nå regner det ikke.", "Nå regner ikke det.", "Nå det regner ikke."], "answer": 0, "explain": "Verb second, then the subject det, then ikke."},
+      {"type": "order", "no": "Jeg har ikke tid i dag", "en": "I don't have time today", "explain": "ikke after the verb har."},
+      {"type": "order", "no": "I dag jobber jeg ikke", "en": "Today I'm not working", "explain": "Verb second, subject, then ikke."}
+    ]
+  },
+  {
+    "id": "g07",
+    "title": "Asking questions",
+    "level": "A0",
+    "summary": "Ask yes/no questions and use the key question words.",
+    "sections": [
+      {
+        "h": "Yes/no: verb first",
+        "body": "Just put the verb first: Du snakker norsk → **Snakker du** norsk? No 'do' needed.",
+        "examples": [
+          {"no": "Snakker du engelsk?", "en": "Do you speak English?"},
+          {"no": "Er du sulten?", "en": "Are you hungry?"},
+          {"no": "Har du tid?", "en": "Do you have time?"}
+        ]
+      },
+      {
+        "h": "Question words",
+        "body": "**hva** (what), **hvem** (who), **hvor** (where), **når** (when), **hvorfor** (why), **hvordan** (how). The h is silent: hva sounds like 'va'.",
+        "examples": [
+          {"no": "Hva heter du?", "en": "What's your name?"},
+          {"no": "Hvor bor du?", "en": "Where do you live?"},
+          {"no": "Når kommer bussen?", "en": "When is the bus coming?"},
+          {"no": "Hvorfor er du trøtt?", "en": "Why are you tired?"}
+        ]
+      },
+      {
+        "h": "Question word + verb + subject",
+        "body": "After a question word comes the verb, then the subject. Also useful: **hvor mye** (how much), **hvor mange** (how many), **hvor gammel** (how old).",
+        "examples": [
+          {"no": "Hvor mye koster det?", "en": "How much does it cost?"},
+          {"no": "Hvor gammel er du?", "en": "How old are you?"},
+          {"no": "Hvordan går det?", "en": "How's it going?"}
+        ]
+      },
+      {
+        "h": "Ja, nei and jo!",
+        "body": "If someone asks a question with **ikke** and you mean yes, answer **jo**, not ja.",
+        "examples": [
+          {"no": "Kommer du ikke? – Jo, jeg kommer!", "en": "Aren't you coming? – Yes, I am!"},
+          {"no": "Har du ikke spist? – Jo.", "en": "Haven't you eaten? – Yes, I have."}
+        ]
+      }
+    ],
+    "tip": "**Jo** is a magic little word: it says 'yes' against a 'not' question. Answering 'ja' there sounds odd to natives.",
+    "quiz": [
+      {"type": "mc", "q": "Do you speak English?", "options": ["Snakker du engelsk?", "Gjør du snakke engelsk?", "Snakk du engelsk?"], "answer": 0, "explain": "Verb first, no 'do' word."},
+      {"type": "mc", "q": "Where do you live?", "options": ["Hvor bor du?", "Hvor du bor?", "Hva bor du?"], "answer": 0, "explain": "Question word, verb, subject."},
+      {"type": "fill", "q": "___ heter du?", "answer": "hva", "alts": [], "en": "What is your name?", "explain": "hva = what. Hva heter du? literally 'What are you called?'"},
+      {"type": "fill", "q": "___ mye koster det?", "answer": "hvor", "alts": [], "en": "How much does it cost?", "explain": "hvor mye = how much."},
+      {"type": "mc", "q": "Er du ikke sulten? – ___, jeg er sulten!", "options": ["Jo", "Ja", "Nei"], "answer": 0, "explain": "Yes to a negative question = jo."},
+      {"type": "order", "no": "Hvor kommer du fra", "en": "Where do you come from", "explain": "Question word, verb, subject, and fra at the end."}
+    ]
+  },
+  {
+    "id": "g08",
+    "title": "The verb is always second",
+    "level": "A1",
+    "summary": "Start sentences with time or place words and keep the verb in second position.",
+    "sections": [
+      {
+        "h": "Rule V2",
+        "body": "In a main sentence, the verb sits in **position 2**. Position 1 can be the subject or something else.",
+        "examples": [
+          {"no": "Jeg spiser fisk i dag.", "en": "I'm eating fish today."},
+          {"no": "I dag spiser jeg fisk.", "en": "Today I'm eating fish."}
+        ]
+      },
+      {
+        "h": "Start with time or place → swap",
+        "body": "If you start with I dag, Nå, I morgen, I Norge..., the subject moves **after** the verb.",
+        "examples": [
+          {"no": "Nå bor jeg i Oslo.", "en": "Now I live in Oslo."},
+          {"no": "I morgen skal vi på kino.", "en": "Tomorrow we're going to the cinema."},
+          {"no": "I Norge drikker folk mye kaffe.", "en": "In Norway people drink a lot of coffee."}
+        ]
+      },
+      {
+        "h": "Position 1 can be long",
+        "body": "Position 1 can be several words, even a whole clause. It still counts as one block.",
+        "examples": [
+          {"no": "Om sommeren bader vi i sjøen.", "en": "In summer we swim in the sea."},
+          {"no": "Etter jobben trener hun.", "en": "After work she works out."},
+          {"no": "Når jeg kommer hjem, lager jeg middag.", "en": "When I get home, I make dinner."}
+        ]
+      },
+      {
+        "h": "og, men, eller don't count",
+        "body": "Linking words like **og** (and), **men** (but), **eller** (or) sit outside the count.",
+        "examples": [
+          {"no": "Det regner, men vi går ut.", "en": "It's raining, but we're going out."},
+          {"no": "Hun er hjemme, og han er på jobb.", "en": "She is at home, and he is at work."}
+        ]
+      }
+    ],
+    "tip": "Think of the verb as glued to spot 2. Wrong: 'I dag jeg spiser'. Right: '**I dag spiser jeg**'.",
+    "quiz": [
+      {"type": "mc", "q": "Today I'm working.", "options": ["I dag jobber jeg.", "I dag jeg jobber.", "Jobber i dag jeg."], "answer": 0, "explain": "I dag is position 1, so the verb comes next."},
+      {"type": "mc", "q": "In summer we swim.", "options": ["Om sommeren bader vi.", "Om sommeren vi bader.", "Vi om sommeren bader."], "answer": 0, "explain": "Om sommeren is one block in position 1. Verb second."},
+      {"type": "order", "no": "I dag spiser jeg fisk", "en": "Today I eat fish", "explain": "Verb second: I dag + spiser + jeg."},
+      {"type": "fill", "q": "I morgen ___ jeg til Bergen. (reise)", "answer": "reiser", "alts": [], "en": "Tomorrow I'm travelling to Bergen.", "explain": "Verb second, right after I morgen."},
+      {"type": "order", "no": "Nå bor hun i sentrum", "en": "Now she lives in the city centre", "explain": "Nå in position 1, then the verb bor."},
+      {"type": "order", "no": "Etter jobben trener hun", "en": "After work she works out", "explain": "Etter jobben is one block; verb second."}
+    ]
+  },
+  {
+    "id": "g09",
+    "title": "Can, want, must: modal verbs",
+    "level": "A1",
+    "summary": "Use kan, vil, skal, må and bør to talk about ability, wishes, plans and duties.",
+    "sections": [
+      {
+        "h": "Modal + verb without å",
+        "body": "Modal verbs are helpers. After them, use the basic verb **without å**: Jeg kan **svømme**. The modals themselves have no -r.",
+        "examples": [
+          {"no": "Jeg kan snakke engelsk.", "en": "I can speak English."},
+          {"no": "Vi skal spise nå.", "en": "We're going to eat now."}
+        ]
+      },
+      {
+        "h": "What they mean",
+        "body": "**kan** = can, **vil** = want to, **skal** = going to / shall, **må** = must, have to, **bør** = should.",
+        "examples": [
+          {"no": "Jeg vil lære norsk.", "en": "I want to learn Norwegian."},
+          {"no": "Du må komme!", "en": "You have to come!"},
+          {"no": "Du bør sove mer.", "en": "You should sleep more."},
+          {"no": "Skal vi gå?", "en": "Shall we go?"}
+        ]
+      },
+      {
+        "h": "Ordering: Kan jeg få...?",
+        "body": "**Vil ha** = want (a thing). To ask politely, say **Kan jeg få...?** (Can I have...?)",
+        "examples": [
+          {"no": "Kan jeg få en kaffe?", "en": "Can I have a coffee?"},
+          {"no": "Barna vil ha is.", "en": "The kids want ice cream."},
+          {"no": "Kan du hjelpe meg?", "en": "Can you help me?"}
+        ]
+      },
+      {
+        "h": "må ikke vs. trenger ikke",
+        "body": "**Du må ikke** means 'you must NOT'. For 'you don't have to', say **Du trenger ikke**.",
+        "examples": [
+          {"no": "Du må ikke parkere her.", "en": "You must not park here."},
+          {"no": "Du trenger ikke å komme.", "en": "You don't have to come."}
+        ]
+      }
+    ],
+    "tip": "'Vil' is not 'will'! **Jeg vil spise** = I want to eat. For plans, use **skal**.",
+    "quiz": [
+      {"type": "mc", "q": "Jeg kan ___ norsk.", "options": ["snakke", "å snakke", "snakker"], "answer": 0, "explain": "After a modal: basic verb without å."},
+      {"type": "mc", "q": "You must NOT smoke here: Du ___ ikke røyke her.", "options": ["må", "trenger", "vil"], "answer": 0, "explain": "må ikke = must not. trenger ikke = don't have to."},
+      {"type": "mc", "q": "Polite at a café:", "options": ["Kan jeg få en kaffe?", "Jeg vil kaffe.", "Gi meg kaffe."], "answer": 0, "explain": "Kan jeg få...? is the standard polite request."},
+      {"type": "fill", "q": "Jeg ___ lære norsk. (want to)", "answer": "vil", "alts": [], "en": "I want to learn Norwegian.", "explain": "vil = want to."},
+      {"type": "fill", "q": "Du ___ sove mer. (should)", "answer": "bør", "alts": [], "en": "You should sleep more.", "explain": "bør = should."},
+      {"type": "order", "no": "Hun vil ikke danse", "en": "She doesn't want to dance", "explain": "ikke after the first verb (vil)."}
+    ]
+  },
+  {
+    "id": "g10",
+    "title": "Me, you, him: object pronouns",
+    "level": "A1",
+    "summary": "Say 'help me', 'I love you', 'call them' correctly.",
+    "sections": [
+      {
+        "h": "The object forms",
+        "body": "When a person receives the action, use: **meg** (me), **deg** (you), **ham/han** (him), **henne** (her), **den/det** (it), **oss** (us), **dere** (you all), **dem** (them).",
+        "examples": [
+          {"no": "Kan du hjelpe meg?", "en": "Can you help me?"},
+          {"no": "Jeg elsker deg.", "en": "I love you."},
+          {"no": "Vi treffer dem i morgen.", "en": "We're meeting them tomorrow."}
+        ]
+      },
+      {
+        "h": "ham or han?",
+        "body": "For 'him', both **ham** and **han** are correct Bokmål. Many people say han in speech.",
+        "examples": [
+          {"no": "Kjenner du ham?", "en": "Do you know him?"},
+          {"no": "Jeg ringer han i kveld.", "en": "I'll call him tonight."}
+        ]
+      },
+      {
+        "h": "After small words too",
+        "body": "Use the object form after prepositions like **med** (with), **til** (to), **hos** (at someone's place).",
+        "examples": [
+          {"no": "Vil du bli med meg?", "en": "Do you want to come with me?"},
+          {"no": "Dette er til deg.", "en": "This is for you."},
+          {"no": "Middagen er hos oss.", "en": "Dinner is at our place."}
+        ]
+      }
+    ],
+    "tip": "**Meg, deg, seg** sound like 'mai, dai, sai'. And **de** (they) vs **dem** (them): natives mix them up too, so relax.",
+    "quiz": [
+      {"type": "mc", "q": "Can you help me?", "options": ["Kan du hjelpe meg?", "Kan du hjelpe jeg?", "Kan du hjelpe min?"], "answer": 0, "explain": "Object form of jeg is meg."},
+      {"type": "mc", "q": "I love you. (to one person)", "options": ["Jeg elsker deg.", "Jeg elsker du.", "Jeg elsker dem."], "answer": 0, "explain": "Object form of du is deg."},
+      {"type": "fill", "q": "Vi besøker ___ i morgen. (them)", "answer": "dem", "alts": [], "en": "We're visiting them tomorrow.", "explain": "de (they) → dem (them)."},
+      {"type": "fill", "q": "Hun ringer ___ i kveld. (us)", "answer": "oss", "alts": [], "en": "She's calling us tonight.", "explain": "vi → oss."},
+      {"type": "fill", "q": "Dette er til ___. (you, one person)", "answer": "deg", "alts": [], "en": "This is for you.", "explain": "After til, use the object form deg."},
+      {"type": "order", "no": "Kjenner du henne", "en": "Do you know her", "explain": "Question: verb first, subject, then object."}
+    ]
+  },
+  {
+    "id": "g11",
+    "title": "My car: possessives",
+    "level": "A1",
+    "summary": "Say my, your, his, her, our the natural Norwegian way: bilen min.",
+    "sections": [
+      {
+        "h": "my: min, mi, mitt, mine",
+        "body": "'My' matches the noun: **min** (en words), **mi** (ei words), **mitt** (et words), **mine** (plural).",
+        "examples": [
+          {"no": "bilen min", "en": "my car"},
+          {"no": "boka mi", "en": "my book"},
+          {"no": "huset mitt", "en": "my house"},
+          {"no": "barna mine", "en": "my children"}
+        ]
+      },
+      {
+        "h": "Usually after the noun",
+        "body": "In everyday Norwegian the possessive comes **after** a definite noun: bilen min. Putting it first (min bil) sounds formal or emphatic.",
+        "examples": [
+          {"no": "Hvor er telefonen min?", "en": "Where is my phone?"},
+          {"no": "Dette er huset mitt.", "en": "This is my house."},
+          {"no": "Det er min kaffe!", "en": "That's MY coffee!"}
+        ]
+      },
+      {
+        "h": "your, our, his, her, their",
+        "body": "**din/di/ditt/dine** (your) and **vår/vårt/våre** (our) follow the same pattern. **hans** (his), **hennes** (her), **deres** (their / your plural) never change.",
+        "examples": [
+          {"no": "Er dette jakka di?", "en": "Is this your jacket?"},
+          {"no": "Vi elsker byen vår.", "en": "We love our city."},
+          {"no": "Hva heter kona hans?", "en": "What's his wife's name?"}
+        ]
+      },
+      {
+        "h": "Family",
+        "body": "Family words use the same pattern: **mora mi** or **moren min** (my mother), **faren min** (my father), **broren min** (my brother).",
+        "examples": [
+          {"no": "Faren min bor i Kyiv.", "en": "My father lives in Kyiv."},
+          {"no": "Kjæresten min heter Ola.", "en": "My partner's name is Ola."}
+        ]
+      }
+    ],
+    "tip": "Don't mix the two orders: 'min bilen' is wrong. Say **bilen min** (normal) or **min bil** (formal).",
+    "quiz": [
+      {"type": "mc", "q": "my house", "options": ["huset mitt", "huset min", "mitt huset"], "answer": 0, "explain": "hus is an et word → mitt, after the definite noun."},
+      {"type": "mc", "q": "my car (everyday style)", "options": ["bilen min", "min bilen", "bil min"], "answer": 0, "explain": "Definite noun + possessive."},
+      {"type": "fill", "q": "Hvor er telefonen ___? (my)", "answer": "min", "alts": [], "en": "Where is my phone?", "explain": "en telefon → min."},
+      {"type": "fill", "q": "Barna ___ er hjemme. (my)", "answer": "mine", "alts": [], "en": "My children are at home.", "explain": "Plural → mine."},
+      {"type": "mc", "q": "his wife", "options": ["kona hans", "kona hansen", "hans kona"], "answer": 0, "explain": "hans never changes and goes after the definite noun."},
+      {"type": "order", "no": "Dette er huset mitt", "en": "This is my house", "explain": "Definite noun, then mitt."}
+    ]
+  },
+  {
+    "id": "g12",
+    "title": "A nice car, a nice house: adjectives",
+    "level": "A1",
+    "summary": "Make adjectives agree: fin, fint, fine, and the double 'the'.",
+    "sections": [
+      {
+        "h": "Three forms: fin, fint, fine",
+        "body": "With en/ei words: no ending. With et words: add **-t**. Plural: add **-e**.",
+        "examples": [
+          {"no": "en fin bil", "en": "a nice car"},
+          {"no": "et fint hus", "en": "a nice house"},
+          {"no": "fine biler", "en": "nice cars"}
+        ]
+      },
+      {
+        "h": "After er: same rule",
+        "body": "The adjective also agrees when it comes after er.",
+        "examples": [
+          {"no": "Bilen er fin.", "en": "The car is nice."},
+          {"no": "Huset er fint.", "en": "The house is nice."},
+          {"no": "Bilene er fine.", "en": "The cars are nice."}
+        ]
+      },
+      {
+        "h": "The nice car: 'the' twice",
+        "body": "Put **den** (en/ei), **det** (et) or **de** (plural) first, add **-e** to the adjective, and keep the ending on the noun.",
+        "examples": [
+          {"no": "den fine bilen", "en": "the nice car"},
+          {"no": "det store huset", "en": "the big house"},
+          {"no": "de nye skoene", "en": "the new shoes"}
+        ]
+      },
+      {
+        "h": "Exceptions",
+        "body": "No -t for adjectives ending in **-ig** or **-sk**: et viktig møte, et norsk ord. **Liten** is irregular: en liten bil, et lite hus, små hus, den lille bilen.",
+        "examples": [
+          {"no": "et hyggelig sted", "en": "a nice place"},
+          {"no": "et lite barn", "en": "a small child"},
+          {"no": "små barn", "en": "small children"}
+        ]
+      }
+    ],
+    "tip": "Natives notice the double 'the' instantly: say **den store byen**, not 'den store by'.",
+    "quiz": [
+      {"type": "mc", "q": "a nice house", "options": ["et fint hus", "et fin hus", "et fine hus"], "answer": 0, "explain": "et word → add -t."},
+      {"type": "mc", "q": "The car is new.", "options": ["Bilen er ny.", "Bilen er nytt.", "Bilen er nye."], "answer": 0, "explain": "en word, singular → no ending."},
+      {"type": "fill", "q": "Huset er ___. (stor)", "answer": "stort", "alts": [], "en": "The house is big.", "explain": "hus is an et word → stor + t."},
+      {"type": "fill", "q": "Vi har to ___ biler. (ny)", "answer": "nye", "alts": [], "en": "We have two new cars.", "explain": "Plural → add -e."},
+      {"type": "mc", "q": "the big city", "options": ["den store byen", "den stor byen", "den store by"], "answer": 0, "explain": "den + adjective with -e + definite noun."},
+      {"type": "fill", "q": "Det er et ___ møte. (viktig)", "answer": "viktig", "alts": [], "en": "It's an important meeting.", "explain": "Adjectives ending in -ig get no -t."},
+      {"type": "order", "no": "Hun har en ny jobb", "en": "She has a new job", "explain": "Article, adjective, noun."}
+    ]
+  },
+  {
+    "id": "g13",
+    "title": "Numbers and telling time",
+    "level": "A1",
+    "summary": "Count, say prices and ages, and tell the time (careful with halv!).",
+    "sections": [
+      {
+        "h": "0 to 20",
+        "body": "null, en, to, tre, fire, fem, seks, sju (or syv), åtte, ni, ti, elleve, tolv, tretten, fjorten, femten, seksten, sytten, atten, nitten, tjue.",
+        "examples": [
+          {"no": "Bussen kommer om fem minutter.", "en": "The bus comes in five minutes."},
+          {"no": "Jeg er tjueåtte år.", "en": "I'm twenty-eight."}
+        ]
+      },
+      {
+        "h": "Tens and bigger",
+        "body": "tretti, førti, femti, seksti, sytti, åtti, nitti, hundre, tusen. 25 is **tjuefem**. Some older people say 'fem og tjue'.",
+        "examples": [
+          {"no": "Det koster hundre kroner.", "en": "It costs one hundred kroner."},
+          {"no": "Hun er førtito.", "en": "She is forty-two."}
+        ]
+      },
+      {
+        "h": "What time is it?",
+        "body": "**Hva er klokka?** – Klokka er tre. **over** = past, **på** = to, **kvart** = quarter.",
+        "examples": [
+          {"no": "Klokka er ti over ni.", "en": "It's 9:10."},
+          {"no": "Klokka er kvart over ni.", "en": "It's 9:15."},
+          {"no": "Klokka er kvart på ti.", "en": "It's 9:45."}
+        ]
+      },
+      {
+        "h": "halv = half TO the next hour",
+        "body": "**Halv tre** is 2:30, not 3:30! Norwegians count toward the next hour. Near half past: **ti på halv** and **fem over halv**.",
+        "examples": [
+          {"no": "Vi møtes halv fem.", "en": "We meet at 4:30."},
+          {"no": "Klokka er ti på halv tre.", "en": "It's 2:20."},
+          {"no": "Klokka er fem over halv tre.", "en": "It's 2:35."}
+        ]
+      }
+    ],
+    "tip": "In writing, Norwegians use the 24-hour clock with a dot: **kl. 14.30**. Out loud they still say 'halv tre'.",
+    "quiz": [
+      {"type": "mc", "q": "Klokka er halv tre.", "options": ["2:30", "3:30", "3:15"], "answer": 0, "explain": "halv tre = half (on the way) to three."},
+      {"type": "mc", "q": "Klokka er kvart på åtte.", "options": ["7:45", "8:15", "8:45"], "answer": 0, "explain": "kvart på = quarter to."},
+      {"type": "mc", "q": "Klokka er ti på halv sju.", "options": ["6:20", "6:40", "5:20"], "answer": 0, "explain": "halv sju = 6:30, ten minutes before = 6:20."},
+      {"type": "fill", "q": "5 + 5 = ___", "answer": "ti", "alts": [], "en": "5 + 5 = 10", "explain": "ti = ten."},
+      {"type": "fill", "q": "Hva er ___? (What time is it?)", "answer": "klokka", "alts": ["klokken"], "en": "What time is it?", "explain": "Literally 'What is the clock?'"},
+      {"type": "mc", "q": "How do you say 25?", "options": ["tjuefem", "femtjue", "to fem"], "answer": 0, "explain": "Modern Norwegian says tens first: tjuefem."},
+      {"type": "order", "no": "Bussen går kvart over ni", "en": "The bus leaves at quarter past nine", "explain": "Subject, verb, time."}
+    ]
+  },
+  {
+    "id": "g14",
+    "title": "Past tense: what happened",
+    "level": "A1",
+    "summary": "Talk about yesterday using the four verb groups and the most common irregular verbs.",
+    "sections": [
+      {
+        "h": "Group 1: -et",
+        "body": "The biggest group. Add **-et**: snakke → snakket, jobbe → jobbet, vaske → vasket. You'll also see **-a**: snakka.",
+        "examples": [
+          {"no": "Jeg jobbet i går.", "en": "I worked yesterday."},
+          {"no": "Vi snakket lenge.", "en": "We talked for a long time."}
+        ]
+      },
+      {
+        "h": "Group 2: -te",
+        "body": "Many verbs with a single consonant before -e take **-te**: lese → leste, spise → spiste, kjøre → kjørte, lære → lærte.",
+        "examples": [
+          {"no": "Hun leste en bok.", "en": "She read a book."},
+          {"no": "Vi spiste pizza i går.", "en": "We ate pizza yesterday."}
+        ]
+      },
+      {
+        "h": "Groups 3 and 4: -de and -dde",
+        "body": "Some verbs, often with -v, take **-de**: prøve → prøvde, leve → levde. Short verbs ending in a vowel take **-dde**: bo → bodde, tro → trodde.",
+        "examples": [
+          {"no": "Jeg bodde i Kyiv.", "en": "I lived in Kyiv."},
+          {"no": "Hun prøvde igjen.", "en": "She tried again."}
+        ]
+      },
+      {
+        "h": "Common irregulars",
+        "body": "Learn these by heart: være → **var**, ha → **hadde**, gå → **gikk**, komme → **kom**, se → **så**, si → **sa**, gjøre → **gjorde**, ta → **tok**, få → **fikk**, drikke → **drakk**.",
+        "examples": [
+          {"no": "Jeg var i Bergen i fjor.", "en": "I was in Bergen last year."},
+          {"no": "Hun sa ingenting.", "en": "She said nothing."},
+          {"no": "Vi gikk hjem.", "en": "We went home."}
+        ]
+      }
+    ],
+    "tip": "Good news: the past tense is the same for all persons too. Jeg var, du var, de var.",
+    "quiz": [
+      {"type": "fill", "q": "I går ___ jeg hjemmefra. (jobbe)", "answer": "jobbet", "alts": ["jobba"], "en": "Yesterday I worked from home.", "explain": "Group 1: jobbe → jobbet."},
+      {"type": "fill", "q": "Vi ___ pizza i går. (spise)", "answer": "spiste", "alts": [], "en": "We ate pizza yesterday.", "explain": "Group 2: spise → spiste."},
+      {"type": "fill", "q": "Jeg ___ i Kyiv før. (bo)", "answer": "bodde", "alts": [], "en": "I used to live in Kyiv.", "explain": "Group 4: bo → bodde."},
+      {"type": "mc", "q": "I was tired.", "options": ["Jeg var trøtt.", "Jeg er trøtt.", "Jeg værte trøtt."], "answer": 0, "explain": "være → var."},
+      {"type": "mc", "q": "Past tense of å gå:", "options": ["gikk", "gådde", "gått"], "answer": 0, "explain": "gå → gikk. (gått is for 'har gått')."},
+      {"type": "fill", "q": "Hun ___ ingenting. (si)", "answer": "sa", "alts": [], "en": "She said nothing.", "explain": "si → sa."},
+      {"type": "order", "no": "I går drakk jeg kaffe", "en": "Yesterday I drank coffee", "explain": "Verb second after I går."}
+    ]
+  },
+  {
+    "id": "g15",
+    "title": "Have done: perfect tense",
+    "level": "A1",
+    "summary": "Say what you have done and choose between 'har spist' and 'spiste'.",
+    "sections": [
+      {
+        "h": "har + participle",
+        "body": "Like English 'have done': **har** + past participle. Jeg har spist (I have eaten).",
+        "examples": [
+          {"no": "Jeg har spist.", "en": "I have eaten."},
+          {"no": "Har du sett filmen?", "en": "Have you seen the film?"}
+        ]
+      },
+      {
+        "h": "Making the participle",
+        "body": "Group 1: snakket. Group 2: spist, lest. Group 3: prøvd. Group 4: bodd. Irregular: **vært, hatt, gått, kommet, sett, sagt, gjort, tatt, fått, drukket**.",
+        "examples": [
+          {"no": "Jeg har vært i Norge før.", "en": "I have been to Norway before."},
+          {"no": "Hun har gjort leksene.", "en": "She has done her homework."}
+        ]
+      },
+      {
+        "h": "Perfect or past?",
+        "body": "Use the **past** with a finished time (i går, i fjor, for to år siden). Use the **perfect** when no time is said, or to ask about experience.",
+        "examples": [
+          {"no": "Jeg så filmen i går.", "en": "I saw the film yesterday."},
+          {"no": "Jeg har sett filmen.", "en": "I have seen the film."},
+          {"no": "Har du smakt brunost?", "en": "Have you tasted brown cheese?"}
+        ]
+      },
+      {
+        "h": "Still going on",
+        "body": "For something that started in the past and is still true, use the perfect with **i**: Jeg har bodd her i to år.",
+        "examples": [
+          {"no": "Jeg har bodd i Norge i ett år.", "en": "I have lived in Norway for one year."},
+          {"no": "Hun har jobbet her lenge.", "en": "She has worked here for a long time."}
+        ]
+      }
+    ],
+    "tip": "Don't say 'Jeg har sett filmen i går'. With i går, use the simple past: **Jeg så filmen i går.**",
+    "quiz": [
+      {"type": "mc", "q": "Have you been to Bergen (ever)?", "options": ["Har du vært i Bergen?", "Er du vært i Bergen?", "Har du var i Bergen?"], "answer": 0, "explain": "Experience → har + vært."},
+      {"type": "fill", "q": "Jeg har ___ frokost. (spise)", "answer": "spist", "alts": [], "en": "I have eaten breakfast.", "explain": "Group 2: spise → spiste → spist."},
+      {"type": "fill", "q": "Hun har ___ her i tre år. (bo)", "answer": "bodd", "alts": [], "en": "She has lived here for three years.", "explain": "Group 4: bo → bodde → bodd."},
+      {"type": "mc", "q": "I saw the film yesterday.", "options": ["Jeg så filmen i går.", "Jeg har sett filmen i går.", "Jeg ser filmen i går."], "answer": 0, "explain": "Finished time (i går) → simple past."},
+      {"type": "fill", "q": "Har du ___ leksene? (gjøre)", "answer": "gjort", "alts": [], "en": "Have you done the homework?", "explain": "gjøre → gjorde → gjort."},
+      {"type": "mc", "q": "Participle of å være:", "options": ["vært", "vart", "været"], "answer": 0, "explain": "har vært = have been. (været means 'the weather'!)"},
+      {"type": "order", "no": "Har du sett filmen", "en": "Have you seen the film", "explain": "Question: har first, then subject, then participle."}
+    ]
+  },
+  {
+    "id": "g16",
+    "title": "Talking about the future",
+    "level": "A1",
+    "summary": "Talk about plans and predictions with skal, kommer til å and the present tense.",
+    "sections": [
+      {
+        "h": "skal = plans",
+        "body": "**skal** + verb is for plans and decisions: Jeg skal reise (I'm going to travel).",
+        "examples": [
+          {"no": "Jeg skal jobbe i helga.", "en": "I'm going to work this weekend."},
+          {"no": "Hva skal du gjøre i kveld?", "en": "What are you doing tonight?"}
+        ]
+      },
+      {
+        "h": "kommer til å = predictions",
+        "body": "**kommer til å** + verb is for things you expect to happen but don't control.",
+        "examples": [
+          {"no": "Det kommer til å regne.", "en": "It's going to rain."},
+          {"no": "Du kommer til å like Bergen.", "en": "You're going to like Bergen."}
+        ]
+      },
+      {
+        "h": "Present + time word",
+        "body": "Very often the normal present is enough, when a time word shows it's future.",
+        "examples": [
+          {"no": "Jeg reiser i morgen.", "en": "I'm leaving tomorrow."},
+          {"no": "Vi ses på fredag!", "en": "See you on Friday!"},
+          {"no": "Toget går klokka fem.", "en": "The train leaves at five."}
+        ]
+      },
+      {
+        "h": "skal + place",
+        "body": "With places, natives often skip the second verb: **Jeg skal på jobb** (I'm going to work).",
+        "examples": [
+          {"no": "Hvor skal du?", "en": "Where are you going?"},
+          {"no": "Jeg skal til Oslo i morgen.", "en": "I'm going to Oslo tomorrow."},
+          {"no": "Vi skal på kino.", "en": "We're going to the cinema."}
+        ]
+      }
+    ],
+    "tip": "Avoid 'vil' for the future. **Jeg vil reise** = I want to travel. **Jeg skal reise** = I'm going to travel.",
+    "quiz": [
+      {"type": "mc", "q": "I'm going to work this weekend (it's my plan).", "options": ["Jeg skal jobbe i helga.", "Jeg vil jobbe i helga.", "Jeg jobbet i helga."], "answer": 0, "explain": "Plan → skal."},
+      {"type": "mc", "q": "It's going to rain.", "options": ["Det kommer til å regne.", "Det kommer regne.", "Det vil å regne."], "answer": 0, "explain": "Prediction → kommer til å + verb."},
+      {"type": "fill", "q": "Hvor ___ du? (are you going)", "answer": "skal", "alts": [], "en": "Where are you going?", "explain": "skal + place, no second verb needed."},
+      {"type": "fill", "q": "Du kommer til å ___ Bergen. (like)", "answer": "like", "alts": [], "en": "You're going to like Bergen.", "explain": "After 'til å', use the basic verb."},
+      {"type": "fill", "q": "Jeg ___ på jobb nå. (am going)", "answer": "skal", "alts": [], "en": "I'm going to work now.", "explain": "skal på jobb = going to work."},
+      {"type": "order", "no": "Hva skal du gjøre i kveld", "en": "What are you doing tonight", "explain": "Question word, skal, subject, verb, time."}
+    ]
+  },
+  {
+    "id": "g17",
+    "title": "Reflexive verbs: gleder meg!",
+    "level": "A1",
+    "summary": "Use everyday reflexive verbs like glede seg, sette seg and kose seg.",
+    "sections": [
+      {
+        "h": "What is a reflexive verb?",
+        "body": "Some verbs need a little word pointing back to the subject. **Å sette seg** = to sit down (literally 'to set oneself').",
+        "examples": [
+          {"no": "Jeg setter meg.", "en": "I sit down."},
+          {"no": "Sett deg!", "en": "Sit down!"},
+          {"no": "Hun setter seg ved vinduet.", "en": "She sits down by the window."}
+        ]
+      },
+      {
+        "h": "The forms",
+        "body": "jeg → **meg**, du → **deg**, han/hun → **seg**, vi → **oss**, dere → **dere**, de → **seg**.",
+        "examples": [
+          {"no": "Vi setter oss.", "en": "We sit down."},
+          {"no": "Dere må skynde dere!", "en": "You have to hurry!"}
+        ]
+      },
+      {
+        "h": "Everyday favourites",
+        "body": "**glede seg (til)** = look forward to, **kose seg** = have a nice time, **legge seg** = go to bed, **føle seg** = feel, **skynde seg** = hurry.",
+        "examples": [
+          {"no": "Jeg gleder meg til helga!", "en": "I'm looking forward to the weekend!"},
+          {"no": "Kos deg!", "en": "Have a nice time!"},
+          {"no": "Jeg legger meg tidlig.", "en": "I go to bed early."},
+          {"no": "Jeg føler meg bedre.", "en": "I feel better."}
+        ]
+      },
+      {
+        "h": "Word order",
+        "body": "The little word comes right after the verb. With a modal, it follows the main verb.",
+        "examples": [
+          {"no": "Jeg gleder meg ikke til mandag.", "en": "I'm not looking forward to Monday."},
+          {"no": "Jeg må legge meg nå.", "en": "I have to go to bed now."}
+        ]
+      }
+    ],
+    "tip": "**Jeg gleder meg!** (I can't wait!) is one of the most used phrases in Norway. Use it often.",
+    "quiz": [
+      {"type": "mc", "q": "Sit down! (to one person)", "options": ["Sett deg!", "Sett seg!", "Sitt deg!"], "answer": 0, "explain": "du → deg."},
+      {"type": "fill", "q": "Vi gleder ___ til ferien.", "answer": "oss", "alts": [], "en": "We're looking forward to the holiday.", "explain": "vi → oss."},
+      {"type": "fill", "q": "Hun føler ___ syk.", "answer": "seg", "alts": [], "en": "She feels sick.", "explain": "han/hun → seg."},
+      {"type": "mc", "q": "I'm looking forward to the weekend.", "options": ["Jeg gleder meg til helga.", "Jeg gleder til helga.", "Jeg gleder meg på helga."], "answer": 0, "explain": "glede seg til + the thing."},
+      {"type": "fill", "q": "Jeg legger ___ klokka elleve.", "answer": "meg", "alts": [], "en": "I go to bed at eleven.", "explain": "jeg → meg."},
+      {"type": "order", "no": "Jeg gleder meg til ferien", "en": "I'm looking forward to the holiday", "explain": "Verb, meg, then til + thing."}
+    ]
+  },
+  {
+    "id": "g18",
+    "title": "In, at, to, ago: prepositions",
+    "level": "A1",
+    "summary": "Use i, på, til, fra and key time phrases like for to år siden (two years ago).",
+    "sections": [
+      {
+        "h": "i and på for places",
+        "body": "**i** = in (cities, countries, closed spaces): i Oslo, i bilen. **på** = on/at, and for many everyday places: på jobb, på skolen, på butikken, på kino, på hytta.",
+        "examples": [
+          {"no": "Jeg bor i Bergen.", "en": "I live in Bergen."},
+          {"no": "Hun er på jobb.", "en": "She is at work."},
+          {"no": "Boka ligger på bordet.", "en": "The book is on the table."}
+        ]
+      },
+      {
+        "h": "til, fra, hjem, hjemme",
+        "body": "**til** = to, **fra** = from. **hjem** = home (going there), **hjemme** = at home.",
+        "examples": [
+          {"no": "Jeg kommer fra Ukraina.", "en": "I come from Ukraine."},
+          {"no": "Vi drar til Trondheim.", "en": "We're going to Trondheim."},
+          {"no": "Jeg går hjem.", "en": "I'm going home."},
+          {"no": "Jeg er hjemme.", "en": "I'm at home."}
+        ]
+      },
+      {
+        "h": "Time words",
+        "body": "**i dag** (today), **i morgen** (tomorrow), **i går** (yesterday), **i kveld** (tonight), **på mandag** (on Monday), **om morgenen** (in the mornings), **om ti minutter** (in ten minutes).",
+        "examples": [
+          {"no": "Vi ses på fredag.", "en": "See you on Friday."},
+          {"no": "Om vinteren går jeg på ski.", "en": "In winter I go skiing."},
+          {"no": "Jeg kommer om ti minutter.", "en": "I'll be there in ten minutes."}
+        ]
+      },
+      {
+        "h": "ago and for",
+        "body": "**for ... siden** = ago: for to år siden. For a length of time, use **i**: i to år.",
+        "examples": [
+          {"no": "Jeg kom til Norge for ett år siden.", "en": "I came to Norway a year ago."},
+          {"no": "Jeg har bodd her i ett år.", "en": "I have lived here for a year."}
+        ]
+      }
+    ],
+    "tip": "'At work' is **på jobb**, not 'i jobb'. Many place words take på; learn them as chunks.",
+    "quiz": [
+      {"type": "mc", "q": "I live in Oslo.", "options": ["Jeg bor i Oslo.", "Jeg bor på Oslo.", "Jeg bor til Oslo."], "answer": 0, "explain": "Cities and countries take i."},
+      {"type": "mc", "q": "She is at work.", "options": ["Hun er på jobb.", "Hun er i jobb.", "Hun er til jobb."], "answer": 0, "explain": "Fixed phrase: på jobb."},
+      {"type": "fill", "q": "Jeg kommer ___ Ukraina.", "answer": "fra", "alts": [], "en": "I come from Ukraine.", "explain": "fra = from."},
+      {"type": "fill", "q": "Jeg kom hit ___ to år siden.", "answer": "for", "alts": [], "en": "I came here two years ago.", "explain": "for ... siden = ago."},
+      {"type": "mc", "q": "I'm at home.", "options": ["Jeg er hjemme.", "Jeg er hjem.", "Jeg er på hjem."], "answer": 0, "explain": "hjemme = at home; hjem = (going) home."},
+      {"type": "fill", "q": "Vi ses ___ mandag.", "answer": "på", "alts": [], "en": "See you on Monday.", "explain": "Days of the week take på."},
+      {"type": "order", "no": "Jeg kommer om ti minutter", "en": "I'll come in ten minutes", "explain": "om + time = in (from now)."}
+    ]
+  },
+  {
+    "id": "g19",
+    "title": "That, because, if: ikke moves",
+    "level": "A2",
+    "summary": "Build longer sentences with at, fordi, hvis, når, and put ikke in the right spot.",
+    "sections": [
+      {
+        "h": "Linking words",
+        "body": "These start a subordinate clause: **at** (that), **fordi** (because), **hvis** (if), **når** (when), **om** (whether), **som** (who/that), **selv om** (even though).",
+        "examples": [
+          {"no": "Jeg tror at hun kommer.", "en": "I think that she's coming."},
+          {"no": "Ring meg hvis du har tid.", "en": "Call me if you have time."},
+          {"no": "Vet du om butikken er åpen?", "en": "Do you know if the shop is open?"}
+        ]
+      },
+      {
+        "h": "ikke goes BEFORE the verb",
+        "body": "Inside these clauses, **ikke** (and aldri, alltid, ofte) comes **before** the verb: at jeg **ikke kommer**.",
+        "examples": [
+          {"no": "Jeg vet at han ikke kommer.", "en": "I know that he isn't coming."},
+          {"no": "Hun sier at hun ikke har tid.", "en": "She says that she doesn't have time."},
+          {"no": "Jeg er trøtt fordi jeg ikke sov i natt.", "en": "I'm tired because I didn't sleep last night."}
+        ]
+      },
+      {
+        "h": "Clause first? Verb next!",
+        "body": "If the sentence starts with the subordinate clause, the whole clause is position 1. So the main verb comes right after the comma.",
+        "examples": [
+          {"no": "Hvis det regner, blir jeg hjemme.", "en": "If it rains, I'll stay home."},
+          {"no": "Når jeg kommer hjem, lager jeg mat.", "en": "When I get home, I cook."}
+        ]
+      }
+    ],
+    "tip": "Compare: Jeg kommer **ikke** (main sentence) vs. ... at jeg **ikke** kommer. The switch is triggered by at, fordi, hvis, når, om, som.",
+    "quiz": [
+      {"type": "mc", "q": "I know that he isn't coming.", "options": ["Jeg vet at han ikke kommer.", "Jeg vet at han kommer ikke.", "Jeg vet at ikke han kommer."], "answer": 0, "explain": "After at: subject, ikke, verb. (In fast speech you'll hear the other order, but this is standard.)"},
+      {"type": "mc", "q": "If it rains, I'll stay at home.", "options": ["Hvis det regner, blir jeg hjemme.", "Hvis det regner, jeg blir hjemme.", "Hvis regner det, blir jeg hjemme."], "answer": 0, "explain": "The hvis-clause is position 1, so the verb blir comes next."},
+      {"type": "fill", "q": "Jeg er trøtt ___ jeg ikke sov.", "answer": "fordi", "alts": [], "en": "I'm tired because I didn't sleep.", "explain": "fordi = because."},
+      {"type": "fill", "q": "Ring meg ___ du har tid.", "answer": "hvis", "alts": [], "en": "Call me if you have time.", "explain": "hvis = if (condition)."},
+      {"type": "order", "no": "Hun sier at hun ikke har tid", "en": "She says that she doesn't have time", "explain": "In the at-clause: subject, ikke, verb."},
+      {"type": "order", "no": "Jeg vet at han aldri drikker kaffe", "en": "I know that he never drinks coffee", "explain": "aldri works like ikke: before the verb."}
+    ]
+  },
+  {
+    "id": "g20",
+    "title": "It and there: det, der, det finnes",
+    "level": "A2",
+    "summary": "Say 'it's raining', 'there is a café' and 'there's the bus' correctly.",
+    "sections": [
+      {
+        "h": "det = it",
+        "body": "A Norwegian sentence needs a subject, so **det** fills the gap for weather, time and general statements.",
+        "examples": [
+          {"no": "Det regner.", "en": "It's raining."},
+          {"no": "Det er sent.", "en": "It's late."},
+          {"no": "Det er hyggelig å se deg.", "en": "It's nice to see you."}
+        ]
+      },
+      {
+        "h": "det er = there is / there are",
+        "body": "**Det er** also means 'there is' or 'there are'.",
+        "examples": [
+          {"no": "Det er mange turister i Bergen.", "en": "There are many tourists in Bergen."},
+          {"no": "Er det en butikk her?", "en": "Is there a shop here?"},
+          {"no": "Det er ikke mer melk.", "en": "There's no more milk."}
+        ]
+      },
+      {
+        "h": "det finnes = there exist(s)",
+        "body": "**Det finnes** is for general existence: something exists somewhere. Question: **Finnes det...?**",
+        "examples": [
+          {"no": "Det finnes mange fjorder i Norge.", "en": "There are many fjords in Norway."},
+          {"no": "Finnes det vegetarmat her?", "en": "Is there vegetarian food here?"}
+        ]
+      },
+      {
+        "h": "der = there (a place)",
+        "body": "**Der** points to a place, like **her** (here). It doesn't mean 'there is'.",
+        "examples": [
+          {"no": "Der er bussen!", "en": "There's the bus!"},
+          {"no": "Jeg bor der.", "en": "I live there."},
+          {"no": "Kom hit! Jeg er her.", "en": "Come here! I'm here."}
+        ]
+      }
+    ],
+    "tip": "'There is' = **det er**, not 'der er' (that's Danish). Classic learner mistake.",
+    "quiz": [
+      {"type": "mc", "q": "It's raining.", "options": ["Det regner.", "Regner.", "Der regner."], "answer": 0, "explain": "Norwegian always needs a subject: det."},
+      {"type": "mc", "q": "There are many tourists here.", "options": ["Det er mange turister her.", "Der er mange turister her.", "Det har mange turister her."], "answer": 0, "explain": "There is / are = det er."},
+      {"type": "fill", "q": "I dag regner ___.", "answer": "det", "alts": [], "en": "Today it's raining.", "explain": "Verb second, then the subject det."},
+      {"type": "fill", "q": "Se, ___ er bussen!", "answer": "der", "alts": [], "en": "Look, there's the bus!", "explain": "Pointing at a place = der."},
+      {"type": "mc", "q": "Is there a shop here?", "options": ["Er det en butikk her?", "Er der en butikk her?", "Det er en butikk her?"], "answer": 0, "explain": "Question: verb first → Er det...?"},
+      {"type": "order", "no": "Det finnes mange fjorder i Norge", "en": "There are many fjords in Norway", "explain": "det finnes = there exist."}
+    ]
+  },
+  {
+    "id": "g21",
+    "title": "Bigger, biggest: comparing",
+    "level": "A2",
+    "summary": "Compare things with -ere, -est, enn and like ... som.",
+    "sections": [
+      {
+        "h": "-ere and -est",
+        "body": "Most adjectives add **-ere** (more) and **-est** (most): fin – finere – finest. Adjectives ending in -ig take just **-st**: billig – billigere – billigst.",
+        "examples": [
+          {"no": "Denne jakka er billigere.", "en": "This jacket is cheaper."},
+          {"no": "Oslo er den største byen i Norge.", "en": "Oslo is the biggest city in Norway."}
+        ]
+      },
+      {
+        "h": "than / as ... as",
+        "body": "**enn** = than. **like ... som** = as ... as.",
+        "examples": [
+          {"no": "Oslo er større enn Bergen.", "en": "Oslo is bigger than Bergen."},
+          {"no": "Han er høyere enn meg.", "en": "He is taller than me."},
+          {"no": "Hun er like gammel som meg.", "en": "She is as old as me."}
+        ]
+      },
+      {
+        "h": "Irregular and very common",
+        "body": "god – **bedre** – **best**, stor – **større** – **størst**, liten – **mindre** – **minst**, gammel – **eldre** – **eldst**, ung – **yngre** – **yngst**, mange – **flere** – **flest**, mye – **mer** – **mest**.",
+        "examples": [
+          {"no": "Kaffen her er bedre.", "en": "The coffee here is better."},
+          {"no": "Hun er eldre enn meg.", "en": "She is older than me."},
+          {"no": "Jeg trenger mer tid.", "en": "I need more time."}
+        ]
+      },
+      {
+        "h": "Long words: mer, mest",
+        "body": "Long adjectives, often borrowed words, use **mer** and **mest**: mer interessant, mest praktisk.",
+        "examples": [
+          {"no": "Denne boka er mer interessant.", "en": "This book is more interesting."},
+          {"no": "Det er mest praktisk å ta toget.", "en": "It's most practical to take the train."}
+        ]
+      }
+    ],
+    "tip": "**Bedre** and **best** sound just like English 'better' and 'best'. Easy win!",
+    "quiz": [
+      {"type": "fill", "q": "Oslo er ___ enn Bergen. (stor)", "answer": "større", "alts": [], "en": "Oslo is bigger than Bergen.", "explain": "stor is irregular: større."},
+      {"type": "mc", "q": "better", "options": ["bedre", "goder", "godere"], "answer": 0, "explain": "god – bedre – best."},
+      {"type": "fill", "q": "Hun er like gammel ___ meg.", "answer": "som", "alts": [], "en": "She is as old as me.", "explain": "like ... som = as ... as."},
+      {"type": "fill", "q": "Han er høyere ___ meg.", "answer": "enn", "alts": [], "en": "He is taller than me.", "explain": "enn = than."},
+      {"type": "mc", "q": "the biggest city", "options": ["den største byen", "den størst byen", "den mest store byen"], "answer": 0, "explain": "den + superlative with -e + definite noun."},
+      {"type": "mc", "q": "more interesting", "options": ["mer interessant", "flere interessant", "mest interessant"], "answer": 0, "explain": "Long word → mer. flere is for countable things (more cars)."},
+      {"type": "order", "no": "Hun er eldre enn meg", "en": "She is older than me", "explain": "Adjective, enn, then the comparison."}
+    ]
+  },
+  {
+    "id": "g22",
+    "title": "Little spoken words: jo, da, vel, altså",
+    "level": "A2",
+    "summary": "Understand the small words natives sprinkle everywhere, and use the safe ones yourself.",
+    "sections": [
+      {
+        "h": "jo = you know, of course",
+        "body": "**jo** in the middle of a sentence shows shared knowledge: something we both know.",
+        "examples": [
+          {"no": "Det er jo søndag i dag.", "en": "It's Sunday today, you know."},
+          {"no": "Du vet jo det.", "en": "You know that, of course."}
+        ]
+      },
+      {
+        "h": "da = friendly push",
+        "body": "**da** at the end makes a sentence friendlier or more insistent. Natives use it constantly.",
+        "examples": [
+          {"no": "Kom igjen, da!", "en": "Come on, then!"},
+          {"no": "Fint vær i dag, da.", "en": "Nice weather today, huh."},
+          {"no": "Ha det, da!", "en": "Bye then!"}
+        ]
+      },
+      {
+        "h": "vel = I suppose, surely",
+        "body": "**vel** adds a guess or a hope.",
+        "examples": [
+          {"no": "Du er vel sulten?", "en": "You're hungry, I suppose?"},
+          {"no": "Det går vel bra.", "en": "It'll probably be fine."}
+        ]
+      },
+      {
+        "h": "altså, ass, liksom",
+        "body": "**altså** = 'really, I mean' (emphasis). **ass** is its casual short form, used mostly by younger people, especially in Oslo. **liksom** = like, sort of.",
+        "examples": [
+          {"no": "Det var dyrt, altså.", "en": "That was really expensive."},
+          {"no": "Den filmen var bra, ass.", "en": "That film was good, man."},
+          {"no": "Han var liksom helt stille.", "en": "He was, like, totally quiet."}
+        ]
+      }
+    ],
+    "tip": "You don't need these to be understood, but recognising them makes natives much easier to follow. Start with **da**: it's safe everywhere.",
+    "quiz": [
+      {"type": "mc", "q": "Du er ___ trøtt? (I suppose you're tired?)", "options": ["vel", "jo", "da"], "answer": 0, "explain": "vel = I suppose / surely."},
+      {"type": "mc", "q": "Which is the most casual, youth-style word?", "options": ["ass", "altså", "jo"], "answer": 0, "explain": "ass is slangy short altså."},
+      {"type": "mc", "q": "'Det er jo søndag' means...", "options": ["It's Sunday, you know.", "Is it Sunday?", "It's not Sunday."], "answer": 0, "explain": "jo = we both know it."},
+      {"type": "fill", "q": "Kom igjen, ___! (come on, then!)", "answer": "da", "alts": [], "en": "Come on, then!", "explain": "da at the end pushes in a friendly way."},
+      {"type": "mc", "q": "liksom is closest to...", "options": ["like / sort of", "because", "never"], "answer": 0, "explain": "liksom works like English filler 'like'."},
+      {"type": "order", "no": "Det er jo kaldt ute", "en": "It's cold outside, you know", "explain": "jo comes right after the verb, like ikke."}
+    ]
+  }
+]

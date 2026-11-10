@@ -1,0 +1,7585 @@
+[
+  {
+    "id": "s01",
+    "title": "Hei, Oslo!",
+    "titleEn": "Hello, Oslo!",
+    "level": "A0",
+    "topic": "travel",
+    "sentences": [
+      {
+        "no": "Jeg heter Taras.",
+        "en": "My name is Taras."
+      },
+      {
+        "no": "Jeg er fra Ukraina.",
+        "en": "I am from Ukraine."
+      },
+      {
+        "no": "I dag er jeg i Oslo for første gang.",
+        "en": "Today I am in Oslo for the first time."
+      },
+      {
+        "no": "Byen er stor og fin.",
+        "en": "The city is big and nice."
+      },
+      {
+        "no": "Jeg kjøper en kaffe.",
+        "en": "I buy a coffee."
+      },
+      {
+        "no": "Den koster seksti kroner!",
+        "en": "It costs sixty kroner!"
+      },
+      {
+        "no": "Oslo er fint, men dyrt.",
+        "en": "Oslo is nice, but expensive."
+      }
+    ],
+    "glossary": [
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "heter",
+        "base": "hete",
+        "en": "am called, is called"
+      },
+      {
+        "w": "taras",
+        "base": "Taras",
+        "en": "Taras (name)"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "fra",
+        "base": "fra",
+        "en": "from"
+      },
+      {
+        "w": "ukraina",
+        "base": "Ukraina",
+        "en": "Ukraine"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in"
+      },
+      {
+        "w": "dag",
+        "base": "dag",
+        "en": "day (i dag = today)"
+      },
+      {
+        "w": "oslo",
+        "base": "Oslo",
+        "en": "Oslo"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "for"
+      },
+      {
+        "w": "første",
+        "base": "første",
+        "en": "first"
+      },
+      {
+        "w": "gang",
+        "base": "gang",
+        "en": "time (occasion)"
+      },
+      {
+        "w": "byen",
+        "base": "by",
+        "en": "the city"
+      },
+      {
+        "w": "stor",
+        "base": "stor",
+        "en": "big"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "fin",
+        "base": "fin",
+        "en": "nice, fine"
+      },
+      {
+        "w": "kjøper",
+        "base": "kjøpe",
+        "en": "buy(s)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "kaffe",
+        "base": "kaffe",
+        "en": "coffee"
+      },
+      {
+        "w": "den",
+        "base": "den",
+        "en": "it"
+      },
+      {
+        "w": "koster",
+        "base": "koste",
+        "en": "cost(s)"
+      },
+      {
+        "w": "seksti",
+        "base": "seksti",
+        "en": "sixty"
+      },
+      {
+        "w": "kroner",
+        "base": "krone",
+        "en": "kroner (Norwegian money)"
+      },
+      {
+        "w": "fint",
+        "base": "fin",
+        "en": "nice, fine"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "dyrt",
+        "base": "dyr",
+        "en": "expensive"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hvor er Taras fra?",
+        "en": "Where is Taras from?",
+        "options": [
+          "Fra Norge",
+          "Fra Ukraina",
+          "Fra Sverige"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hva kjøper Taras?",
+        "en": "What does Taras buy?",
+        "options": [
+          "En kaffe",
+          "En bok",
+          "En pizza"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hva koster kaffen?",
+        "en": "How much does the coffee cost?",
+        "options": [
+          "Ti kroner",
+          "Hundre kroner",
+          "Seksti kroner"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s02",
+    "title": "På kafeen",
+    "titleEn": "At the café",
+    "level": "A0",
+    "topic": "food",
+    "sentences": [
+      {
+        "no": "Det er lørdag.",
+        "en": "It is Saturday."
+      },
+      {
+        "no": "Anna og Erik er på en kafé.",
+        "en": "Anna and Erik are at a café."
+      },
+      {
+        "no": "Anna vil ha te.",
+        "en": "Anna wants tea."
+      },
+      {
+        "no": "Erik vil ha kaffe og en kanelbolle.",
+        "en": "Erik wants coffee and a cinnamon bun."
+      },
+      {
+        "no": "Bollen er stor og god.",
+        "en": "The bun is big and good."
+      },
+      {
+        "no": "Anna ser på bollen.",
+        "en": "Anna looks at the bun."
+      },
+      {
+        "no": "Nå vil hun også ha en!",
+        "en": "Now she wants one too!"
+      }
+    ],
+    "glossary": [
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "lørdag",
+        "base": "lørdag",
+        "en": "Saturday"
+      },
+      {
+        "w": "anna",
+        "base": "Anna",
+        "en": "Anna (name)"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "erik",
+        "base": "Erik",
+        "en": "Erik (name)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on, at"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "one"
+      },
+      {
+        "w": "kafé",
+        "base": "kafé",
+        "en": "café"
+      },
+      {
+        "w": "vil",
+        "base": "ville",
+        "en": "want(s), will"
+      },
+      {
+        "w": "ha",
+        "base": "ha",
+        "en": "have"
+      },
+      {
+        "w": "te",
+        "base": "te",
+        "en": "tea"
+      },
+      {
+        "w": "kaffe",
+        "base": "kaffe",
+        "en": "coffee"
+      },
+      {
+        "w": "kanelbolle",
+        "base": "kanelbolle",
+        "en": "cinnamon bun"
+      },
+      {
+        "w": "bollen",
+        "base": "bolle",
+        "en": "the bun"
+      },
+      {
+        "w": "stor",
+        "base": "stor",
+        "en": "big"
+      },
+      {
+        "w": "god",
+        "base": "god",
+        "en": "good"
+      },
+      {
+        "w": "ser",
+        "base": "se",
+        "en": "looks (ser på = looks at)"
+      },
+      {
+        "w": "nå",
+        "base": "nå",
+        "en": "now"
+      },
+      {
+        "w": "hun",
+        "base": "hun",
+        "en": "she"
+      },
+      {
+        "w": "også",
+        "base": "også",
+        "en": "also, too"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hvilken dag er det?",
+        "en": "What day is it?",
+        "options": [
+          "Mandag",
+          "Lørdag",
+          "Søndag"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hva vil Anna ha først?",
+        "en": "What does Anna want first?",
+        "options": [
+          "Te",
+          "Kaffe",
+          "Vann"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hva vil Anna ha til slutt?",
+        "en": "What does Anna want in the end?",
+        "options": [
+          "En pizza",
+          "En kaffe til",
+          "En kanelbolle"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s03",
+    "title": "Noras katt",
+    "titleEn": "Nora's cat",
+    "level": "A0",
+    "topic": "home",
+    "sentences": [
+      {
+        "no": "Nora har en katt.",
+        "en": "Nora has a cat."
+      },
+      {
+        "no": "Katten heter Pus.",
+        "en": "The cat is called Pus."
+      },
+      {
+        "no": "Pus er svart og veldig søt.",
+        "en": "Pus is black and very cute."
+      },
+      {
+        "no": "Hver morgen sitter han i vinduet og ser på fuglene.",
+        "en": "Every morning he sits in the window and looks at the birds."
+      },
+      {
+        "no": "Han sover mye.",
+        "en": "He sleeps a lot."
+      },
+      {
+        "no": "Og han spiser enda mer.",
+        "en": "And he eats even more."
+      },
+      {
+        "no": "Pus er en stor katt!",
+        "en": "Pus is a big cat!"
+      }
+    ],
+    "glossary": [
+      {
+        "w": "nora",
+        "base": "Nora",
+        "en": "Nora (name)"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "has, have"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "katt",
+        "base": "katt",
+        "en": "cat"
+      },
+      {
+        "w": "katten",
+        "base": "katt",
+        "en": "the cat"
+      },
+      {
+        "w": "heter",
+        "base": "hete",
+        "en": "am called, is called"
+      },
+      {
+        "w": "pus",
+        "base": "Pus",
+        "en": "Pus (cat's name)"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "svart",
+        "base": "svart",
+        "en": "black"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "veldig",
+        "base": "veldig",
+        "en": "very"
+      },
+      {
+        "w": "søt",
+        "base": "søt",
+        "en": "cute, sweet"
+      },
+      {
+        "w": "hver",
+        "base": "hver",
+        "en": "every, each"
+      },
+      {
+        "w": "morgen",
+        "base": "morgen",
+        "en": "morning (i morgen = tomorrow)"
+      },
+      {
+        "w": "sitter",
+        "base": "sitte",
+        "en": "sit(s)"
+      },
+      {
+        "w": "han",
+        "base": "han",
+        "en": "he"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in"
+      },
+      {
+        "w": "vinduet",
+        "base": "vindu",
+        "en": "the window"
+      },
+      {
+        "w": "ser",
+        "base": "se",
+        "en": "looks (ser på = looks at)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on, at"
+      },
+      {
+        "w": "fuglene",
+        "base": "fugl",
+        "en": "the birds"
+      },
+      {
+        "w": "sover",
+        "base": "sove",
+        "en": "sleep(s)"
+      },
+      {
+        "w": "mye",
+        "base": "mye",
+        "en": "a lot, much"
+      },
+      {
+        "w": "spiser",
+        "base": "spise",
+        "en": "eat(s)"
+      },
+      {
+        "w": "enda",
+        "base": "enda",
+        "en": "even (enda mer = even more)"
+      },
+      {
+        "w": "mer",
+        "base": "mer",
+        "en": "more"
+      },
+      {
+        "w": "stor",
+        "base": "stor",
+        "en": "big"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hvilken farge har Pus?",
+        "en": "What colour is Pus?",
+        "options": [
+          "Hvit",
+          "Svart",
+          "Grå"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hva gjør Pus hver morgen?",
+        "en": "What does Pus do every morning?",
+        "options": [
+          "Han ser på fuglene",
+          "Han spiser fisk",
+          "Han går ut"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hvorfor er Pus stor?",
+        "en": "Why is Pus big?",
+        "options": [
+          "Han trener mye",
+          "Han er gammel",
+          "Han spiser mye"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s04",
+    "title": "En vintermorgen",
+    "titleEn": "A winter morning",
+    "level": "A0",
+    "topic": "weather",
+    "sentences": [
+      {
+        "no": "Klokka er sju.",
+        "en": "It is seven o'clock."
+      },
+      {
+        "no": "Det er mørkt og kaldt ute.",
+        "en": "It is dark and cold outside."
+      },
+      {
+        "no": "Det er minus femten grader!",
+        "en": "It is minus fifteen degrees!"
+      },
+      {
+        "no": "Jeg drikker kaffe og ser ut av vinduet.",
+        "en": "I drink coffee and look out of the window."
+      },
+      {
+        "no": "Alt er hvitt.",
+        "en": "Everything is white."
+      },
+      {
+        "no": "Jeg vil ikke gå ut.",
+        "en": "I don't want to go out."
+      },
+      {
+        "no": "Men hunden min vil ut!",
+        "en": "But my dog wants to go out!"
+      }
+    ],
+    "glossary": [
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "sju",
+        "base": "sju",
+        "en": "seven"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it"
+      },
+      {
+        "w": "mørkt",
+        "base": "mørk",
+        "en": "dark"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "kaldt",
+        "base": "kald",
+        "en": "cold"
+      },
+      {
+        "w": "ute",
+        "base": "ute",
+        "en": "outside"
+      },
+      {
+        "w": "minus",
+        "base": "minus",
+        "en": "minus"
+      },
+      {
+        "w": "femten",
+        "base": "femten",
+        "en": "fifteen"
+      },
+      {
+        "w": "grader",
+        "base": "grad",
+        "en": "degrees"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "drikker",
+        "base": "drikke",
+        "en": "drink(s)"
+      },
+      {
+        "w": "kaffe",
+        "base": "kaffe",
+        "en": "coffee"
+      },
+      {
+        "w": "ser",
+        "base": "se",
+        "en": "look (ser ut av = look out of)"
+      },
+      {
+        "w": "ut",
+        "base": "ut",
+        "en": "out"
+      },
+      {
+        "w": "av",
+        "base": "av",
+        "en": "of, off"
+      },
+      {
+        "w": "vinduet",
+        "base": "vindu",
+        "en": "the window"
+      },
+      {
+        "w": "alt",
+        "base": "alt",
+        "en": "everything"
+      },
+      {
+        "w": "hvitt",
+        "base": "hvit",
+        "en": "white"
+      },
+      {
+        "w": "vil",
+        "base": "ville",
+        "en": "want(s)"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "gå",
+        "base": "gå",
+        "en": "go, walk"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "hunden",
+        "base": "hund",
+        "en": "the dog"
+      },
+      {
+        "w": "min",
+        "base": "min",
+        "en": "my"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hva er klokka?",
+        "en": "What time is it?",
+        "options": [
+          "Sju",
+          "Ni",
+          "Tolv"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hvor kaldt er det?",
+        "en": "How cold is it?",
+        "options": [
+          "Minus fem grader",
+          "Minus femten grader",
+          "Pluss femten grader"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hvem vil gå ut?",
+        "en": "Who wants to go out?",
+        "options": [
+          "Jeg",
+          "Katten",
+          "Hunden"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s05",
+    "title": "Bussen er sen",
+    "titleEn": "The bus is late",
+    "level": "A0",
+    "topic": "transport",
+    "sentences": [
+      {
+        "no": "Jeg står på bussholdeplassen.",
+        "en": "I am standing at the bus stop."
+      },
+      {
+        "no": "Bussen kommer klokka åtte.",
+        "en": "The bus comes at eight o'clock."
+      },
+      {
+        "no": "Nå er klokka ti over åtte.",
+        "en": "Now it is ten past eight."
+      },
+      {
+        "no": "Det er kaldt, og jeg venter og venter.",
+        "en": "It is cold, and I wait and wait."
+      },
+      {
+        "no": "Så sjekker jeg appen.",
+        "en": "Then I check the app."
+      },
+      {
+        "no": "Å nei, det er søndag!",
+        "en": "Oh no, it's Sunday!"
+      },
+      {
+        "no": "Bussen kommer klokka ni.",
+        "en": "The bus comes at nine o'clock."
+      }
+    ],
+    "glossary": [
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "står",
+        "base": "stå",
+        "en": "stand(s)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "at"
+      },
+      {
+        "w": "bussholdeplassen",
+        "base": "bussholdeplass",
+        "en": "the bus stop"
+      },
+      {
+        "w": "bussen",
+        "base": "buss",
+        "en": "the bus"
+      },
+      {
+        "w": "kommer",
+        "base": "komme",
+        "en": "come(s)"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "åtte",
+        "base": "åtte",
+        "en": "eight"
+      },
+      {
+        "w": "nå",
+        "base": "nå",
+        "en": "now"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "ti",
+        "base": "ti",
+        "en": "ten"
+      },
+      {
+        "w": "over",
+        "base": "over",
+        "en": "past (ti over = ten past)"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it"
+      },
+      {
+        "w": "kaldt",
+        "base": "kald",
+        "en": "cold"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "venter",
+        "base": "vente",
+        "en": "wait(s)"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "then"
+      },
+      {
+        "w": "sjekker",
+        "base": "sjekke",
+        "en": "check"
+      },
+      {
+        "w": "appen",
+        "base": "app",
+        "en": "the app"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "oh"
+      },
+      {
+        "w": "nei",
+        "base": "nei",
+        "en": "no"
+      },
+      {
+        "w": "søndag",
+        "base": "søndag",
+        "en": "Sunday"
+      },
+      {
+        "w": "ni",
+        "base": "ni",
+        "en": "nine"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hvor står jeg?",
+        "en": "Where am I standing?",
+        "options": [
+          "På bussholdeplassen",
+          "På jobb",
+          "På kafeen"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hvilken dag er det?",
+        "en": "What day is it?",
+        "options": [
+          "Lørdag",
+          "Mandag",
+          "Søndag"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Når kommer bussen?",
+        "en": "When does the bus come?",
+        "options": [
+          "Klokka åtte",
+          "Klokka ni",
+          "Klokka ti"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "s06",
+    "title": "Matpakken",
+    "titleEn": "The packed lunch",
+    "level": "A1",
+    "topic": "food",
+    "sentences": [
+      {
+        "no": "I Norge spiser mange matpakke til lunsj.",
+        "en": "In Norway, many people eat a packed lunch for lunch."
+      },
+      {
+        "no": "Det er brødskiver med pålegg, pakket i matpapir.",
+        "en": "It is slices of bread with toppings, wrapped in sandwich paper."
+      },
+      {
+        "no": "Kari lager matpakke hver kveld.",
+        "en": "Kari makes a packed lunch every evening."
+      },
+      {
+        "no": "Hun legger ost og brunost på brødskivene.",
+        "en": "She puts cheese and brown cheese on the slices of bread."
+      },
+      {
+        "no": "Om morgenen legger hun matpakken på kjøkkenbenken.",
+        "en": "In the morning she puts the packed lunch on the kitchen counter."
+      },
+      {
+        "no": "Klokka elleve er Kari på jobb, og hun er sulten.",
+        "en": "At eleven o'clock Kari is at work, and she is hungry."
+      },
+      {
+        "no": "Hun åpner sekken, men matpakken er ikke der!",
+        "en": "She opens her backpack, but the packed lunch is not there!"
+      },
+      {
+        "no": "Så får hun en melding fra mannen sin.",
+        "en": "Then she gets a message from her husband."
+      },
+      {
+        "no": "«Takk for matpakken! Den var kjempegod.»",
+        "en": "\"Thanks for the packed lunch! It was really good.\""
+      }
+    ],
+    "glossary": [
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in"
+      },
+      {
+        "w": "norge",
+        "base": "Norge",
+        "en": "Norway"
+      },
+      {
+        "w": "spiser",
+        "base": "spise",
+        "en": "eat(s)"
+      },
+      {
+        "w": "mange",
+        "base": "mange",
+        "en": "many (people)"
+      },
+      {
+        "w": "matpakke",
+        "base": "matpakke",
+        "en": "packed lunch"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "for (til lunsj = for lunch)"
+      },
+      {
+        "w": "lunsj",
+        "base": "lunsj",
+        "en": "lunch"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "brødskiver",
+        "base": "brødskive",
+        "en": "slices of bread"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "pålegg",
+        "base": "pålegg",
+        "en": "sandwich toppings"
+      },
+      {
+        "w": "pakket",
+        "base": "pakke",
+        "en": "wrapped, packed"
+      },
+      {
+        "w": "matpapir",
+        "base": "matpapir",
+        "en": "sandwich paper"
+      },
+      {
+        "w": "kari",
+        "base": "Kari",
+        "en": "Kari (name)"
+      },
+      {
+        "w": "lager",
+        "base": "lage",
+        "en": "make(s), build(s)"
+      },
+      {
+        "w": "hver",
+        "base": "hver",
+        "en": "every, each"
+      },
+      {
+        "w": "kveld",
+        "base": "kveld",
+        "en": "evening (i kveld = tonight)"
+      },
+      {
+        "w": "hun",
+        "base": "hun",
+        "en": "she"
+      },
+      {
+        "w": "legger",
+        "base": "legge",
+        "en": "put(s)"
+      },
+      {
+        "w": "ost",
+        "base": "ost",
+        "en": "cheese"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "brunost",
+        "base": "brunost",
+        "en": "brown cheese (sweet Norwegian cheese)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on / at"
+      },
+      {
+        "w": "brødskivene",
+        "base": "brødskive",
+        "en": "the slices of bread"
+      },
+      {
+        "w": "om",
+        "base": "om",
+        "en": "in (om morgenen = in the morning)"
+      },
+      {
+        "w": "morgenen",
+        "base": "morgen",
+        "en": "the morning"
+      },
+      {
+        "w": "matpakken",
+        "base": "matpakke",
+        "en": "the packed lunch"
+      },
+      {
+        "w": "kjøkkenbenken",
+        "base": "kjøkkenbenk",
+        "en": "the kitchen counter"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "elleve",
+        "base": "elleve",
+        "en": "eleven"
+      },
+      {
+        "w": "jobb",
+        "base": "jobb",
+        "en": "job, work"
+      },
+      {
+        "w": "sulten",
+        "base": "sulten",
+        "en": "hungry"
+      },
+      {
+        "w": "åpner",
+        "base": "åpne",
+        "en": "open(s)"
+      },
+      {
+        "w": "sekken",
+        "base": "sekk",
+        "en": "the backpack"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "der",
+        "base": "der",
+        "en": "there"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "then"
+      },
+      {
+        "w": "får",
+        "base": "få",
+        "en": "get(s)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "melding",
+        "base": "melding",
+        "en": "message"
+      },
+      {
+        "w": "fra",
+        "base": "fra",
+        "en": "from"
+      },
+      {
+        "w": "mannen",
+        "base": "mann",
+        "en": "the man / the husband"
+      },
+      {
+        "w": "sin",
+        "base": "sin",
+        "en": "her (own)"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks, please"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "for"
+      },
+      {
+        "w": "den",
+        "base": "den",
+        "en": "it"
+      },
+      {
+        "w": "var",
+        "base": "være",
+        "en": "was, were"
+      },
+      {
+        "w": "kjempegod",
+        "base": "kjempegod",
+        "en": "really good, delicious"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Når lager Kari matpakke?",
+        "en": "When does Kari make her packed lunch?",
+        "options": [
+          "Om morgenen",
+          "Hver kveld",
+          "På jobb"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hva legger hun på brødskivene?",
+        "en": "What does she put on the slices of bread?",
+        "options": [
+          "Ost og brunost",
+          "Skinke og egg",
+          "Syltetøy"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hvem spiste matpakken?",
+        "en": "Who ate the packed lunch?",
+        "options": [
+          "Kari",
+          "Katten",
+          "Mannen til Kari"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s07",
+    "title": "På treningssenteret",
+    "titleEn": "At the gym",
+    "level": "A1",
+    "topic": "fitness",
+    "sentences": [
+      {
+        "no": "Andrij trener tre ganger i uka.",
+        "en": "Andrij works out three times a week."
+      },
+      {
+        "no": "I dag er han på treningssenteret klokka seks om morgenen.",
+        "en": "Today he is at the gym at six in the morning."
+      },
+      {
+        "no": "Det er nesten ingen der.",
+        "en": "There is almost nobody there."
+      },
+      {
+        "no": "Han løper på tredemølla i tjue minutter.",
+        "en": "He runs on the treadmill for twenty minutes."
+      },
+      {
+        "no": "Så løfter han vekter.",
+        "en": "Then he lifts weights."
+      },
+      {
+        "no": "Ved siden av ham står en gammel mann.",
+        "en": "Next to him stands an old man."
+      },
+      {
+        "no": "Mannen er minst sytti år.",
+        "en": "The man is at least seventy years old."
+      },
+      {
+        "no": "Men han løfter mye mer enn Andrij!",
+        "en": "But he lifts much more than Andrij!"
+      },
+      {
+        "no": "«Jeg trener hver dag», sier mannen og smiler.",
+        "en": "\"I train every day,\" the man says and smiles."
+      },
+      {
+        "no": "Andrij tenker: «Jeg må komme oftere.»",
+        "en": "Andrij thinks: \"I have to come more often.\""
+      }
+    ],
+    "glossary": [
+      {
+        "w": "andrij",
+        "base": "Andrij",
+        "en": "Andrij (name)"
+      },
+      {
+        "w": "trener",
+        "base": "trene",
+        "en": "train(s), work(s) out"
+      },
+      {
+        "w": "tre",
+        "base": "tre",
+        "en": "three"
+      },
+      {
+        "w": "ganger",
+        "base": "gang",
+        "en": "times"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "a / for (i uka = a week; i tjue minutter = for twenty minutes)"
+      },
+      {
+        "w": "uka",
+        "base": "uke",
+        "en": "the week"
+      },
+      {
+        "w": "dag",
+        "base": "dag",
+        "en": "day (i dag = today)"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "han",
+        "base": "han",
+        "en": "he"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on, at"
+      },
+      {
+        "w": "treningssenteret",
+        "base": "treningssenter",
+        "en": "the gym"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "seks",
+        "base": "seks",
+        "en": "six"
+      },
+      {
+        "w": "om",
+        "base": "om",
+        "en": "in (om morgenen = in the morning)"
+      },
+      {
+        "w": "morgenen",
+        "base": "morgen",
+        "en": "the morning"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "there (det er = there is)"
+      },
+      {
+        "w": "nesten",
+        "base": "nesten",
+        "en": "almost"
+      },
+      {
+        "w": "ingen",
+        "base": "ingen",
+        "en": "no, nobody, none"
+      },
+      {
+        "w": "der",
+        "base": "der",
+        "en": "there"
+      },
+      {
+        "w": "løper",
+        "base": "løpe",
+        "en": "run(s)"
+      },
+      {
+        "w": "tredemølla",
+        "base": "tredemølle",
+        "en": "the treadmill"
+      },
+      {
+        "w": "tjue",
+        "base": "tjue",
+        "en": "twenty"
+      },
+      {
+        "w": "minutter",
+        "base": "minutt",
+        "en": "minutes"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "then"
+      },
+      {
+        "w": "løfter",
+        "base": "løfte",
+        "en": "lift(s)"
+      },
+      {
+        "w": "vekter",
+        "base": "vekt",
+        "en": "weights"
+      },
+      {
+        "w": "ved",
+        "base": "ved",
+        "en": "by (ved siden av = next to)"
+      },
+      {
+        "w": "siden",
+        "base": "siden",
+        "en": "since, because / (ved siden av = next to)"
+      },
+      {
+        "w": "av",
+        "base": "av",
+        "en": "of (ved siden av = next to)"
+      },
+      {
+        "w": "ham",
+        "base": "ham",
+        "en": "him"
+      },
+      {
+        "w": "står",
+        "base": "stå",
+        "en": "stand(s)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "gammel",
+        "base": "gammel",
+        "en": "old"
+      },
+      {
+        "w": "mann",
+        "base": "mann",
+        "en": "man"
+      },
+      {
+        "w": "mannen",
+        "base": "mann",
+        "en": "the man / the husband"
+      },
+      {
+        "w": "minst",
+        "base": "minst",
+        "en": "at least"
+      },
+      {
+        "w": "sytti",
+        "base": "sytti",
+        "en": "seventy"
+      },
+      {
+        "w": "år",
+        "base": "år",
+        "en": "year(s)"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "mye",
+        "base": "mye",
+        "en": "a lot, much"
+      },
+      {
+        "w": "mer",
+        "base": "mer",
+        "en": "more"
+      },
+      {
+        "w": "enn",
+        "base": "enn",
+        "en": "than"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "hver",
+        "base": "hver",
+        "en": "every, each"
+      },
+      {
+        "w": "sier",
+        "base": "si",
+        "en": "say(s)"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "smiler",
+        "base": "smile",
+        "en": "smile(s)"
+      },
+      {
+        "w": "tenker",
+        "base": "tenke",
+        "en": "think(s)"
+      },
+      {
+        "w": "må",
+        "base": "måtte",
+        "en": "must, have to"
+      },
+      {
+        "w": "komme",
+        "base": "komme",
+        "en": "come"
+      },
+      {
+        "w": "oftere",
+        "base": "ofte",
+        "en": "more often"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hvor ofte trener Andrij?",
+        "en": "How often does Andrij work out?",
+        "options": [
+          "Hver dag",
+          "Tre ganger i uka",
+          "En gang i uka"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hvor gammel er mannen?",
+        "en": "How old is the man?",
+        "options": [
+          "Minst sytti år",
+          "Tjue år",
+          "Førti år"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hvem løfter mest?",
+        "en": "Who lifts the most?",
+        "options": [
+          "Andrij",
+          "Ingen",
+          "Den gamle mannen"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s08",
+    "title": "Norsk med en app",
+    "titleEn": "Norwegian with an app",
+    "level": "A1",
+    "topic": "learning",
+    "sentences": [
+      {
+        "no": "Olena lærer norsk med en app.",
+        "en": "Olena is learning Norwegian with an app."
+      },
+      {
+        "no": "Hun øver femten minutter hver dag.",
+        "en": "She practises fifteen minutes every day."
+      },
+      {
+        "no": "Nå kan hun mange ord, for eksempel «pose», «kvittering» og «takk».",
+        "en": "Now she knows many words, for example \"bag\", \"receipt\" and \"thanks\"."
+      },
+      {
+        "no": "I dag er hun på butikken.",
+        "en": "Today she is at the shop."
+      },
+      {
+        "no": "«Hei! Trenger du pose?» spør mannen i kassa.",
+        "en": "\"Hi! Do you need a bag?\" asks the man at the checkout."
+      },
+      {
+        "no": "Olena forstår alt! Hun er veldig stolt.",
+        "en": "Olena understands everything! She is very proud."
+      },
+      {
+        "no": "«Ja, takk», svarer hun.",
+        "en": "\"Yes, please,\" she answers."
+      },
+      {
+        "no": "Så sier mannen noe mer, men han snakker veldig fort.",
+        "en": "Then the man says something more, but he speaks very fast."
+      },
+      {
+        "no": "Olena smiler og sier «ja, takk» igjen.",
+        "en": "Olena smiles and says \"yes, please\" again."
+      },
+      {
+        "no": "Nå har hun en pose, en kvittering og et Flax-lodd.",
+        "en": "Now she has a bag, a receipt and a Flax scratch card."
+      }
+    ],
+    "glossary": [
+      {
+        "w": "olena",
+        "base": "Olena",
+        "en": "Olena (name)"
+      },
+      {
+        "w": "lærer",
+        "base": "lære",
+        "en": "learn(s)"
+      },
+      {
+        "w": "norsk",
+        "base": "norsk",
+        "en": "Norwegian"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "app",
+        "base": "app",
+        "en": "app"
+      },
+      {
+        "w": "hun",
+        "base": "hun",
+        "en": "she"
+      },
+      {
+        "w": "øver",
+        "base": "øve",
+        "en": "practise(s)"
+      },
+      {
+        "w": "femten",
+        "base": "femten",
+        "en": "fifteen"
+      },
+      {
+        "w": "minutter",
+        "base": "minutt",
+        "en": "minutes"
+      },
+      {
+        "w": "hver",
+        "base": "hver",
+        "en": "every, each"
+      },
+      {
+        "w": "dag",
+        "base": "dag",
+        "en": "day (i dag = today)"
+      },
+      {
+        "w": "nå",
+        "base": "nå",
+        "en": "now"
+      },
+      {
+        "w": "kan",
+        "base": "kunne",
+        "en": "knows"
+      },
+      {
+        "w": "mange",
+        "base": "mange",
+        "en": "many"
+      },
+      {
+        "w": "ord",
+        "base": "ord",
+        "en": "word(s)"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "for (for eksempel = for example)"
+      },
+      {
+        "w": "eksempel",
+        "base": "eksempel",
+        "en": "example (for eksempel = for example)"
+      },
+      {
+        "w": "pose",
+        "base": "pose",
+        "en": "bag"
+      },
+      {
+        "w": "kvittering",
+        "base": "kvittering",
+        "en": "receipt"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "takk",
+        "base": "takk",
+        "en": "thanks / please (ja, takk = yes, please)"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "at (i kassa = at the checkout)"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "at"
+      },
+      {
+        "w": "butikken",
+        "base": "butikk",
+        "en": "the shop"
+      },
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "trenger",
+        "base": "trenge",
+        "en": "need(s)"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "spør",
+        "base": "spørre",
+        "en": "ask(s)"
+      },
+      {
+        "w": "mannen",
+        "base": "mann",
+        "en": "the man / the husband"
+      },
+      {
+        "w": "kassa",
+        "base": "kasse",
+        "en": "the checkout, the till"
+      },
+      {
+        "w": "forstår",
+        "base": "forstå",
+        "en": "understand(s)"
+      },
+      {
+        "w": "alt",
+        "base": "alt",
+        "en": "everything"
+      },
+      {
+        "w": "veldig",
+        "base": "veldig",
+        "en": "very"
+      },
+      {
+        "w": "stolt",
+        "base": "stolt",
+        "en": "proud"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "svarer",
+        "base": "svare",
+        "en": "answer(s)"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "then"
+      },
+      {
+        "w": "sier",
+        "base": "si",
+        "en": "say(s)"
+      },
+      {
+        "w": "noe",
+        "base": "noe",
+        "en": "something, anything"
+      },
+      {
+        "w": "mer",
+        "base": "mer",
+        "en": "more"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "han",
+        "base": "han",
+        "en": "he"
+      },
+      {
+        "w": "snakker",
+        "base": "snakke",
+        "en": "talk(s), speak(s)"
+      },
+      {
+        "w": "fort",
+        "base": "fort",
+        "en": "fast, quickly"
+      },
+      {
+        "w": "smiler",
+        "base": "smile",
+        "en": "smile(s)"
+      },
+      {
+        "w": "igjen",
+        "base": "igjen",
+        "en": "again"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "has, have"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a, an (neuter)"
+      },
+      {
+        "w": "flax-lodd",
+        "base": "Flax-lodd",
+        "en": "Flax scratch card (lottery ticket)"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hvor lenge øver Olena hver dag?",
+        "en": "How long does Olena practise every day?",
+        "options": [
+          "En time",
+          "Femten minutter",
+          "Fem minutter"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hva spør mannen i kassa om først?",
+        "en": "What does the man at the checkout ask about first?",
+        "options": [
+          "Om hun trenger pose",
+          "Om hun har kort",
+          "Om hun vil ha kaffe"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hvorfor har Olena et Flax-lodd?",
+        "en": "Why does Olena have a Flax scratch card?",
+        "options": [
+          "Hun vil vinne penger",
+          "Det er gratis",
+          "Hun sa «ja, takk» igjen"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s09",
+    "title": "En tekstmelding",
+    "titleEn": "A text message",
+    "level": "A1",
+    "topic": "social",
+    "sentences": [
+      {
+        "no": "Lise: Hei! Hva gjør du i kveld?",
+        "en": "Lise: Hi! What are you doing tonight?"
+      },
+      {
+        "no": "Jonas: Ikke noe spesielt. Hvorfor?",
+        "en": "Jonas: Nothing special. Why?"
+      },
+      {
+        "no": "Lise: Vil du se en film?",
+        "en": "Lise: Do you want to watch a film?"
+      },
+      {
+        "no": "Jonas: Ja, gjerne! Hvilken film?",
+        "en": "Jonas: Yes, I'd love to! Which film?"
+      },
+      {
+        "no": "Lise: En ny skrekkfilm.",
+        "en": "Lise: A new horror film."
+      },
+      {
+        "no": "Jonas: Øh... Jeg liker ikke skrekkfilmer. Jeg blir redd.",
+        "en": "Jonas: Uh... I don't like horror films. I get scared."
+      },
+      {
+        "no": "Lise: Haha! Ok, hva med en komedie?",
+        "en": "Lise: Haha! OK, what about a comedy?"
+      },
+      {
+        "no": "Jonas: Perfekt. Hos meg klokka åtte?",
+        "en": "Jonas: Perfect. At my place at eight?"
+      },
+      {
+        "no": "Lise: Ja! Jeg tar med popkorn.",
+        "en": "Lise: Yes! I'll bring popcorn."
+      },
+      {
+        "no": "Jonas: Bra. Og ikke si det til noen!",
+        "en": "Jonas: Good. And don't tell anyone!"
+      }
+    ],
+    "glossary": [
+      {
+        "w": "lise",
+        "base": "Lise",
+        "en": "Lise (name)"
+      },
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "hva",
+        "base": "hva",
+        "en": "what"
+      },
+      {
+        "w": "gjør",
+        "base": "gjøre",
+        "en": "do(es)"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "this (i kveld = tonight)"
+      },
+      {
+        "w": "kveld",
+        "base": "kveld",
+        "en": "evening (i kveld = tonight)"
+      },
+      {
+        "w": "jonas",
+        "base": "Jonas",
+        "en": "Jonas (name)"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "noe",
+        "base": "noe",
+        "en": "something (ikke noe = nothing)"
+      },
+      {
+        "w": "spesielt",
+        "base": "spesiell",
+        "en": "special"
+      },
+      {
+        "w": "hvorfor",
+        "base": "hvorfor",
+        "en": "why"
+      },
+      {
+        "w": "vil",
+        "base": "ville",
+        "en": "want(s), will"
+      },
+      {
+        "w": "se",
+        "base": "se",
+        "en": "watch"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "film",
+        "base": "film",
+        "en": "film, movie"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "gjerne",
+        "base": "gjerne",
+        "en": "gladly, I'd love to"
+      },
+      {
+        "w": "hvilken",
+        "base": "hvilken",
+        "en": "which, what"
+      },
+      {
+        "w": "ny",
+        "base": "ny",
+        "en": "new"
+      },
+      {
+        "w": "skrekkfilm",
+        "base": "skrekkfilm",
+        "en": "horror film"
+      },
+      {
+        "w": "øh",
+        "base": "øh",
+        "en": "uh, um"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "liker",
+        "base": "like",
+        "en": "like"
+      },
+      {
+        "w": "skrekkfilmer",
+        "base": "skrekkfilm",
+        "en": "horror films"
+      },
+      {
+        "w": "blir",
+        "base": "bli",
+        "en": "become, get"
+      },
+      {
+        "w": "redd",
+        "base": "redd",
+        "en": "scared, afraid"
+      },
+      {
+        "w": "haha",
+        "base": "haha",
+        "en": "haha"
+      },
+      {
+        "w": "ok",
+        "base": "ok",
+        "en": "OK"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with / along (hva med = what about; ta med = bring)"
+      },
+      {
+        "w": "komedie",
+        "base": "komedie",
+        "en": "comedy"
+      },
+      {
+        "w": "perfekt",
+        "base": "perfekt",
+        "en": "perfect"
+      },
+      {
+        "w": "hos",
+        "base": "hos",
+        "en": "at (someone's place)"
+      },
+      {
+        "w": "meg",
+        "base": "meg",
+        "en": "me"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "åtte",
+        "base": "åtte",
+        "en": "eight"
+      },
+      {
+        "w": "tar",
+        "base": "ta",
+        "en": "take (tar med = bring)"
+      },
+      {
+        "w": "popkorn",
+        "base": "popkorn",
+        "en": "popcorn"
+      },
+      {
+        "w": "bra",
+        "base": "bra",
+        "en": "good, well"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "si",
+        "base": "si",
+        "en": "say"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it, that"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "to"
+      },
+      {
+        "w": "noen",
+        "base": "noen",
+        "en": "some, someone, anyone"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hva vil Lise gjøre i kveld?",
+        "en": "What does Lise want to do tonight?",
+        "options": [
+          "Se en film",
+          "Gå på kafé",
+          "Trene"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hvorfor vil ikke Jonas se skrekkfilm?",
+        "en": "Why doesn't Jonas want to watch a horror film?",
+        "options": [
+          "Han er sliten",
+          "Han blir redd",
+          "Han har sett den"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hva tar Lise med?",
+        "en": "What is Lise bringing?",
+        "options": [
+          "Pizza",
+          "Brus",
+          "Popkorn"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s10",
+    "title": "Vafler",
+    "titleEn": "Waffles",
+    "level": "A1",
+    "topic": "food",
+    "sentences": [
+      {
+        "no": "Alle i Norge elsker vafler.",
+        "en": "Everyone in Norway loves waffles."
+      },
+      {
+        "no": "Her er en enkel oppskrift.",
+        "en": "Here is a simple recipe."
+      },
+      {
+        "no": "Du trenger fire egg, fem desiliter melk, fire desiliter mel, en desiliter sukker og litt smeltet smør.",
+        "en": "You need four eggs, five decilitres of milk, four decilitres of flour, one decilitre of sugar and a little melted butter."
+      },
+      {
+        "no": "Bland alt i en stor bolle.",
+        "en": "Mix everything in a big bowl."
+      },
+      {
+        "no": "La røren hvile i ti minutter.",
+        "en": "Let the batter rest for ten minutes."
+      },
+      {
+        "no": "Stek vaflene i et vaffeljern.",
+        "en": "Cook the waffles in a waffle iron."
+      },
+      {
+        "no": "Spis dem med brunost, eller med syltetøy og rømme.",
+        "en": "Eat them with brown cheese, or with jam and sour cream."
+      },
+      {
+        "no": "Viktig: Lag mange vafler!",
+        "en": "Important: Make lots of waffles!"
+      },
+      {
+        "no": "På et norsk kontor forsvinner vafler på to minutter.",
+        "en": "In a Norwegian office, waffles disappear in two minutes."
+      }
+    ],
+    "glossary": [
+      {
+        "w": "alle",
+        "base": "alle",
+        "en": "everyone, all"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in / for (i ti minutter = for ten minutes)"
+      },
+      {
+        "w": "norge",
+        "base": "Norge",
+        "en": "Norway"
+      },
+      {
+        "w": "elsker",
+        "base": "elske",
+        "en": "love"
+      },
+      {
+        "w": "vafler",
+        "base": "vaffel",
+        "en": "waffles"
+      },
+      {
+        "w": "her",
+        "base": "her",
+        "en": "here"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a / one"
+      },
+      {
+        "w": "enkel",
+        "base": "enkel",
+        "en": "simple, easy"
+      },
+      {
+        "w": "oppskrift",
+        "base": "oppskrift",
+        "en": "recipe"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "trenger",
+        "base": "trenge",
+        "en": "need(s)"
+      },
+      {
+        "w": "fire",
+        "base": "fire",
+        "en": "four"
+      },
+      {
+        "w": "egg",
+        "base": "egg",
+        "en": "egg(s)"
+      },
+      {
+        "w": "fem",
+        "base": "fem",
+        "en": "five"
+      },
+      {
+        "w": "desiliter",
+        "base": "desiliter",
+        "en": "decilitre(s)"
+      },
+      {
+        "w": "melk",
+        "base": "melk",
+        "en": "milk"
+      },
+      {
+        "w": "mel",
+        "base": "mel",
+        "en": "flour"
+      },
+      {
+        "w": "sukker",
+        "base": "sukker",
+        "en": "sugar"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "litt",
+        "base": "litt",
+        "en": "a little, a bit"
+      },
+      {
+        "w": "smeltet",
+        "base": "smelte",
+        "en": "melted"
+      },
+      {
+        "w": "smør",
+        "base": "smør",
+        "en": "butter"
+      },
+      {
+        "w": "bland",
+        "base": "blande",
+        "en": "mix (imperative)"
+      },
+      {
+        "w": "alt",
+        "base": "alt",
+        "en": "everything"
+      },
+      {
+        "w": "stor",
+        "base": "stor",
+        "en": "big"
+      },
+      {
+        "w": "bolle",
+        "base": "bolle",
+        "en": "bowl"
+      },
+      {
+        "w": "la",
+        "base": "la",
+        "en": "let"
+      },
+      {
+        "w": "røren",
+        "base": "røre",
+        "en": "the batter"
+      },
+      {
+        "w": "hvile",
+        "base": "hvile",
+        "en": "rest"
+      },
+      {
+        "w": "ti",
+        "base": "ti",
+        "en": "ten"
+      },
+      {
+        "w": "minutter",
+        "base": "minutt",
+        "en": "minutes"
+      },
+      {
+        "w": "stek",
+        "base": "steke",
+        "en": "cook, fry (imperative)"
+      },
+      {
+        "w": "vaflene",
+        "base": "vaffel",
+        "en": "the waffles"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a, an (neuter)"
+      },
+      {
+        "w": "vaffeljern",
+        "base": "vaffeljern",
+        "en": "waffle iron"
+      },
+      {
+        "w": "spis",
+        "base": "spise",
+        "en": "eat (imperative)"
+      },
+      {
+        "w": "dem",
+        "base": "dem",
+        "en": "them"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "brunost",
+        "base": "brunost",
+        "en": "brown cheese (sweet Norwegian cheese)"
+      },
+      {
+        "w": "eller",
+        "base": "eller",
+        "en": "or"
+      },
+      {
+        "w": "syltetøy",
+        "base": "syltetøy",
+        "en": "jam"
+      },
+      {
+        "w": "rømme",
+        "base": "rømme",
+        "en": "sour cream"
+      },
+      {
+        "w": "viktig",
+        "base": "viktig",
+        "en": "important"
+      },
+      {
+        "w": "lag",
+        "base": "lage",
+        "en": "make (imperative)"
+      },
+      {
+        "w": "mange",
+        "base": "mange",
+        "en": "many"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "in (på et kontor = in an office; på to minutter = in two minutes)"
+      },
+      {
+        "w": "norsk",
+        "base": "norsk",
+        "en": "Norwegian"
+      },
+      {
+        "w": "kontor",
+        "base": "kontor",
+        "en": "office"
+      },
+      {
+        "w": "forsvinner",
+        "base": "forsvinne",
+        "en": "disappear"
+      },
+      {
+        "w": "to",
+        "base": "to",
+        "en": "two"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hvor mange egg trenger du?",
+        "en": "How many eggs do you need?",
+        "options": [
+          "To",
+          "Fire",
+          "Seks"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hvor lenge skal røren hvile?",
+        "en": "How long should the batter rest?",
+        "options": [
+          "Ti minutter",
+          "En time",
+          "To minutter"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hva skjer med vafler på et norsk kontor?",
+        "en": "What happens to waffles in a Norwegian office?",
+        "options": [
+          "Ingen spiser dem",
+          "De blir kalde",
+          "De forsvinner fort"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s11",
+    "title": "Regn i Bergen",
+    "titleEn": "Rain in Bergen",
+    "level": "A1",
+    "topic": "travel",
+    "sentences": [
+      {
+        "no": "Tom er fra England og er på ferie i Bergen.",
+        "en": "Tom is from England and is on holiday in Bergen."
+      },
+      {
+        "no": "Det regner den første dagen.",
+        "en": "It rains on the first day."
+      },
+      {
+        "no": "Det regner den andre dagen også.",
+        "en": "It rains on the second day too."
+      },
+      {
+        "no": "Tom kjøper en paraply, men vinden er sterk, og paraplyen går i stykker.",
+        "en": "Tom buys an umbrella, but the wind is strong, and the umbrella breaks."
+      },
+      {
+        "no": "Han spør en dame på gata: «Regner det alltid her?»",
+        "en": "He asks a woman in the street: \"Does it always rain here?\""
+      },
+      {
+        "no": "«Nei da», svarer hun. «Noen ganger snør det.»",
+        "en": "\"Oh no,\" she answers. \"Sometimes it snows.\""
+      },
+      {
+        "no": "Tom ler og kjøper en god regnjakke.",
+        "en": "Tom laughs and buys a good rain jacket."
+      },
+      {
+        "no": "Nå ser han ut som en ekte bergenser.",
+        "en": "Now he looks like a real person from Bergen."
+      }
+    ],
+    "glossary": [
+      {
+        "w": "tom",
+        "base": "Tom",
+        "en": "Tom (name)"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "fra",
+        "base": "fra",
+        "en": "from"
+      },
+      {
+        "w": "england",
+        "base": "England",
+        "en": "England"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on / in (på ferie = on holiday; på gata = in the street)"
+      },
+      {
+        "w": "ferie",
+        "base": "ferie",
+        "en": "holiday, vacation"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in (i stykker = to pieces)"
+      },
+      {
+        "w": "bergen",
+        "base": "Bergen",
+        "en": "Bergen (city)"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it"
+      },
+      {
+        "w": "regner",
+        "base": "regne",
+        "en": "rain(s)"
+      },
+      {
+        "w": "den",
+        "base": "den",
+        "en": "the (den første dagen = the first day)"
+      },
+      {
+        "w": "første",
+        "base": "første",
+        "en": "first"
+      },
+      {
+        "w": "dagen",
+        "base": "dag",
+        "en": "the day"
+      },
+      {
+        "w": "andre",
+        "base": "annen",
+        "en": "second / others"
+      },
+      {
+        "w": "også",
+        "base": "også",
+        "en": "also, too"
+      },
+      {
+        "w": "kjøper",
+        "base": "kjøpe",
+        "en": "buy(s)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "paraply",
+        "base": "paraply",
+        "en": "umbrella"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "vinden",
+        "base": "vind",
+        "en": "the wind"
+      },
+      {
+        "w": "sterk",
+        "base": "sterk",
+        "en": "strong"
+      },
+      {
+        "w": "paraplyen",
+        "base": "paraply",
+        "en": "the umbrella"
+      },
+      {
+        "w": "går",
+        "base": "gå",
+        "en": "goes (går i stykker = breaks)"
+      },
+      {
+        "w": "stykker",
+        "base": "stykke",
+        "en": "pieces (gå i stykker = break)"
+      },
+      {
+        "w": "han",
+        "base": "han",
+        "en": "he"
+      },
+      {
+        "w": "spør",
+        "base": "spørre",
+        "en": "ask(s)"
+      },
+      {
+        "w": "dame",
+        "base": "dame",
+        "en": "woman, lady"
+      },
+      {
+        "w": "gata",
+        "base": "gate",
+        "en": "the street"
+      },
+      {
+        "w": "alltid",
+        "base": "alltid",
+        "en": "always"
+      },
+      {
+        "w": "her",
+        "base": "her",
+        "en": "here"
+      },
+      {
+        "w": "nei",
+        "base": "nei",
+        "en": "no"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "(softening particle; nei da = oh no, not at all)"
+      },
+      {
+        "w": "svarer",
+        "base": "svare",
+        "en": "answer(s)"
+      },
+      {
+        "w": "hun",
+        "base": "hun",
+        "en": "she"
+      },
+      {
+        "w": "noen",
+        "base": "noen",
+        "en": "some, someone, anyone"
+      },
+      {
+        "w": "ganger",
+        "base": "gang",
+        "en": "times"
+      },
+      {
+        "w": "snør",
+        "base": "snø",
+        "en": "snows"
+      },
+      {
+        "w": "ler",
+        "base": "le",
+        "en": "laughs"
+      },
+      {
+        "w": "god",
+        "base": "god",
+        "en": "good"
+      },
+      {
+        "w": "regnjakke",
+        "base": "regnjakke",
+        "en": "rain jacket"
+      },
+      {
+        "w": "nå",
+        "base": "nå",
+        "en": "now"
+      },
+      {
+        "w": "ser",
+        "base": "se",
+        "en": "looks (ser ut som = looks like)"
+      },
+      {
+        "w": "ut",
+        "base": "ut",
+        "en": "out (ser ut = looks)"
+      },
+      {
+        "w": "som",
+        "base": "som",
+        "en": "like, as, who"
+      },
+      {
+        "w": "ekte",
+        "base": "ekte",
+        "en": "real, genuine"
+      },
+      {
+        "w": "bergenser",
+        "base": "bergenser",
+        "en": "person from Bergen"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hvor kommer Tom fra?",
+        "en": "Where does Tom come from?",
+        "options": [
+          "Fra Bergen",
+          "Fra England",
+          "Fra Tromsø"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hva skjer med paraplyen?",
+        "en": "What happens to the umbrella?",
+        "options": [
+          "Den går i stykker",
+          "Tom mister den",
+          "Den er for liten"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hva kjøper Tom til slutt?",
+        "en": "What does Tom buy in the end?",
+        "options": [
+          "En ny paraply",
+          "En lue",
+          "En regnjakke"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s12",
+    "title": "Hjemmekontor",
+    "titleEn": "Home office",
+    "level": "A1",
+    "topic": "work",
+    "sentences": [
+      {
+        "no": "Mykola jobber hjemmefra i dag.",
+        "en": "Mykola is working from home today."
+      },
+      {
+        "no": "Han lager automatiseringer med AI for små bedrifter.",
+        "en": "He builds AI automations for small businesses."
+      },
+      {
+        "no": "Klokka ni har han et videomøte med en ny kunde.",
+        "en": "At nine o'clock he has a video meeting with a new client."
+      },
+      {
+        "no": "Han tar på seg en fin skjorte.",
+        "en": "He puts on a nice shirt."
+      },
+      {
+        "no": "Under bordet har han shorts og ullsokker.",
+        "en": "Under the table he has shorts and wool socks."
+      },
+      {
+        "no": "Møtet går veldig bra.",
+        "en": "The meeting goes very well."
+      },
+      {
+        "no": "Etterpå reiser han seg for å hente kaffe.",
+        "en": "Afterwards he gets up to fetch coffee."
+      },
+      {
+        "no": "Men kameraet er fortsatt på!",
+        "en": "But the camera is still on!"
+      },
+      {
+        "no": "Kunden ser shortsen og de tykke ullsokkene.",
+        "en": "The client sees the shorts and the thick wool socks."
+      },
+      {
+        "no": "«Fine sokker», skriver kunden i chatten. «Vi starter på mandag!»",
+        "en": "\"Nice socks,\" the client writes in the chat. \"We start on Monday!\""
+      }
+    ],
+    "glossary": [
+      {
+        "w": "mykola",
+        "base": "Mykola",
+        "en": "Mykola (name)"
+      },
+      {
+        "w": "jobber",
+        "base": "jobbe",
+        "en": "work(s)"
+      },
+      {
+        "w": "hjemmefra",
+        "base": "hjemmefra",
+        "en": "from home"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in"
+      },
+      {
+        "w": "dag",
+        "base": "dag",
+        "en": "day (i dag = today)"
+      },
+      {
+        "w": "han",
+        "base": "han",
+        "en": "he"
+      },
+      {
+        "w": "lager",
+        "base": "lage",
+        "en": "make(s), build(s)"
+      },
+      {
+        "w": "automatiseringer",
+        "base": "automatisering",
+        "en": "automations"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "ai",
+        "base": "AI",
+        "en": "AI"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "(for å = in order to)"
+      },
+      {
+        "w": "små",
+        "base": "liten",
+        "en": "small (plural)"
+      },
+      {
+        "w": "bedrifter",
+        "base": "bedrift",
+        "en": "businesses, companies"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "ni",
+        "base": "ni",
+        "en": "nine"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "has, have"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a, an (neuter)"
+      },
+      {
+        "w": "videomøte",
+        "base": "videomøte",
+        "en": "video meeting"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "ny",
+        "base": "ny",
+        "en": "new"
+      },
+      {
+        "w": "kunde",
+        "base": "kunde",
+        "en": "client, customer"
+      },
+      {
+        "w": "tar",
+        "base": "ta",
+        "en": "puts (tar på seg = puts on)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on"
+      },
+      {
+        "w": "seg",
+        "base": "seg",
+        "en": "himself (tar på seg = puts on; reiser seg = gets up)"
+      },
+      {
+        "w": "fin",
+        "base": "fin",
+        "en": "nice, fine"
+      },
+      {
+        "w": "skjorte",
+        "base": "skjorte",
+        "en": "shirt"
+      },
+      {
+        "w": "under",
+        "base": "under",
+        "en": "under"
+      },
+      {
+        "w": "bordet",
+        "base": "bord",
+        "en": "the table"
+      },
+      {
+        "w": "shorts",
+        "base": "shorts",
+        "en": "shorts"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "ullsokker",
+        "base": "ullsokk",
+        "en": "wool socks"
+      },
+      {
+        "w": "møtet",
+        "base": "møte",
+        "en": "the meeting"
+      },
+      {
+        "w": "går",
+        "base": "gå",
+        "en": "goes"
+      },
+      {
+        "w": "veldig",
+        "base": "veldig",
+        "en": "very"
+      },
+      {
+        "w": "bra",
+        "base": "bra",
+        "en": "good, well"
+      },
+      {
+        "w": "etterpå",
+        "base": "etterpå",
+        "en": "afterwards"
+      },
+      {
+        "w": "reiser",
+        "base": "reise",
+        "en": "(reiser seg = gets up)"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "hente",
+        "base": "hente",
+        "en": "fetch, get"
+      },
+      {
+        "w": "kaffe",
+        "base": "kaffe",
+        "en": "coffee"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "kameraet",
+        "base": "kamera",
+        "en": "the camera"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "fortsatt",
+        "base": "fortsatt",
+        "en": "still"
+      },
+      {
+        "w": "kunden",
+        "base": "kunde",
+        "en": "the client"
+      },
+      {
+        "w": "ser",
+        "base": "se",
+        "en": "see(s), look(s)"
+      },
+      {
+        "w": "shortsen",
+        "base": "shorts",
+        "en": "the shorts"
+      },
+      {
+        "w": "de",
+        "base": "de",
+        "en": "the (before adjective)"
+      },
+      {
+        "w": "tykke",
+        "base": "tykk",
+        "en": "thick"
+      },
+      {
+        "w": "ullsokkene",
+        "base": "ullsokk",
+        "en": "the wool socks"
+      },
+      {
+        "w": "fine",
+        "base": "fin",
+        "en": "nice"
+      },
+      {
+        "w": "sokker",
+        "base": "sokk",
+        "en": "socks"
+      },
+      {
+        "w": "skriver",
+        "base": "skrive",
+        "en": "write(s)"
+      },
+      {
+        "w": "chatten",
+        "base": "chat",
+        "en": "the chat"
+      },
+      {
+        "w": "vi",
+        "base": "vi",
+        "en": "we"
+      },
+      {
+        "w": "starter",
+        "base": "starte",
+        "en": "start"
+      },
+      {
+        "w": "mandag",
+        "base": "mandag",
+        "en": "Monday"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hvor jobber Mykola i dag?",
+        "en": "Where is Mykola working today?",
+        "options": [
+          "Hjemme",
+          "På kontoret",
+          "På en kafé"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hva har han på seg under bordet?",
+        "en": "What is he wearing under the table?",
+        "options": [
+          "Dressbukser",
+          "Shorts og ullsokker",
+          "Jeans"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hva skjer til slutt?",
+        "en": "What happens in the end?",
+        "options": [
+          "Kunden blir sint",
+          "Møtet stopper",
+          "Kunden vil jobbe med Mykola"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s13",
+    "title": "Hyttetur",
+    "titleEn": "A cabin trip",
+    "level": "A2",
+    "topic": "nature",
+    "sentences": [
+      {
+        "no": "Forrige helg dro Ingrid og vennene hennes på hyttetur.",
+        "en": "Last weekend Ingrid and her friends went on a cabin trip."
+      },
+      {
+        "no": "Hytta ligger på fjellet, tre timer fra Oslo.",
+        "en": "The cabin is in the mountains, three hours from Oslo."
+      },
+      {
+        "no": "Der er det verken strøm eller innlagt vann.",
+        "en": "There is neither electricity nor running water there."
+      },
+      {
+        "no": "«Det er jo det som er så koselig», sa Ingrid.",
+        "en": "\"That's exactly what makes it so cosy,\" said Ingrid."
+      },
+      {
+        "no": "De gikk to kilometer i dyp snø med tunge sekker.",
+        "en": "They walked two kilometres in deep snow with heavy backpacks."
+      },
+      {
+        "no": "Da de kom fram, var det iskaldt inne i hytta.",
+        "en": "When they arrived, it was ice-cold inside the cabin."
+      },
+      {
+        "no": "Petter fyrte i peisen, og Ingrid hentet vann fra bekken.",
+        "en": "Petter lit a fire in the fireplace, and Ingrid fetched water from the stream."
+      },
+      {
+        "no": "Om kvelden spilte de kort og spiste pølser.",
+        "en": "In the evening they played cards and ate sausages."
+      },
+      {
+        "no": "Ingen hadde dekning på mobilen, og det var helt stille.",
+        "en": "Nobody had coverage on their phone, and it was completely quiet."
+      },
+      {
+        "no": "Neste morgen så de en elg rett utenfor vinduet.",
+        "en": "The next morning they saw a moose right outside the window."
+      },
+      {
+        "no": "Alt var perfekt, nesten.",
+        "en": "Everything was perfect, almost."
+      },
+      {
+        "no": "Ingrid hadde nemlig glemt kaffen hjemme.",
+        "en": "You see, Ingrid had forgotten the coffee at home."
+      },
+      {
+        "no": "For en nordmann på hyttetur er det nesten en krise.",
+        "en": "For a Norwegian on a cabin trip, that is almost a crisis."
+      }
+    ],
+    "glossary": [
+      {
+        "w": "forrige",
+        "base": "forrige",
+        "en": "last, previous"
+      },
+      {
+        "w": "helg",
+        "base": "helg",
+        "en": "weekend"
+      },
+      {
+        "w": "dro",
+        "base": "dra",
+        "en": "went, travelled"
+      },
+      {
+        "w": "ingrid",
+        "base": "Ingrid",
+        "en": "Ingrid (name)"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "vennene",
+        "base": "venn",
+        "en": "the friends"
+      },
+      {
+        "w": "hennes",
+        "base": "hennes",
+        "en": "her (possessive)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on / in (på fjellet = in the mountains)"
+      },
+      {
+        "w": "hyttetur",
+        "base": "hyttetur",
+        "en": "cabin trip"
+      },
+      {
+        "w": "hytta",
+        "base": "hytte",
+        "en": "the cabin"
+      },
+      {
+        "w": "ligger",
+        "base": "ligge",
+        "en": "lies, is located"
+      },
+      {
+        "w": "fjellet",
+        "base": "fjell",
+        "en": "the mountain(s)"
+      },
+      {
+        "w": "tre",
+        "base": "tre",
+        "en": "three"
+      },
+      {
+        "w": "timer",
+        "base": "time",
+        "en": "hours"
+      },
+      {
+        "w": "fra",
+        "base": "fra",
+        "en": "from"
+      },
+      {
+        "w": "oslo",
+        "base": "Oslo",
+        "en": "Oslo"
+      },
+      {
+        "w": "der",
+        "base": "der",
+        "en": "there"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it / that / there"
+      },
+      {
+        "w": "verken",
+        "base": "verken",
+        "en": "neither (verken ... eller = neither ... nor)"
+      },
+      {
+        "w": "strøm",
+        "base": "strøm",
+        "en": "electricity"
+      },
+      {
+        "w": "eller",
+        "base": "eller",
+        "en": "or"
+      },
+      {
+        "w": "innlagt",
+        "base": "innlagt",
+        "en": "installed (innlagt vann = running water)"
+      },
+      {
+        "w": "vann",
+        "base": "vann",
+        "en": "water"
+      },
+      {
+        "w": "jo",
+        "base": "jo",
+        "en": "(particle: you know, after all)"
+      },
+      {
+        "w": "som",
+        "base": "som",
+        "en": "that, which"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "so (så koselig); saw (så de = they saw)"
+      },
+      {
+        "w": "koselig",
+        "base": "koselig",
+        "en": "cosy, nice"
+      },
+      {
+        "w": "sa",
+        "base": "si",
+        "en": "said"
+      },
+      {
+        "w": "de",
+        "base": "de",
+        "en": "they"
+      },
+      {
+        "w": "gikk",
+        "base": "gå",
+        "en": "went, walked"
+      },
+      {
+        "w": "to",
+        "base": "to",
+        "en": "two"
+      },
+      {
+        "w": "kilometer",
+        "base": "kilometer",
+        "en": "kilometre(s)"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in"
+      },
+      {
+        "w": "dyp",
+        "base": "dyp",
+        "en": "deep"
+      },
+      {
+        "w": "snø",
+        "base": "snø",
+        "en": "snow"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "tunge",
+        "base": "tung",
+        "en": "heavy"
+      },
+      {
+        "w": "sekker",
+        "base": "sekk",
+        "en": "backpacks"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "when"
+      },
+      {
+        "w": "kom",
+        "base": "komme",
+        "en": "came"
+      },
+      {
+        "w": "fram",
+        "base": "fram",
+        "en": "forward (komme fram = arrive)"
+      },
+      {
+        "w": "var",
+        "base": "være",
+        "en": "was, were"
+      },
+      {
+        "w": "iskaldt",
+        "base": "iskald",
+        "en": "ice-cold"
+      },
+      {
+        "w": "inne",
+        "base": "inne",
+        "en": "inside"
+      },
+      {
+        "w": "petter",
+        "base": "Petter",
+        "en": "Petter (name)"
+      },
+      {
+        "w": "fyrte",
+        "base": "fyre",
+        "en": "made a fire, lit"
+      },
+      {
+        "w": "peisen",
+        "base": "peis",
+        "en": "the fireplace"
+      },
+      {
+        "w": "hentet",
+        "base": "hente",
+        "en": "fetched"
+      },
+      {
+        "w": "bekken",
+        "base": "bekk",
+        "en": "the stream"
+      },
+      {
+        "w": "om",
+        "base": "om",
+        "en": "in (om kvelden = in the evening)"
+      },
+      {
+        "w": "kvelden",
+        "base": "kveld",
+        "en": "the evening"
+      },
+      {
+        "w": "spilte",
+        "base": "spille",
+        "en": "played"
+      },
+      {
+        "w": "kort",
+        "base": "kort",
+        "en": "cards"
+      },
+      {
+        "w": "spiste",
+        "base": "spise",
+        "en": "ate"
+      },
+      {
+        "w": "pølser",
+        "base": "pølse",
+        "en": "sausages, hot dogs"
+      },
+      {
+        "w": "ingen",
+        "base": "ingen",
+        "en": "no, nobody, none"
+      },
+      {
+        "w": "hadde",
+        "base": "ha",
+        "en": "had"
+      },
+      {
+        "w": "dekning",
+        "base": "dekning",
+        "en": "(phone) coverage"
+      },
+      {
+        "w": "mobilen",
+        "base": "mobil",
+        "en": "the (mobile) phone"
+      },
+      {
+        "w": "helt",
+        "base": "helt",
+        "en": "completely, totally"
+      },
+      {
+        "w": "stille",
+        "base": "stille",
+        "en": "quiet, silent"
+      },
+      {
+        "w": "neste",
+        "base": "neste",
+        "en": "next"
+      },
+      {
+        "w": "morgen",
+        "base": "morgen",
+        "en": "morning (i morgen = tomorrow)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "elg",
+        "base": "elg",
+        "en": "moose"
+      },
+      {
+        "w": "rett",
+        "base": "rett",
+        "en": "right, straight"
+      },
+      {
+        "w": "utenfor",
+        "base": "utenfor",
+        "en": "outside"
+      },
+      {
+        "w": "vinduet",
+        "base": "vindu",
+        "en": "the window"
+      },
+      {
+        "w": "alt",
+        "base": "alt",
+        "en": "everything"
+      },
+      {
+        "w": "perfekt",
+        "base": "perfekt",
+        "en": "perfect"
+      },
+      {
+        "w": "nesten",
+        "base": "nesten",
+        "en": "almost"
+      },
+      {
+        "w": "nemlig",
+        "base": "nemlig",
+        "en": "you see, namely"
+      },
+      {
+        "w": "glemt",
+        "base": "glemme",
+        "en": "forgotten"
+      },
+      {
+        "w": "kaffen",
+        "base": "kaffe",
+        "en": "the coffee"
+      },
+      {
+        "w": "hjemme",
+        "base": "hjemme",
+        "en": "at home"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "for"
+      },
+      {
+        "w": "nordmann",
+        "base": "nordmann",
+        "en": "Norwegian (person)"
+      },
+      {
+        "w": "krise",
+        "base": "krise",
+        "en": "crisis"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hva finnes ikke på hytta?",
+        "en": "What is there not at the cabin?",
+        "options": [
+          "Peis",
+          "Strøm og innlagt vann",
+          "Senger"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hva så de neste morgen?",
+        "en": "What did they see the next morning?",
+        "options": [
+          "En elg",
+          "En bjørn",
+          "Nordlys"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hva hadde Ingrid glemt?",
+        "en": "What had Ingrid forgotten?",
+        "options": [
+          "Mobilen",
+          "Pølsene",
+          "Kaffen"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s14",
+    "title": "Jobbintervjuet",
+    "titleEn": "The job interview",
+    "level": "A2",
+    "topic": "work",
+    "sentences": [
+      {
+        "no": "På tirsdag hadde Viktor sitt første jobbintervju i Norge.",
+        "en": "On Tuesday Viktor had his first job interview in Norway."
+      },
+      {
+        "no": "Han hadde søkt på en jobb som utvikler i et lite firma i Trondheim.",
+        "en": "He had applied for a job as a developer at a small company in Trondheim."
+      },
+      {
+        "no": "Han var veldig nervøs og sto opp klokka fem.",
+        "en": "He was very nervous and got up at five o'clock."
+      },
+      {
+        "no": "Han øvde på svarene sine på norsk mange ganger.",
+        "en": "He practised his answers in Norwegian many times."
+      },
+      {
+        "no": "Kontoret hadde utsikt over fjorden.",
+        "en": "The office had a view over the fjord."
+      },
+      {
+        "no": "Sjefen het Hanne, og hun var hyggelig og uformell.",
+        "en": "The boss was called Hanne, and she was friendly and informal."
+      },
+      {
+        "no": "«Fortell litt om deg selv», sa hun.",
+        "en": "\"Tell me a bit about yourself,\" she said."
+      },
+      {
+        "no": "Viktor snakket om erfaringen sin med automatisering og AI.",
+        "en": "Viktor talked about his experience with automation and AI."
+      },
+      {
+        "no": "Til slutt stilte Hanne et uventet spørsmål: «Går du på ski?»",
+        "en": "At the end Hanne asked an unexpected question: \"Do you ski?\""
+      },
+      {
+        "no": "Viktor hadde aldri stått på ski, men han sa: «Ja, litt.»",
+        "en": "Viktor had never been on skis, but he said: \"Yes, a little.\""
+      },
+      {
+        "no": "«Flott! Vi har firmatur til Hafjell i februar», sa Hanne.",
+        "en": "\"Great! We have a company trip to Hafjell in February,\" said Hanne."
+      },
+      {
+        "no": "To dager senere fikk Viktor jobben.",
+        "en": "Two days later Viktor got the job."
+      },
+      {
+        "no": "Samme kveld meldte han seg på et skikurs.",
+        "en": "That same evening he signed up for a ski course."
+      }
+    ],
+    "glossary": [
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on / for / in (søke på = apply for; på norsk = in Norwegian; på ski = on skis)"
+      },
+      {
+        "w": "tirsdag",
+        "base": "tirsdag",
+        "en": "Tuesday"
+      },
+      {
+        "w": "hadde",
+        "base": "ha",
+        "en": "had"
+      },
+      {
+        "w": "viktor",
+        "base": "Viktor",
+        "en": "Viktor (name)"
+      },
+      {
+        "w": "sitt",
+        "base": "sin",
+        "en": "his (own)"
+      },
+      {
+        "w": "første",
+        "base": "første",
+        "en": "first"
+      },
+      {
+        "w": "jobbintervju",
+        "base": "jobbintervju",
+        "en": "job interview"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in / at"
+      },
+      {
+        "w": "norge",
+        "base": "Norge",
+        "en": "Norway"
+      },
+      {
+        "w": "han",
+        "base": "han",
+        "en": "he"
+      },
+      {
+        "w": "søkt",
+        "base": "søke",
+        "en": "applied (søke på = apply for)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "jobb",
+        "base": "jobb",
+        "en": "job, work"
+      },
+      {
+        "w": "som",
+        "base": "som",
+        "en": "as"
+      },
+      {
+        "w": "utvikler",
+        "base": "utvikler",
+        "en": "developer"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a, an (neuter)"
+      },
+      {
+        "w": "lite",
+        "base": "liten",
+        "en": "small (neuter)"
+      },
+      {
+        "w": "firma",
+        "base": "firma",
+        "en": "company, firm"
+      },
+      {
+        "w": "trondheim",
+        "base": "Trondheim",
+        "en": "Trondheim (city)"
+      },
+      {
+        "w": "var",
+        "base": "være",
+        "en": "was, were"
+      },
+      {
+        "w": "veldig",
+        "base": "veldig",
+        "en": "very"
+      },
+      {
+        "w": "nervøs",
+        "base": "nervøs",
+        "en": "nervous"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "sto",
+        "base": "stå",
+        "en": "stood (sto opp = got up)"
+      },
+      {
+        "w": "opp",
+        "base": "opp",
+        "en": "up (stå opp = get up)"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "fem",
+        "base": "fem",
+        "en": "five"
+      },
+      {
+        "w": "øvde",
+        "base": "øve",
+        "en": "practised"
+      },
+      {
+        "w": "svarene",
+        "base": "svar",
+        "en": "the answers"
+      },
+      {
+        "w": "sine",
+        "base": "sin",
+        "en": "his (own)"
+      },
+      {
+        "w": "norsk",
+        "base": "norsk",
+        "en": "Norwegian"
+      },
+      {
+        "w": "mange",
+        "base": "mange",
+        "en": "many"
+      },
+      {
+        "w": "ganger",
+        "base": "gang",
+        "en": "times"
+      },
+      {
+        "w": "kontoret",
+        "base": "kontor",
+        "en": "the office"
+      },
+      {
+        "w": "utsikt",
+        "base": "utsikt",
+        "en": "view"
+      },
+      {
+        "w": "over",
+        "base": "over",
+        "en": "over"
+      },
+      {
+        "w": "fjorden",
+        "base": "fjord",
+        "en": "the fjord"
+      },
+      {
+        "w": "sjefen",
+        "base": "sjef",
+        "en": "the boss"
+      },
+      {
+        "w": "het",
+        "base": "hete",
+        "en": "was called"
+      },
+      {
+        "w": "hanne",
+        "base": "Hanne",
+        "en": "Hanne (name)"
+      },
+      {
+        "w": "hun",
+        "base": "hun",
+        "en": "she"
+      },
+      {
+        "w": "hyggelig",
+        "base": "hyggelig",
+        "en": "nice, pleasant, friendly"
+      },
+      {
+        "w": "uformell",
+        "base": "uformell",
+        "en": "informal"
+      },
+      {
+        "w": "fortell",
+        "base": "fortelle",
+        "en": "tell (imperative)"
+      },
+      {
+        "w": "litt",
+        "base": "litt",
+        "en": "a little, a bit"
+      },
+      {
+        "w": "om",
+        "base": "om",
+        "en": "about"
+      },
+      {
+        "w": "deg",
+        "base": "deg",
+        "en": "you"
+      },
+      {
+        "w": "selv",
+        "base": "selv",
+        "en": "self, himself (deg selv = yourself)"
+      },
+      {
+        "w": "sa",
+        "base": "si",
+        "en": "said"
+      },
+      {
+        "w": "snakket",
+        "base": "snakke",
+        "en": "talked"
+      },
+      {
+        "w": "erfaringen",
+        "base": "erfaring",
+        "en": "the experience"
+      },
+      {
+        "w": "sin",
+        "base": "sin",
+        "en": "his (own)"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "automatisering",
+        "base": "automatisering",
+        "en": "automation"
+      },
+      {
+        "w": "ai",
+        "base": "AI",
+        "en": "AI"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "to / (til slutt = in the end)"
+      },
+      {
+        "w": "slutt",
+        "base": "slutt",
+        "en": "end (til slutt = in the end)"
+      },
+      {
+        "w": "stilte",
+        "base": "stille",
+        "en": "asked (stille et spørsmål = ask a question)"
+      },
+      {
+        "w": "uventet",
+        "base": "uventet",
+        "en": "unexpected"
+      },
+      {
+        "w": "spørsmål",
+        "base": "spørsmål",
+        "en": "question(s)"
+      },
+      {
+        "w": "går",
+        "base": "gå",
+        "en": "go (gå på ski = ski)"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "ski",
+        "base": "ski",
+        "en": "ski(s)"
+      },
+      {
+        "w": "aldri",
+        "base": "aldri",
+        "en": "never"
+      },
+      {
+        "w": "stått",
+        "base": "stå",
+        "en": "stood (stått på ski = been on skis)"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "ja",
+        "base": "ja",
+        "en": "yes"
+      },
+      {
+        "w": "flott",
+        "base": "flott",
+        "en": "great"
+      },
+      {
+        "w": "vi",
+        "base": "vi",
+        "en": "we"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "has, have"
+      },
+      {
+        "w": "firmatur",
+        "base": "firmatur",
+        "en": "company trip"
+      },
+      {
+        "w": "hafjell",
+        "base": "Hafjell",
+        "en": "Hafjell (ski resort)"
+      },
+      {
+        "w": "februar",
+        "base": "februar",
+        "en": "February"
+      },
+      {
+        "w": "to",
+        "base": "to",
+        "en": "two"
+      },
+      {
+        "w": "dager",
+        "base": "dag",
+        "en": "days"
+      },
+      {
+        "w": "senere",
+        "base": "sen",
+        "en": "later"
+      },
+      {
+        "w": "fikk",
+        "base": "få",
+        "en": "got"
+      },
+      {
+        "w": "jobben",
+        "base": "jobb",
+        "en": "the job"
+      },
+      {
+        "w": "samme",
+        "base": "samme",
+        "en": "same"
+      },
+      {
+        "w": "kveld",
+        "base": "kveld",
+        "en": "evening (i kveld = tonight)"
+      },
+      {
+        "w": "meldte",
+        "base": "melde",
+        "en": "(meldte seg på = signed up)"
+      },
+      {
+        "w": "seg",
+        "base": "seg",
+        "en": "himself (melde seg på = sign up)"
+      },
+      {
+        "w": "skikurs",
+        "base": "skikurs",
+        "en": "ski course"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hvor var jobbintervjuet?",
+        "en": "Where was the job interview?",
+        "options": [
+          "I Oslo",
+          "I Bergen",
+          "I Trondheim"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Hvordan var Hanne?",
+        "en": "What was Hanne like?",
+        "options": [
+          "Hyggelig og uformell",
+          "Streng og kald",
+          "Stille og sjenert"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hva gjorde Viktor samme kveld som han fikk jobben?",
+        "en": "What did Viktor do the same evening he got the job?",
+        "options": [
+          "Han kjøpte ski",
+          "Han meldte seg på et skikurs",
+          "Han gikk på tur"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "s15",
+    "title": "Første date",
+    "titleEn": "First date",
+    "level": "A2",
+    "topic": "social",
+    "sentences": [
+      {
+        "no": "Sofie møtte Lars på en app.",
+        "en": "Sofie met Lars on an app."
+      },
+      {
+        "no": "De skrev sammen i to uker, og så avtalte de en date.",
+        "en": "They wrote to each other for two weeks, and then they arranged a date."
+      },
+      {
+        "no": "De skulle møtes på en kafé på Grünerløkka klokka sju.",
+        "en": "They were going to meet at a café in Grünerløkka at seven."
+      },
+      {
+        "no": "Sofie kom ti minutter for tidlig og bestilte en te.",
+        "en": "Sofie came ten minutes too early and ordered a tea."
+      },
+      {
+        "no": "Klokka sju kom Lars inn med et stort smil.",
+        "en": "At seven Lars came in with a big smile."
+      },
+      {
+        "no": "«Hei! Du ser kjent ut», sa han.",
+        "en": "\"Hi! You look familiar,\" he said."
+      },
+      {
+        "no": "De snakket og snakket, og tiden gikk fort.",
+        "en": "They talked and talked, and the time went fast."
+      },
+      {
+        "no": "Da de skulle gå, viste det seg at de skulle samme vei.",
+        "en": "When they were leaving, it turned out they were going the same way."
+      },
+      {
+        "no": "De gikk sammen hele veien, helt til samme dør.",
+        "en": "They walked together the whole way, all the way to the same door."
+      },
+      {
+        "no": "De bodde i samme bygård!",
+        "en": "They lived in the same apartment building!"
+      },
+      {
+        "no": "I ett år hadde de gått forbi hverandre i trappa uten å si hei.",
+        "en": "For a whole year they had walked past each other on the stairs without saying hi."
+      },
+      {
+        "no": "«Typisk norsk», sa Sofie og lo.",
+        "en": "\"Typically Norwegian,\" said Sofie and laughed."
+      }
+    ],
+    "glossary": [
+      {
+        "w": "sofie",
+        "base": "Sofie",
+        "en": "Sofie (name)"
+      },
+      {
+        "w": "møtte",
+        "base": "møte",
+        "en": "met"
+      },
+      {
+        "w": "lars",
+        "base": "Lars",
+        "en": "Lars (name)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on / at / in (på en app; på en kafé; på Grünerløkka)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "app",
+        "base": "app",
+        "en": "app"
+      },
+      {
+        "w": "de",
+        "base": "de",
+        "en": "they"
+      },
+      {
+        "w": "skrev",
+        "base": "skrive",
+        "en": "wrote"
+      },
+      {
+        "w": "sammen",
+        "base": "sammen",
+        "en": "together"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "for / in / on (i to uker = for two weeks; i trappa = on the stairs)"
+      },
+      {
+        "w": "to",
+        "base": "to",
+        "en": "two"
+      },
+      {
+        "w": "uker",
+        "base": "uke",
+        "en": "weeks"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "then"
+      },
+      {
+        "w": "avtalte",
+        "base": "avtale",
+        "en": "arranged, agreed on"
+      },
+      {
+        "w": "date",
+        "base": "date",
+        "en": "date"
+      },
+      {
+        "w": "skulle",
+        "base": "skulle",
+        "en": "were going to / were heading"
+      },
+      {
+        "w": "møtes",
+        "base": "møtes",
+        "en": "meet (each other)"
+      },
+      {
+        "w": "kafé",
+        "base": "kafé",
+        "en": "café"
+      },
+      {
+        "w": "grünerløkka",
+        "base": "Grünerløkka",
+        "en": "Grünerløkka (Oslo district)"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "sju",
+        "base": "sju",
+        "en": "seven"
+      },
+      {
+        "w": "kom",
+        "base": "komme",
+        "en": "came"
+      },
+      {
+        "w": "ti",
+        "base": "ti",
+        "en": "ten"
+      },
+      {
+        "w": "minutter",
+        "base": "minutt",
+        "en": "minutes"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "too (for tidlig = too early)"
+      },
+      {
+        "w": "tidlig",
+        "base": "tidlig",
+        "en": "early"
+      },
+      {
+        "w": "bestilte",
+        "base": "bestille",
+        "en": "ordered"
+      },
+      {
+        "w": "te",
+        "base": "te",
+        "en": "tea"
+      },
+      {
+        "w": "inn",
+        "base": "inn",
+        "en": "in (direction)"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a, an (neuter)"
+      },
+      {
+        "w": "stort",
+        "base": "stor",
+        "en": "big (neuter)"
+      },
+      {
+        "w": "smil",
+        "base": "smil",
+        "en": "smile"
+      },
+      {
+        "w": "hei",
+        "base": "hei",
+        "en": "hi, hello"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "ser",
+        "base": "se",
+        "en": "look (ser kjent ut = look familiar)"
+      },
+      {
+        "w": "kjent",
+        "base": "kjent",
+        "en": "familiar, known"
+      },
+      {
+        "w": "ut",
+        "base": "ut",
+        "en": "(se ut = look, appear)"
+      },
+      {
+        "w": "sa",
+        "base": "si",
+        "en": "said"
+      },
+      {
+        "w": "han",
+        "base": "han",
+        "en": "he"
+      },
+      {
+        "w": "snakket",
+        "base": "snakke",
+        "en": "talked"
+      },
+      {
+        "w": "tiden",
+        "base": "tid",
+        "en": "the time"
+      },
+      {
+        "w": "gikk",
+        "base": "gå",
+        "en": "went, walked"
+      },
+      {
+        "w": "fort",
+        "base": "fort",
+        "en": "fast, quickly"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "when"
+      },
+      {
+        "w": "gå",
+        "base": "gå",
+        "en": "go, walk"
+      },
+      {
+        "w": "viste",
+        "base": "vise",
+        "en": "showed (viste det seg = it turned out)"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it"
+      },
+      {
+        "w": "seg",
+        "base": "seg",
+        "en": "itself (vise seg = turn out)"
+      },
+      {
+        "w": "at",
+        "base": "at",
+        "en": "that"
+      },
+      {
+        "w": "samme",
+        "base": "samme",
+        "en": "same"
+      },
+      {
+        "w": "vei",
+        "base": "vei",
+        "en": "way (skulle samme vei = were going the same way)"
+      },
+      {
+        "w": "hele",
+        "base": "hel",
+        "en": "whole, all"
+      },
+      {
+        "w": "veien",
+        "base": "vei",
+        "en": "the way"
+      },
+      {
+        "w": "helt",
+        "base": "helt",
+        "en": "all the way"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "to"
+      },
+      {
+        "w": "dør",
+        "base": "dør",
+        "en": "door"
+      },
+      {
+        "w": "bodde",
+        "base": "bo",
+        "en": "lived"
+      },
+      {
+        "w": "bygård",
+        "base": "bygård",
+        "en": "apartment building"
+      },
+      {
+        "w": "ett",
+        "base": "en",
+        "en": "one (a whole)"
+      },
+      {
+        "w": "år",
+        "base": "år",
+        "en": "year(s)"
+      },
+      {
+        "w": "hadde",
+        "base": "ha",
+        "en": "had"
+      },
+      {
+        "w": "gått",
+        "base": "gå",
+        "en": "walked, gone"
+      },
+      {
+        "w": "forbi",
+        "base": "forbi",
+        "en": "past, by"
+      },
+      {
+        "w": "hverandre",
+        "base": "hverandre",
+        "en": "each other"
+      },
+      {
+        "w": "trappa",
+        "base": "trapp",
+        "en": "the stairs"
+      },
+      {
+        "w": "uten",
+        "base": "uten",
+        "en": "without"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "si",
+        "base": "si",
+        "en": "say"
+      },
+      {
+        "w": "typisk",
+        "base": "typisk",
+        "en": "typical(ly)"
+      },
+      {
+        "w": "norsk",
+        "base": "norsk",
+        "en": "Norwegian"
+      },
+      {
+        "w": "lo",
+        "base": "le",
+        "en": "laughed"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hvor møtte Sofie Lars først?",
+        "en": "Where did Sofie first meet Lars?",
+        "options": [
+          "På en app",
+          "På jobb",
+          "På trening"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Når kom Sofie til kafeen?",
+        "en": "When did Sofie arrive at the café?",
+        "options": [
+          "Ti minutter for sent",
+          "Klokka åtte",
+          "Ti minutter for tidlig"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Hva fant de ut?",
+        "en": "What did they find out?",
+        "options": [
+          "De jobbet i samme firma",
+          "De bodde i samme bygård",
+          "De var fra samme land"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "s16",
+    "title": "Dugnad",
+    "titleEn": "Community workday",
+    "level": "A2",
+    "topic": "culture",
+    "sentences": [
+      {
+        "no": "Hvert år i mai har borettslaget til Ahmed dugnad.",
+        "en": "Every year in May, Ahmed's housing co-op has a dugnad (community workday)."
+      },
+      {
+        "no": "Da skal alle naboene hjelpe til med å rydde ute.",
+        "en": "Then all the neighbours are supposed to help tidy up outside."
+      },
+      {
+        "no": "Ahmed visste ikke hva en dugnad var, men han ville være med.",
+        "en": "Ahmed didn't know what a dugnad was, but he wanted to join in."
+      },
+      {
+        "no": "Lørdag klokka ti var nesten alle på plass.",
+        "en": "On Saturday at ten, almost everyone was there."
+      },
+      {
+        "no": "Noen raket løv, og andre malte benker.",
+        "en": "Some raked leaves, and others painted benches."
+      },
+      {
+        "no": "Ahmed fikk jobben med å plukke søppel.",
+        "en": "Ahmed got the job of picking up rubbish."
+      },
+      {
+        "no": "En eldre dame, fru Hansen, viste ham hvordan alt fungerte.",
+        "en": "An older lady, Mrs Hansen, showed him how everything worked."
+      },
+      {
+        "no": "Etter tre timer var plenen fin og ren.",
+        "en": "After three hours the lawn was nice and clean."
+      },
+      {
+        "no": "Så tente styrelederen grillen.",
+        "en": "Then the board chair lit the grill."
+      },
+      {
+        "no": "Det var pølser, saft og kaffe til alle.",
+        "en": "There were sausages, squash and coffee for everyone."
+      },
+      {
+        "no": "Ahmed snakket med flere naboer enn han hadde gjort på et helt år.",
+        "en": "Ahmed talked to more neighbours than he had in a whole year."
+      },
+      {
+        "no": "«Nå skjønner jeg det», sa han til fru Hansen.",
+        "en": "\"Now I get it,\" he said to Mrs Hansen."
+      },
+      {
+        "no": "«Dugnad handler egentlig om pølser og prat.»",
+        "en": "\"Dugnad is really about sausages and chatting.\""
+      }
+    ],
+    "glossary": [
+      {
+        "w": "hvert",
+        "base": "hver",
+        "en": "every (neuter)"
+      },
+      {
+        "w": "år",
+        "base": "år",
+        "en": "year(s)"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in"
+      },
+      {
+        "w": "mai",
+        "base": "mai",
+        "en": "May"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "has, have"
+      },
+      {
+        "w": "borettslaget",
+        "base": "borettslag",
+        "en": "the housing co-op"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "of / for / to (borettslaget til Ahmed = Ahmed's co-op; hjelpe til = help out)"
+      },
+      {
+        "w": "ahmed",
+        "base": "Ahmed",
+        "en": "Ahmed (name)"
+      },
+      {
+        "w": "dugnad",
+        "base": "dugnad",
+        "en": "dugnad (voluntary community work)"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "then"
+      },
+      {
+        "w": "skal",
+        "base": "skulle",
+        "en": "shall, will, am going to"
+      },
+      {
+        "w": "alle",
+        "base": "alle",
+        "en": "everyone, all"
+      },
+      {
+        "w": "naboene",
+        "base": "nabo",
+        "en": "the neighbours"
+      },
+      {
+        "w": "hjelpe",
+        "base": "hjelpe",
+        "en": "help"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with / along (være med = join in)"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "rydde",
+        "base": "rydde",
+        "en": "tidy (up)"
+      },
+      {
+        "w": "ute",
+        "base": "ute",
+        "en": "outside"
+      },
+      {
+        "w": "visste",
+        "base": "vite",
+        "en": "knew"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "hva",
+        "base": "hva",
+        "en": "what"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "var",
+        "base": "være",
+        "en": "was, were"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "han",
+        "base": "han",
+        "en": "he"
+      },
+      {
+        "w": "ville",
+        "base": "ville",
+        "en": "wanted"
+      },
+      {
+        "w": "være",
+        "base": "være",
+        "en": "be (være med = join in)"
+      },
+      {
+        "w": "lørdag",
+        "base": "lørdag",
+        "en": "Saturday"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "ti",
+        "base": "ti",
+        "en": "ten"
+      },
+      {
+        "w": "nesten",
+        "base": "nesten",
+        "en": "almost"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "in (på plass = in place; på et år = in a year)"
+      },
+      {
+        "w": "plass",
+        "base": "plass",
+        "en": "place (på plass = in place, there)"
+      },
+      {
+        "w": "noen",
+        "base": "noen",
+        "en": "some, someone, anyone"
+      },
+      {
+        "w": "raket",
+        "base": "rake",
+        "en": "raked"
+      },
+      {
+        "w": "løv",
+        "base": "løv",
+        "en": "leaves"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "andre",
+        "base": "annen",
+        "en": "second / others"
+      },
+      {
+        "w": "malte",
+        "base": "male",
+        "en": "painted"
+      },
+      {
+        "w": "benker",
+        "base": "benk",
+        "en": "benches"
+      },
+      {
+        "w": "fikk",
+        "base": "få",
+        "en": "got"
+      },
+      {
+        "w": "jobben",
+        "base": "jobb",
+        "en": "the job"
+      },
+      {
+        "w": "plukke",
+        "base": "plukke",
+        "en": "pick (up)"
+      },
+      {
+        "w": "søppel",
+        "base": "søppel",
+        "en": "rubbish, litter"
+      },
+      {
+        "w": "eldre",
+        "base": "gammel",
+        "en": "older, elderly"
+      },
+      {
+        "w": "dame",
+        "base": "dame",
+        "en": "woman, lady"
+      },
+      {
+        "w": "fru",
+        "base": "fru",
+        "en": "Mrs"
+      },
+      {
+        "w": "hansen",
+        "base": "Hansen",
+        "en": "Hansen (surname)"
+      },
+      {
+        "w": "viste",
+        "base": "vise",
+        "en": "showed (viste det seg = it turned out)"
+      },
+      {
+        "w": "ham",
+        "base": "ham",
+        "en": "him"
+      },
+      {
+        "w": "hvordan",
+        "base": "hvordan",
+        "en": "how"
+      },
+      {
+        "w": "alt",
+        "base": "alt",
+        "en": "everything"
+      },
+      {
+        "w": "fungerte",
+        "base": "fungere",
+        "en": "worked, functioned"
+      },
+      {
+        "w": "etter",
+        "base": "etter",
+        "en": "after"
+      },
+      {
+        "w": "tre",
+        "base": "tre",
+        "en": "three"
+      },
+      {
+        "w": "timer",
+        "base": "time",
+        "en": "hours"
+      },
+      {
+        "w": "plenen",
+        "base": "plen",
+        "en": "the lawn"
+      },
+      {
+        "w": "fin",
+        "base": "fin",
+        "en": "nice, fine"
+      },
+      {
+        "w": "ren",
+        "base": "ren",
+        "en": "clean"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "then"
+      },
+      {
+        "w": "tente",
+        "base": "tenne",
+        "en": "lit"
+      },
+      {
+        "w": "styrelederen",
+        "base": "styreleder",
+        "en": "the board chair"
+      },
+      {
+        "w": "grillen",
+        "base": "grill",
+        "en": "the grill, the barbecue"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "there / it"
+      },
+      {
+        "w": "pølser",
+        "base": "pølse",
+        "en": "sausages, hot dogs"
+      },
+      {
+        "w": "saft",
+        "base": "saft",
+        "en": "squash (fruit cordial)"
+      },
+      {
+        "w": "kaffe",
+        "base": "kaffe",
+        "en": "coffee"
+      },
+      {
+        "w": "snakket",
+        "base": "snakke",
+        "en": "talked"
+      },
+      {
+        "w": "flere",
+        "base": "flere",
+        "en": "several, more"
+      },
+      {
+        "w": "naboer",
+        "base": "nabo",
+        "en": "neighbours"
+      },
+      {
+        "w": "enn",
+        "base": "enn",
+        "en": "than"
+      },
+      {
+        "w": "hadde",
+        "base": "ha",
+        "en": "had"
+      },
+      {
+        "w": "gjort",
+        "base": "gjøre",
+        "en": "done"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a, an (neuter)"
+      },
+      {
+        "w": "helt",
+        "base": "helt",
+        "en": "completely, totally"
+      },
+      {
+        "w": "nå",
+        "base": "nå",
+        "en": "now"
+      },
+      {
+        "w": "skjønner",
+        "base": "skjønne",
+        "en": "understand, get"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "sa",
+        "base": "si",
+        "en": "said"
+      },
+      {
+        "w": "handler",
+        "base": "handle",
+        "en": "(handler om = is about)"
+      },
+      {
+        "w": "egentlig",
+        "base": "egentlig",
+        "en": "actually, really"
+      },
+      {
+        "w": "om",
+        "base": "om",
+        "en": "about"
+      },
+      {
+        "w": "prat",
+        "base": "prat",
+        "en": "chat, talk"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Når har borettslaget dugnad?",
+        "en": "When does the housing co-op have a dugnad?",
+        "options": [
+          "I mai",
+          "I desember",
+          "Hver uke"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hva gjorde Ahmed?",
+        "en": "What did Ahmed do?",
+        "options": [
+          "Han malte benker",
+          "Han raket løv",
+          "Han plukket søppel"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Hva skjedde etter jobben?",
+        "en": "What happened after the work?",
+        "options": [
+          "Alle gikk hjem",
+          "Det var grillfest",
+          "Det begynte å regne"
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "id": "s17",
+    "title": "17. mai",
+    "titleEn": "May 17th",
+    "level": "A2",
+    "topic": "culture",
+    "sentences": [
+      {
+        "no": "17. mai er Norges nasjonaldag.",
+        "en": "May 17th is Norway's national day."
+      },
+      {
+        "no": "Det er den største festen i hele året.",
+        "en": "It is the biggest party of the whole year."
+      },
+      {
+        "no": "I fjor feiret Kateryna dagen i Oslo for første gang.",
+        "en": "Last year Kateryna celebrated the day in Oslo for the first time."
+      },
+      {
+        "no": "Hun sto opp tidlig og tok på seg sin fineste kjole.",
+        "en": "She got up early and put on her nicest dress."
+      },
+      {
+        "no": "Mange nordmenn har på seg bunad, en tradisjonell drakt.",
+        "en": "Many Norwegians wear a bunad, a traditional costume."
+      },
+      {
+        "no": "I sentrum var det tusenvis av mennesker med flagg.",
+        "en": "In the centre there were thousands of people with flags."
+      },
+      {
+        "no": "Barnetoget gikk opp Karl Johans gate til Slottet.",
+        "en": "The children's parade went up Karl Johans gate to the Royal Palace."
+      },
+      {
+        "no": "Kongefamilien vinket fra balkongen.",
+        "en": "The royal family waved from the balcony."
+      },
+      {
+        "no": "Barna ropte «hurra!» og spiste is og pølser.",
+        "en": "The children shouted \"hurrah!\" and ate ice cream and hot dogs."
+      },
+      {
+        "no": "Kateryna spiste fire is den dagen.",
+        "en": "Kateryna ate four ice creams that day."
+      },
+      {
+        "no": "«Er det lov å spise så mye is?» spurte hun en venninne.",
+        "en": "\"Is it allowed to eat so much ice cream?\" she asked a friend."
+      },
+      {
+        "no": "«På 17. mai finnes det ingen regler for is», svarte venninnen.",
+        "en": "\"On May 17th there are no rules for ice cream,\" her friend answered."
+      }
+    ],
+    "glossary": [
+      {
+        "w": "17",
+        "base": "syttende",
+        "en": "17th (17. mai = May 17th)"
+      },
+      {
+        "w": "mai",
+        "base": "mai",
+        "en": "May"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "norges",
+        "base": "Norge",
+        "en": "Norway's"
+      },
+      {
+        "w": "nasjonaldag",
+        "base": "nasjonaldag",
+        "en": "national day"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it / there"
+      },
+      {
+        "w": "den",
+        "base": "den",
+        "en": "the / that (den største = the biggest; den dagen = that day)"
+      },
+      {
+        "w": "største",
+        "base": "stor",
+        "en": "biggest"
+      },
+      {
+        "w": "festen",
+        "base": "fest",
+        "en": "the party, the celebration"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "of / in / last (i hele året = of the whole year; i fjor = last year)"
+      },
+      {
+        "w": "hele",
+        "base": "hel",
+        "en": "whole, all"
+      },
+      {
+        "w": "året",
+        "base": "år",
+        "en": "the year"
+      },
+      {
+        "w": "fjor",
+        "base": "fjor",
+        "en": "(i fjor = last year)"
+      },
+      {
+        "w": "feiret",
+        "base": "feire",
+        "en": "celebrated"
+      },
+      {
+        "w": "kateryna",
+        "base": "Kateryna",
+        "en": "Kateryna (name)"
+      },
+      {
+        "w": "dagen",
+        "base": "dag",
+        "en": "the day"
+      },
+      {
+        "w": "oslo",
+        "base": "Oslo",
+        "en": "Oslo"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "for"
+      },
+      {
+        "w": "første",
+        "base": "første",
+        "en": "first"
+      },
+      {
+        "w": "gang",
+        "base": "gang",
+        "en": "time (occasion)"
+      },
+      {
+        "w": "hun",
+        "base": "hun",
+        "en": "she"
+      },
+      {
+        "w": "sto",
+        "base": "stå",
+        "en": "stood (sto opp = got up)"
+      },
+      {
+        "w": "opp",
+        "base": "opp",
+        "en": "up"
+      },
+      {
+        "w": "tidlig",
+        "base": "tidlig",
+        "en": "early"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "tok",
+        "base": "ta",
+        "en": "took"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on (ta på seg / ha på seg = put on / wear; på 17. mai = on May 17th)"
+      },
+      {
+        "w": "seg",
+        "base": "seg",
+        "en": "herself / themselves (ha på seg = wear)"
+      },
+      {
+        "w": "sin",
+        "base": "sin",
+        "en": "her (own)"
+      },
+      {
+        "w": "fineste",
+        "base": "fin",
+        "en": "nicest, finest"
+      },
+      {
+        "w": "kjole",
+        "base": "kjole",
+        "en": "dress"
+      },
+      {
+        "w": "mange",
+        "base": "mange",
+        "en": "many"
+      },
+      {
+        "w": "nordmenn",
+        "base": "nordmann",
+        "en": "Norwegians"
+      },
+      {
+        "w": "har",
+        "base": "ha",
+        "en": "has, have"
+      },
+      {
+        "w": "bunad",
+        "base": "bunad",
+        "en": "bunad (traditional costume)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "tradisjonell",
+        "base": "tradisjonell",
+        "en": "traditional"
+      },
+      {
+        "w": "drakt",
+        "base": "drakt",
+        "en": "costume, outfit"
+      },
+      {
+        "w": "sentrum",
+        "base": "sentrum",
+        "en": "the city centre"
+      },
+      {
+        "w": "var",
+        "base": "være",
+        "en": "was, were"
+      },
+      {
+        "w": "tusenvis",
+        "base": "tusenvis",
+        "en": "thousands"
+      },
+      {
+        "w": "av",
+        "base": "av",
+        "en": "of"
+      },
+      {
+        "w": "mennesker",
+        "base": "menneske",
+        "en": "people"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "flagg",
+        "base": "flagg",
+        "en": "flag(s)"
+      },
+      {
+        "w": "barnetoget",
+        "base": "barnetog",
+        "en": "the children's parade"
+      },
+      {
+        "w": "gikk",
+        "base": "gå",
+        "en": "went, walked"
+      },
+      {
+        "w": "karl",
+        "base": "Karl",
+        "en": "Karl (name)"
+      },
+      {
+        "w": "johans",
+        "base": "Johan",
+        "en": "Johan's (Karl Johans gate = main street in Oslo)"
+      },
+      {
+        "w": "gate",
+        "base": "gate",
+        "en": "street"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "to"
+      },
+      {
+        "w": "slottet",
+        "base": "slott",
+        "en": "the (Royal) Palace"
+      },
+      {
+        "w": "kongefamilien",
+        "base": "kongefamilie",
+        "en": "the royal family"
+      },
+      {
+        "w": "vinket",
+        "base": "vinke",
+        "en": "waved"
+      },
+      {
+        "w": "fra",
+        "base": "fra",
+        "en": "from"
+      },
+      {
+        "w": "balkongen",
+        "base": "balkong",
+        "en": "the balcony"
+      },
+      {
+        "w": "barna",
+        "base": "barn",
+        "en": "the children"
+      },
+      {
+        "w": "ropte",
+        "base": "rope",
+        "en": "shouted"
+      },
+      {
+        "w": "hurra",
+        "base": "hurra",
+        "en": "hurrah, hooray"
+      },
+      {
+        "w": "spiste",
+        "base": "spise",
+        "en": "ate"
+      },
+      {
+        "w": "is",
+        "base": "is",
+        "en": "ice cream"
+      },
+      {
+        "w": "pølser",
+        "base": "pølse",
+        "en": "sausages, hot dogs"
+      },
+      {
+        "w": "fire",
+        "base": "fire",
+        "en": "four"
+      },
+      {
+        "w": "lov",
+        "base": "lov",
+        "en": "allowed (er det lov = is it allowed)"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "spise",
+        "base": "spise",
+        "en": "eat"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "so"
+      },
+      {
+        "w": "mye",
+        "base": "mye",
+        "en": "a lot, much"
+      },
+      {
+        "w": "spurte",
+        "base": "spørre",
+        "en": "asked"
+      },
+      {
+        "w": "venninne",
+        "base": "venninne",
+        "en": "(female) friend"
+      },
+      {
+        "w": "finnes",
+        "base": "finnes",
+        "en": "exist(s) (det finnes = there is/are)"
+      },
+      {
+        "w": "ingen",
+        "base": "ingen",
+        "en": "no, nobody, none"
+      },
+      {
+        "w": "regler",
+        "base": "regel",
+        "en": "rules"
+      },
+      {
+        "w": "svarte",
+        "base": "svare",
+        "en": "answered"
+      },
+      {
+        "w": "venninnen",
+        "base": "venninne",
+        "en": "the (female) friend"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hva er 17. mai?",
+        "en": "What is May 17th?",
+        "options": [
+          "Norges nasjonaldag",
+          "Julaften",
+          "Kongens bursdag"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hvem vinket fra balkongen?",
+        "en": "Who waved from the balcony?",
+        "options": [
+          "Barna",
+          "Kongefamilien",
+          "Kateryna"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hvor mange is spiste Kateryna?",
+        "en": "How many ice creams did Kateryna eat?",
+        "options": [
+          "En",
+          "To",
+          "Fire"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s18",
+    "title": "Nordlys i Tromsø",
+    "titleEn": "Northern lights in Tromsø",
+    "level": "A2",
+    "topic": "travel",
+    "sentences": [
+      {
+        "no": "I januar reiste Mia til Tromsø for å se nordlyset.",
+        "en": "In January Mia travelled to Tromsø to see the northern lights."
+      },
+      {
+        "no": "Det var mørkt nesten hele dagen, og det var veldig kaldt.",
+        "en": "It was dark almost all day, and it was very cold."
+      },
+      {
+        "no": "Den første kvelden var himmelen full av skyer.",
+        "en": "The first evening the sky was full of clouds."
+      },
+      {
+        "no": "Den andre kvelden snødde det.",
+        "en": "The second evening it snowed."
+      },
+      {
+        "no": "Den tredje kvelden ble Mia med på en nordlystur med buss.",
+        "en": "The third evening Mia joined a northern lights tour by bus."
+      },
+      {
+        "no": "Guiden kjørte dem langt ut fra byen.",
+        "en": "The guide drove them far out of the city."
+      },
+      {
+        "no": "De ventet i to timer i snøen.",
+        "en": "They waited for two hours in the snow."
+      },
+      {
+        "no": "Mia frøs på tærne og var nesten klar til å gi opp.",
+        "en": "Mia's toes were freezing, and she was almost ready to give up."
+      },
+      {
+        "no": "Plutselig ropte guiden: «Se opp!»",
+        "en": "Suddenly the guide shouted: \"Look up!\""
+      },
+      {
+        "no": "Himmelen ble grønn, og lyset danset over fjellene.",
+        "en": "The sky turned green, and the light danced over the mountains."
+      },
+      {
+        "no": "Alle ble helt stille. Noen gråt.",
+        "en": "Everyone went completely quiet. Some cried."
+      },
+      {
+        "no": "Mia glemte at hun frøs.",
+        "en": "Mia forgot that she was cold."
+      },
+      {
+        "no": "Hun tok ikke et eneste bilde, men hun kommer aldri til å glemme det.",
+        "en": "She didn't take a single photo, but she will never forget it."
+      }
+    ],
+    "glossary": [
+      {
+        "w": "i",
+        "base": "i",
+        "en": "for / in"
+      },
+      {
+        "w": "januar",
+        "base": "januar",
+        "en": "January"
+      },
+      {
+        "w": "reiste",
+        "base": "reise",
+        "en": "travelled"
+      },
+      {
+        "w": "mia",
+        "base": "Mia",
+        "en": "Mia (name)"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "to (klar til å = ready to; kommer til å = will)"
+      },
+      {
+        "w": "tromsø",
+        "base": "Tromsø",
+        "en": "Tromsø (city)"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "(for å = in order to)"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "se",
+        "base": "se",
+        "en": "see / look"
+      },
+      {
+        "w": "nordlyset",
+        "base": "nordlys",
+        "en": "the northern lights"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it"
+      },
+      {
+        "w": "var",
+        "base": "være",
+        "en": "was, were"
+      },
+      {
+        "w": "mørkt",
+        "base": "mørk",
+        "en": "dark"
+      },
+      {
+        "w": "nesten",
+        "base": "nesten",
+        "en": "almost"
+      },
+      {
+        "w": "hele",
+        "base": "hel",
+        "en": "whole, all"
+      },
+      {
+        "w": "dagen",
+        "base": "dag",
+        "en": "the day"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "veldig",
+        "base": "veldig",
+        "en": "very"
+      },
+      {
+        "w": "kaldt",
+        "base": "kald",
+        "en": "cold"
+      },
+      {
+        "w": "den",
+        "base": "den",
+        "en": "the (den første kvelden = the first evening)"
+      },
+      {
+        "w": "første",
+        "base": "første",
+        "en": "first"
+      },
+      {
+        "w": "kvelden",
+        "base": "kveld",
+        "en": "the evening"
+      },
+      {
+        "w": "himmelen",
+        "base": "himmel",
+        "en": "the sky"
+      },
+      {
+        "w": "full",
+        "base": "full",
+        "en": "full"
+      },
+      {
+        "w": "av",
+        "base": "av",
+        "en": "of, off"
+      },
+      {
+        "w": "skyer",
+        "base": "sky",
+        "en": "clouds"
+      },
+      {
+        "w": "andre",
+        "base": "annen",
+        "en": "second / others"
+      },
+      {
+        "w": "snødde",
+        "base": "snø",
+        "en": "snowed"
+      },
+      {
+        "w": "tredje",
+        "base": "tredje",
+        "en": "third"
+      },
+      {
+        "w": "ble",
+        "base": "bli",
+        "en": "became / went (ble med = joined; ble grønn = turned green)"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "along / by (bli med = join; med buss = by bus)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on / in (frøs på tærne = toes were freezing)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a, an"
+      },
+      {
+        "w": "nordlystur",
+        "base": "nordlystur",
+        "en": "northern lights tour"
+      },
+      {
+        "w": "buss",
+        "base": "buss",
+        "en": "bus"
+      },
+      {
+        "w": "guiden",
+        "base": "guide",
+        "en": "the guide"
+      },
+      {
+        "w": "kjørte",
+        "base": "kjøre",
+        "en": "drove"
+      },
+      {
+        "w": "dem",
+        "base": "dem",
+        "en": "them"
+      },
+      {
+        "w": "langt",
+        "base": "lang",
+        "en": "far"
+      },
+      {
+        "w": "ut",
+        "base": "ut",
+        "en": "out"
+      },
+      {
+        "w": "fra",
+        "base": "fra",
+        "en": "from / out of"
+      },
+      {
+        "w": "byen",
+        "base": "by",
+        "en": "the city"
+      },
+      {
+        "w": "de",
+        "base": "de",
+        "en": "they"
+      },
+      {
+        "w": "ventet",
+        "base": "vente",
+        "en": "waited"
+      },
+      {
+        "w": "to",
+        "base": "to",
+        "en": "two"
+      },
+      {
+        "w": "timer",
+        "base": "time",
+        "en": "hours"
+      },
+      {
+        "w": "snøen",
+        "base": "snø",
+        "en": "the snow"
+      },
+      {
+        "w": "frøs",
+        "base": "fryse",
+        "en": "froze, was cold"
+      },
+      {
+        "w": "tærne",
+        "base": "tå",
+        "en": "the toes"
+      },
+      {
+        "w": "klar",
+        "base": "klar",
+        "en": "ready"
+      },
+      {
+        "w": "gi",
+        "base": "gi",
+        "en": "give (gi opp = give up)"
+      },
+      {
+        "w": "opp",
+        "base": "opp",
+        "en": "up"
+      },
+      {
+        "w": "plutselig",
+        "base": "plutselig",
+        "en": "suddenly"
+      },
+      {
+        "w": "ropte",
+        "base": "rope",
+        "en": "shouted"
+      },
+      {
+        "w": "grønn",
+        "base": "grønn",
+        "en": "green"
+      },
+      {
+        "w": "lyset",
+        "base": "lys",
+        "en": "the light"
+      },
+      {
+        "w": "danset",
+        "base": "danse",
+        "en": "danced"
+      },
+      {
+        "w": "over",
+        "base": "over",
+        "en": "over, past"
+      },
+      {
+        "w": "fjellene",
+        "base": "fjell",
+        "en": "the mountains"
+      },
+      {
+        "w": "alle",
+        "base": "alle",
+        "en": "everyone, all"
+      },
+      {
+        "w": "helt",
+        "base": "helt",
+        "en": "completely, totally"
+      },
+      {
+        "w": "stille",
+        "base": "stille",
+        "en": "quiet, silent"
+      },
+      {
+        "w": "noen",
+        "base": "noen",
+        "en": "some, someone, anyone"
+      },
+      {
+        "w": "gråt",
+        "base": "gråte",
+        "en": "cried"
+      },
+      {
+        "w": "glemte",
+        "base": "glemme",
+        "en": "forgot"
+      },
+      {
+        "w": "at",
+        "base": "at",
+        "en": "that"
+      },
+      {
+        "w": "hun",
+        "base": "hun",
+        "en": "she"
+      },
+      {
+        "w": "tok",
+        "base": "ta",
+        "en": "took"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a, an (neuter)"
+      },
+      {
+        "w": "eneste",
+        "base": "eneste",
+        "en": "single, only"
+      },
+      {
+        "w": "bilde",
+        "base": "bilde",
+        "en": "picture, photo"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "kommer",
+        "base": "komme",
+        "en": "(kommer til å = will)"
+      },
+      {
+        "w": "aldri",
+        "base": "aldri",
+        "en": "never"
+      },
+      {
+        "w": "glemme",
+        "base": "glemme",
+        "en": "forget"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Når reiste Mia til Tromsø?",
+        "en": "When did Mia travel to Tromsø?",
+        "options": [
+          "I juli",
+          "I januar",
+          "I mai"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hva skjedde den andre kvelden?",
+        "en": "What happened the second evening?",
+        "options": [
+          "Det snødde",
+          "De så nordlys",
+          "Det regnet"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hvor mange bilder tok Mia?",
+        "en": "How many photos did Mia take?",
+        "options": [
+          "Hundre",
+          "Ett",
+          "Ingen"
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "id": "s19",
+    "title": "Skituren som gikk galt",
+    "titleEn": "The ski trip that went wrong",
+    "level": "B1",
+    "topic": "sport",
+    "sentences": [
+      {
+        "no": "Det sies at nordmenn blir født med ski på beina.",
+        "en": "They say Norwegians are born with skis on their feet."
+      },
+      {
+        "no": "Bohdan var ikke født i Norge, men han hadde bestemt seg for å lære å gå på ski likevel.",
+        "en": "Bohdan wasn't born in Norway, but he had decided to learn to ski anyway."
+      },
+      {
+        "no": "En søndag i februar ble han med kollegaen Morten på tur i Nordmarka.",
+        "en": "One Sunday in February he went with his colleague Morten on a trip in Nordmarka."
+      },
+      {
+        "no": "Morten hadde lovet en «rolig tur på et par mil».",
+        "en": "Morten had promised \"an easy trip of a couple of mil\"."
+      },
+      {
+        "no": "Bohdan visste ikke at en norsk mil er ti kilometer.",
+        "en": "Bohdan didn't know that a Norwegian mil is ten kilometres."
+      },
+      {
+        "no": "Etter en time hadde han falt fem ganger, og etter to timer kjente han ikke tærne lenger.",
+        "en": "After an hour he had fallen five times, and after two hours he couldn't feel his toes anymore."
+      },
+      {
+        "no": "Barn på fem år og pensjonister på åtti suste forbi ham i sporet.",
+        "en": "Five-year-old kids and eighty-year-old pensioners whizzed past him in the ski track."
+      },
+      {
+        "no": "I en nedoverbakke mistet han kontrollen og havnet rett i en snøfonn.",
+        "en": "On a downhill slope he lost control and ended up right in a snowdrift."
+      },
+      {
+        "no": "Bare skiene og den ene armen stakk opp av snøen.",
+        "en": "Only the skis and one arm stuck up out of the snow."
+      },
+      {
+        "no": "Morten hjalp ham opp, mens han lo så mye at han nesten falt selv.",
+        "en": "Morten helped him up while laughing so much that he almost fell himself."
+      },
+      {
+        "no": "Heldigvis lå det en hytte med kafé like i nærheten.",
+        "en": "Luckily there was a cabin with a café close by."
+      },
+      {
+        "no": "Der kjøpte Morten kakao og vafler til dem begge.",
+        "en": "There Morten bought hot chocolate and waffles for both of them."
+      },
+      {
+        "no": "«Du klarte deg jo bra, til å være første gang», sa han.",
+        "en": "\"You did well, you know, for a first time,\" he said."
+      },
+      {
+        "no": "«Første gang?» sa Bohdan. «Dette var siste gang.»",
+        "en": "\"First time?\" said Bohdan. \"This was the last time.\""
+      },
+      {
+        "no": "Likevel var han ute i sporet igjen allerede neste søndag.",
+        "en": "Still, he was out in the ski track again as early as the next Sunday."
+      }
+    ],
+    "glossary": [
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it / there (det sies = it is said; lå det = there was)"
+      },
+      {
+        "w": "sies",
+        "base": "si",
+        "en": "is said (det sies = they say)"
+      },
+      {
+        "w": "at",
+        "base": "at",
+        "en": "that"
+      },
+      {
+        "w": "nordmenn",
+        "base": "nordmann",
+        "en": "Norwegians"
+      },
+      {
+        "w": "blir",
+        "base": "bli",
+        "en": "become, get"
+      },
+      {
+        "w": "født",
+        "base": "føde",
+        "en": "born"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "along / with"
+      },
+      {
+        "w": "ski",
+        "base": "ski",
+        "en": "ski(s)"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on / of / aged (på beina = on the feet; på et par mil = of a couple of mil; barn på fem år = five-year-olds)"
+      },
+      {
+        "w": "beina",
+        "base": "bein",
+        "en": "the legs, the feet"
+      },
+      {
+        "w": "bohdan",
+        "base": "Bohdan",
+        "en": "Bohdan (name)"
+      },
+      {
+        "w": "var",
+        "base": "være",
+        "en": "was, were"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in / into"
+      },
+      {
+        "w": "norge",
+        "base": "Norge",
+        "en": "Norway"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "han",
+        "base": "han",
+        "en": "he"
+      },
+      {
+        "w": "hadde",
+        "base": "ha",
+        "en": "had"
+      },
+      {
+        "w": "bestemt",
+        "base": "bestemme",
+        "en": "decided"
+      },
+      {
+        "w": "seg",
+        "base": "seg",
+        "en": "himself (bestemme seg = decide)"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "(bestemme seg for = decide to)"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "lære",
+        "base": "lære",
+        "en": "learn"
+      },
+      {
+        "w": "gå",
+        "base": "gå",
+        "en": "go (gå på ski = ski)"
+      },
+      {
+        "w": "likevel",
+        "base": "likevel",
+        "en": "anyway, still"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a / one"
+      },
+      {
+        "w": "søndag",
+        "base": "søndag",
+        "en": "Sunday"
+      },
+      {
+        "w": "februar",
+        "base": "februar",
+        "en": "February"
+      },
+      {
+        "w": "ble",
+        "base": "bli",
+        "en": "went (bli med = go along, join)"
+      },
+      {
+        "w": "kollegaen",
+        "base": "kollega",
+        "en": "the colleague"
+      },
+      {
+        "w": "morten",
+        "base": "Morten",
+        "en": "Morten (name)"
+      },
+      {
+        "w": "tur",
+        "base": "tur",
+        "en": "trip, hike, walk"
+      },
+      {
+        "w": "nordmarka",
+        "base": "Nordmarka",
+        "en": "Nordmarka (forest north of Oslo)"
+      },
+      {
+        "w": "lovet",
+        "base": "love",
+        "en": "promised"
+      },
+      {
+        "w": "rolig",
+        "base": "rolig",
+        "en": "calm, easy"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a, an (neuter)"
+      },
+      {
+        "w": "par",
+        "base": "par",
+        "en": "couple, pair"
+      },
+      {
+        "w": "mil",
+        "base": "mil",
+        "en": "Norwegian mile (10 km)"
+      },
+      {
+        "w": "visste",
+        "base": "vite",
+        "en": "knew"
+      },
+      {
+        "w": "norsk",
+        "base": "norsk",
+        "en": "Norwegian"
+      },
+      {
+        "w": "er",
+        "base": "være",
+        "en": "is, am, are"
+      },
+      {
+        "w": "ti",
+        "base": "ti",
+        "en": "ten"
+      },
+      {
+        "w": "kilometer",
+        "base": "kilometer",
+        "en": "kilometre(s)"
+      },
+      {
+        "w": "etter",
+        "base": "etter",
+        "en": "after"
+      },
+      {
+        "w": "time",
+        "base": "time",
+        "en": "hour"
+      },
+      {
+        "w": "falt",
+        "base": "falle",
+        "en": "fell, fallen"
+      },
+      {
+        "w": "fem",
+        "base": "fem",
+        "en": "five"
+      },
+      {
+        "w": "ganger",
+        "base": "gang",
+        "en": "times"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "to",
+        "base": "to",
+        "en": "two"
+      },
+      {
+        "w": "timer",
+        "base": "time",
+        "en": "hours"
+      },
+      {
+        "w": "kjente",
+        "base": "kjenne",
+        "en": "felt"
+      },
+      {
+        "w": "tærne",
+        "base": "tå",
+        "en": "the toes"
+      },
+      {
+        "w": "lenger",
+        "base": "lenger",
+        "en": "any more, any longer"
+      },
+      {
+        "w": "barn",
+        "base": "barn",
+        "en": "children, kids"
+      },
+      {
+        "w": "år",
+        "base": "år",
+        "en": "year(s)"
+      },
+      {
+        "w": "pensjonister",
+        "base": "pensjonist",
+        "en": "pensioners"
+      },
+      {
+        "w": "åtti",
+        "base": "åtti",
+        "en": "eighty"
+      },
+      {
+        "w": "suste",
+        "base": "suse",
+        "en": "whizzed"
+      },
+      {
+        "w": "forbi",
+        "base": "forbi",
+        "en": "past, by"
+      },
+      {
+        "w": "ham",
+        "base": "ham",
+        "en": "him"
+      },
+      {
+        "w": "sporet",
+        "base": "spor",
+        "en": "the ski track"
+      },
+      {
+        "w": "nedoverbakke",
+        "base": "nedoverbakke",
+        "en": "downhill slope"
+      },
+      {
+        "w": "mistet",
+        "base": "miste",
+        "en": "lost"
+      },
+      {
+        "w": "kontrollen",
+        "base": "kontroll",
+        "en": "(the) control"
+      },
+      {
+        "w": "havnet",
+        "base": "havne",
+        "en": "ended up, landed"
+      },
+      {
+        "w": "rett",
+        "base": "rett",
+        "en": "right, straight"
+      },
+      {
+        "w": "snøfonn",
+        "base": "snøfonn",
+        "en": "snowdrift"
+      },
+      {
+        "w": "bare",
+        "base": "bare",
+        "en": "just, only"
+      },
+      {
+        "w": "skiene",
+        "base": "ski",
+        "en": "the skis"
+      },
+      {
+        "w": "den",
+        "base": "den",
+        "en": "the"
+      },
+      {
+        "w": "ene",
+        "base": "en",
+        "en": "one (den ene armen = one of his arms)"
+      },
+      {
+        "w": "armen",
+        "base": "arm",
+        "en": "the arm"
+      },
+      {
+        "w": "stakk",
+        "base": "stikke",
+        "en": "stuck (out)"
+      },
+      {
+        "w": "opp",
+        "base": "opp",
+        "en": "up"
+      },
+      {
+        "w": "av",
+        "base": "av",
+        "en": "of / out of"
+      },
+      {
+        "w": "snøen",
+        "base": "snø",
+        "en": "the snow"
+      },
+      {
+        "w": "hjalp",
+        "base": "hjelpe",
+        "en": "helped"
+      },
+      {
+        "w": "mens",
+        "base": "mens",
+        "en": "while"
+      },
+      {
+        "w": "lo",
+        "base": "le",
+        "en": "laughed"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "so"
+      },
+      {
+        "w": "mye",
+        "base": "mye",
+        "en": "a lot, much"
+      },
+      {
+        "w": "nesten",
+        "base": "nesten",
+        "en": "almost"
+      },
+      {
+        "w": "selv",
+        "base": "selv",
+        "en": "self, himself (deg selv = yourself)"
+      },
+      {
+        "w": "heldigvis",
+        "base": "heldigvis",
+        "en": "luckily, fortunately"
+      },
+      {
+        "w": "lå",
+        "base": "ligge",
+        "en": "lay, was (located)"
+      },
+      {
+        "w": "hytte",
+        "base": "hytte",
+        "en": "cabin"
+      },
+      {
+        "w": "kafé",
+        "base": "kafé",
+        "en": "café"
+      },
+      {
+        "w": "like",
+        "base": "like",
+        "en": "just, right (like i nærheten = close by)"
+      },
+      {
+        "w": "nærheten",
+        "base": "nærhet",
+        "en": "(i nærheten = nearby)"
+      },
+      {
+        "w": "der",
+        "base": "der",
+        "en": "there"
+      },
+      {
+        "w": "kjøpte",
+        "base": "kjøpe",
+        "en": "bought"
+      },
+      {
+        "w": "kakao",
+        "base": "kakao",
+        "en": "hot chocolate"
+      },
+      {
+        "w": "vafler",
+        "base": "vaffel",
+        "en": "waffles"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "for (til dem begge = for both of them; til å være = for (being))"
+      },
+      {
+        "w": "dem",
+        "base": "dem",
+        "en": "them"
+      },
+      {
+        "w": "begge",
+        "base": "begge",
+        "en": "both"
+      },
+      {
+        "w": "du",
+        "base": "du",
+        "en": "you"
+      },
+      {
+        "w": "klarte",
+        "base": "klare",
+        "en": "managed (klare seg = manage, do OK)"
+      },
+      {
+        "w": "deg",
+        "base": "deg",
+        "en": "yourself (klare seg = manage)"
+      },
+      {
+        "w": "jo",
+        "base": "jo",
+        "en": "(particle: you know, after all)"
+      },
+      {
+        "w": "bra",
+        "base": "bra",
+        "en": "good, well"
+      },
+      {
+        "w": "være",
+        "base": "være",
+        "en": "be (være med = join in)"
+      },
+      {
+        "w": "første",
+        "base": "første",
+        "en": "first"
+      },
+      {
+        "w": "gang",
+        "base": "gang",
+        "en": "time (occasion)"
+      },
+      {
+        "w": "sa",
+        "base": "si",
+        "en": "said"
+      },
+      {
+        "w": "dette",
+        "base": "dette",
+        "en": "this"
+      },
+      {
+        "w": "siste",
+        "base": "siste",
+        "en": "last"
+      },
+      {
+        "w": "ute",
+        "base": "ute",
+        "en": "outside"
+      },
+      {
+        "w": "igjen",
+        "base": "igjen",
+        "en": "again"
+      },
+      {
+        "w": "allerede",
+        "base": "allerede",
+        "en": "already, as early as"
+      },
+      {
+        "w": "neste",
+        "base": "neste",
+        "en": "next"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hvor lang er en norsk mil?",
+        "en": "How long is a Norwegian mil?",
+        "options": [
+          "En kilometer",
+          "Ti kilometer",
+          "Hundre kilometer"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hva skjedde i nedoverbakken?",
+        "en": "What happened on the downhill slope?",
+        "options": [
+          "Bohdan havnet i en snøfonn",
+          "Morten falt",
+          "Skiene ble borte"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hva gjorde Bohdan neste søndag?",
+        "en": "What did Bohdan do the next Sunday?",
+        "options": [
+          "Han ble hjemme",
+          "Han kjøpte nye ski",
+          "Han gikk på ski igjen"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Hvem suste forbi Bohdan i sporet?",
+        "en": "Who whizzed past Bohdan in the track?",
+        "options": [
+          "Barn og pensjonister",
+          "Bare Morten",
+          "Ingen"
+        ],
+        "answer": 0
+      }
+    ]
+  },
+  {
+    "id": "s20",
+    "title": "Et lite mysterium",
+    "titleEn": "A small mystery",
+    "level": "B1",
+    "topic": "mystery",
+    "sentences": [
+      {
+        "no": "I flere uker hadde det skjedd noe merkelig i oppgangen der Silje bodde.",
+        "en": "For several weeks something strange had been happening in the stairwell of the building where Silje lived."
+      },
+      {
+        "no": "Hver fredag morgen sto det en liten pose boller utenfor en av dørene.",
+        "en": "Every Friday morning there was a small bag of buns outside one of the doors."
+      },
+      {
+        "no": "Ingen visste hvem som la dem der, og det sto aldri noe navn på posen.",
+        "en": "Nobody knew who left them there, and there was never a name on the bag."
+      },
+      {
+        "no": "Første gang var det hos den gamle enkemannen i første etasje.",
+        "en": "The first time it was at the old widower's on the ground floor."
+      },
+      {
+        "no": "Uka etter var det hos studentene i tredje, og så hos småbarnsfamilien ved siden av Silje.",
+        "en": "The week after it was at the students' on the third floor, and then at the family with small children next door to Silje."
+      },
+      {
+        "no": "Naboene begynte å snakke om det i Facebook-gruppa til borettslaget.",
+        "en": "The neighbours started talking about it in the housing co-op's Facebook group."
+      },
+      {
+        "no": "Noen trodde det var vaktmesteren, andre mente det var en hemmelig beundrer.",
+        "en": "Some thought it was the caretaker, others believed it was a secret admirer."
+      },
+      {
+        "no": "Silje bestemte seg for å finne ut av det.",
+        "en": "Silje decided to get to the bottom of it."
+      },
+      {
+        "no": "Neste fredag sto hun opp klokka halv fem og satte seg ved vinduet med en kopp kaffe.",
+        "en": "The next Friday she got up at half past four and sat down by the window with a cup of coffee."
+      },
+      {
+        "no": "Klokka kvart på seks hørte hun forsiktige skritt i trappa.",
+        "en": "At a quarter to six she heard careful footsteps on the stairs."
+      },
+      {
+        "no": "Hun åpnet døra på gløtt og så en kjent skikkelse med en pose i hånda.",
+        "en": "She opened the door a crack and saw a familiar figure with a bag in his hand."
+      },
+      {
+        "no": "Det var den gamle enkemannen fra første etasje, han som nesten aldri sa et ord til noen.",
+        "en": "It was the old widower from the ground floor, the one who almost never said a word to anyone."
+      },
+      {
+        "no": "Han ble rød i ansiktet da han så henne.",
+        "en": "His face went red when he saw her."
+      },
+      {
+        "no": "«Kona mi bakte boller hver fredag i førti år», sa han lavt. «Jeg klarer ikke å slutte.»",
+        "en": "\"My wife baked buns every Friday for forty years,\" he said quietly. \"I can't stop.\""
+      },
+      {
+        "no": "Silje sa ingenting til de andre naboene, men fredagen etter la hun en pose boller utenfor hans dør.",
+        "en": "Silje said nothing to the other neighbours, but the Friday after, she left a bag of buns outside his door."
+      }
+    ],
+    "glossary": [
+      {
+        "w": "i",
+        "base": "i",
+        "en": "in / on / for (i første etasje = on the ground floor; i trappa = on the stairs; i førti år = for forty years)"
+      },
+      {
+        "w": "flere",
+        "base": "flere",
+        "en": "several, more"
+      },
+      {
+        "w": "uker",
+        "base": "uke",
+        "en": "weeks"
+      },
+      {
+        "w": "hadde",
+        "base": "ha",
+        "en": "had"
+      },
+      {
+        "w": "det",
+        "base": "det",
+        "en": "it / there (sto det = there was)"
+      },
+      {
+        "w": "skjedd",
+        "base": "skje",
+        "en": "happened"
+      },
+      {
+        "w": "noe",
+        "base": "noe",
+        "en": "something / any"
+      },
+      {
+        "w": "merkelig",
+        "base": "merkelig",
+        "en": "strange, odd"
+      },
+      {
+        "w": "oppgangen",
+        "base": "oppgang",
+        "en": "the stairwell"
+      },
+      {
+        "w": "der",
+        "base": "der",
+        "en": "where / there"
+      },
+      {
+        "w": "silje",
+        "base": "Silje",
+        "en": "Silje (name)"
+      },
+      {
+        "w": "bodde",
+        "base": "bo",
+        "en": "lived"
+      },
+      {
+        "w": "hver",
+        "base": "hver",
+        "en": "every, each"
+      },
+      {
+        "w": "fredag",
+        "base": "fredag",
+        "en": "Friday"
+      },
+      {
+        "w": "morgen",
+        "base": "morgen",
+        "en": "morning (i morgen = tomorrow)"
+      },
+      {
+        "w": "sto",
+        "base": "stå",
+        "en": "stood / was (stå opp = get up)"
+      },
+      {
+        "w": "en",
+        "base": "en",
+        "en": "a / one"
+      },
+      {
+        "w": "liten",
+        "base": "liten",
+        "en": "small"
+      },
+      {
+        "w": "pose",
+        "base": "pose",
+        "en": "bag"
+      },
+      {
+        "w": "boller",
+        "base": "bolle",
+        "en": "buns"
+      },
+      {
+        "w": "utenfor",
+        "base": "utenfor",
+        "en": "outside"
+      },
+      {
+        "w": "av",
+        "base": "av",
+        "en": "of (en av dørene = one of the doors; finne ut av = figure out)"
+      },
+      {
+        "w": "dørene",
+        "base": "dør",
+        "en": "the doors"
+      },
+      {
+        "w": "ingen",
+        "base": "ingen",
+        "en": "no, nobody, none"
+      },
+      {
+        "w": "visste",
+        "base": "vite",
+        "en": "knew"
+      },
+      {
+        "w": "hvem",
+        "base": "hvem",
+        "en": "who"
+      },
+      {
+        "w": "som",
+        "base": "som",
+        "en": "who"
+      },
+      {
+        "w": "la",
+        "base": "legge",
+        "en": "laid, left (past of legge)"
+      },
+      {
+        "w": "dem",
+        "base": "dem",
+        "en": "them"
+      },
+      {
+        "w": "og",
+        "base": "og",
+        "en": "and"
+      },
+      {
+        "w": "aldri",
+        "base": "aldri",
+        "en": "never"
+      },
+      {
+        "w": "navn",
+        "base": "navn",
+        "en": "name"
+      },
+      {
+        "w": "på",
+        "base": "på",
+        "en": "on / to / ajar (på posen = on the bag; kvart på seks = quarter to six; på gløtt = ajar)"
+      },
+      {
+        "w": "posen",
+        "base": "pose",
+        "en": "the bag"
+      },
+      {
+        "w": "første",
+        "base": "første",
+        "en": "first (første etasje = ground floor in Norway)"
+      },
+      {
+        "w": "gang",
+        "base": "gang",
+        "en": "time (occasion)"
+      },
+      {
+        "w": "var",
+        "base": "være",
+        "en": "was, were"
+      },
+      {
+        "w": "hos",
+        "base": "hos",
+        "en": "at (someone's place)"
+      },
+      {
+        "w": "den",
+        "base": "den",
+        "en": "the"
+      },
+      {
+        "w": "gamle",
+        "base": "gammel",
+        "en": "old"
+      },
+      {
+        "w": "enkemannen",
+        "base": "enkemann",
+        "en": "the widower"
+      },
+      {
+        "w": "etasje",
+        "base": "etasje",
+        "en": "floor, storey"
+      },
+      {
+        "w": "uka",
+        "base": "uke",
+        "en": "the week"
+      },
+      {
+        "w": "etter",
+        "base": "etter",
+        "en": "after"
+      },
+      {
+        "w": "studentene",
+        "base": "student",
+        "en": "the students"
+      },
+      {
+        "w": "tredje",
+        "base": "tredje",
+        "en": "third (floor)"
+      },
+      {
+        "w": "så",
+        "base": "så",
+        "en": "then / saw"
+      },
+      {
+        "w": "småbarnsfamilien",
+        "base": "småbarnsfamilie",
+        "en": "the family with small children"
+      },
+      {
+        "w": "ved",
+        "base": "ved",
+        "en": "by / next to"
+      },
+      {
+        "w": "siden",
+        "base": "siden",
+        "en": "since, because / (ved siden av = next to)"
+      },
+      {
+        "w": "naboene",
+        "base": "nabo",
+        "en": "the neighbours"
+      },
+      {
+        "w": "begynte",
+        "base": "begynne",
+        "en": "began, started"
+      },
+      {
+        "w": "å",
+        "base": "å",
+        "en": "to (infinitive marker) / oh"
+      },
+      {
+        "w": "snakke",
+        "base": "snakke",
+        "en": "talk, speak"
+      },
+      {
+        "w": "om",
+        "base": "om",
+        "en": "about"
+      },
+      {
+        "w": "facebook-gruppa",
+        "base": "Facebook-gruppe",
+        "en": "the Facebook group"
+      },
+      {
+        "w": "til",
+        "base": "til",
+        "en": "of / to (gruppa til borettslaget = the co-op's group)"
+      },
+      {
+        "w": "borettslaget",
+        "base": "borettslag",
+        "en": "the housing co-op"
+      },
+      {
+        "w": "noen",
+        "base": "noen",
+        "en": "some, someone, anyone"
+      },
+      {
+        "w": "trodde",
+        "base": "tro",
+        "en": "thought, believed"
+      },
+      {
+        "w": "vaktmesteren",
+        "base": "vaktmester",
+        "en": "the caretaker"
+      },
+      {
+        "w": "andre",
+        "base": "annen",
+        "en": "second / others"
+      },
+      {
+        "w": "mente",
+        "base": "mene",
+        "en": "believed, thought"
+      },
+      {
+        "w": "hemmelig",
+        "base": "hemmelig",
+        "en": "secret"
+      },
+      {
+        "w": "beundrer",
+        "base": "beundrer",
+        "en": "admirer"
+      },
+      {
+        "w": "bestemte",
+        "base": "bestemme",
+        "en": "decided"
+      },
+      {
+        "w": "seg",
+        "base": "seg",
+        "en": "herself (bestemme seg = decide; sette seg = sit down)"
+      },
+      {
+        "w": "for",
+        "base": "for",
+        "en": "(bestemme seg for = decide to)"
+      },
+      {
+        "w": "finne",
+        "base": "finne",
+        "en": "find"
+      },
+      {
+        "w": "ut",
+        "base": "ut",
+        "en": "out (finne ut av = figure out)"
+      },
+      {
+        "w": "neste",
+        "base": "neste",
+        "en": "next"
+      },
+      {
+        "w": "hun",
+        "base": "hun",
+        "en": "she"
+      },
+      {
+        "w": "opp",
+        "base": "opp",
+        "en": "up"
+      },
+      {
+        "w": "klokka",
+        "base": "klokke",
+        "en": "o'clock, the time"
+      },
+      {
+        "w": "halv",
+        "base": "halv",
+        "en": "half (halv fem = 4:30)"
+      },
+      {
+        "w": "fem",
+        "base": "fem",
+        "en": "five"
+      },
+      {
+        "w": "satte",
+        "base": "sette",
+        "en": "(satte seg = sat down)"
+      },
+      {
+        "w": "vinduet",
+        "base": "vindu",
+        "en": "the window"
+      },
+      {
+        "w": "med",
+        "base": "med",
+        "en": "with"
+      },
+      {
+        "w": "kopp",
+        "base": "kopp",
+        "en": "cup"
+      },
+      {
+        "w": "kaffe",
+        "base": "kaffe",
+        "en": "coffee"
+      },
+      {
+        "w": "kvart",
+        "base": "kvart",
+        "en": "quarter"
+      },
+      {
+        "w": "seks",
+        "base": "seks",
+        "en": "six"
+      },
+      {
+        "w": "hørte",
+        "base": "høre",
+        "en": "heard"
+      },
+      {
+        "w": "forsiktige",
+        "base": "forsiktig",
+        "en": "careful, cautious"
+      },
+      {
+        "w": "skritt",
+        "base": "skritt",
+        "en": "steps, footsteps"
+      },
+      {
+        "w": "trappa",
+        "base": "trapp",
+        "en": "the stairs"
+      },
+      {
+        "w": "åpnet",
+        "base": "åpne",
+        "en": "opened"
+      },
+      {
+        "w": "døra",
+        "base": "dør",
+        "en": "the door"
+      },
+      {
+        "w": "gløtt",
+        "base": "gløtt",
+        "en": "(på gløtt = ajar, a crack open)"
+      },
+      {
+        "w": "kjent",
+        "base": "kjent",
+        "en": "familiar, known"
+      },
+      {
+        "w": "skikkelse",
+        "base": "skikkelse",
+        "en": "figure"
+      },
+      {
+        "w": "hånda",
+        "base": "hånd",
+        "en": "the hand"
+      },
+      {
+        "w": "fra",
+        "base": "fra",
+        "en": "from"
+      },
+      {
+        "w": "han",
+        "base": "han",
+        "en": "he / the one"
+      },
+      {
+        "w": "nesten",
+        "base": "nesten",
+        "en": "almost"
+      },
+      {
+        "w": "sa",
+        "base": "si",
+        "en": "said"
+      },
+      {
+        "w": "et",
+        "base": "en",
+        "en": "a, an (neuter)"
+      },
+      {
+        "w": "ord",
+        "base": "ord",
+        "en": "word(s)"
+      },
+      {
+        "w": "ble",
+        "base": "bli",
+        "en": "became, got"
+      },
+      {
+        "w": "rød",
+        "base": "rød",
+        "en": "red"
+      },
+      {
+        "w": "ansiktet",
+        "base": "ansikt",
+        "en": "the face"
+      },
+      {
+        "w": "da",
+        "base": "da",
+        "en": "when"
+      },
+      {
+        "w": "henne",
+        "base": "henne",
+        "en": "her"
+      },
+      {
+        "w": "kona",
+        "base": "kone",
+        "en": "the wife"
+      },
+      {
+        "w": "mi",
+        "base": "min",
+        "en": "my"
+      },
+      {
+        "w": "bakte",
+        "base": "bake",
+        "en": "baked"
+      },
+      {
+        "w": "førti",
+        "base": "førti",
+        "en": "forty"
+      },
+      {
+        "w": "år",
+        "base": "år",
+        "en": "year(s)"
+      },
+      {
+        "w": "lavt",
+        "base": "lav",
+        "en": "quietly, low"
+      },
+      {
+        "w": "jeg",
+        "base": "jeg",
+        "en": "I"
+      },
+      {
+        "w": "klarer",
+        "base": "klare",
+        "en": "manage, can"
+      },
+      {
+        "w": "ikke",
+        "base": "ikke",
+        "en": "not"
+      },
+      {
+        "w": "slutte",
+        "base": "slutte",
+        "en": "stop, quit"
+      },
+      {
+        "w": "ingenting",
+        "base": "ingenting",
+        "en": "nothing"
+      },
+      {
+        "w": "de",
+        "base": "de",
+        "en": "the (before adjective)"
+      },
+      {
+        "w": "men",
+        "base": "men",
+        "en": "but"
+      },
+      {
+        "w": "fredagen",
+        "base": "fredag",
+        "en": "the Friday"
+      },
+      {
+        "w": "hans",
+        "base": "hans",
+        "en": "his"
+      },
+      {
+        "w": "dør",
+        "base": "dør",
+        "en": "door"
+      }
+    ],
+    "questions": [
+      {
+        "q": "Hva sto utenfor dørene hver fredag?",
+        "en": "What was outside the doors every Friday?",
+        "options": [
+          "En pose boller",
+          "En blomst",
+          "Et brev"
+        ],
+        "answer": 0
+      },
+      {
+        "q": "Hvem trodde noen naboer at det var?",
+        "en": "Who did some neighbours think it was?",
+        "options": [
+          "Silje",
+          "Vaktmesteren",
+          "Studentene"
+        ],
+        "answer": 1
+      },
+      {
+        "q": "Hvem la bollene der?",
+        "en": "Who left the buns there?",
+        "options": [
+          "Småbarnsfamilien",
+          "En hemmelig beundrer",
+          "Den gamle enkemannen"
+        ],
+        "answer": 2
+      },
+      {
+        "q": "Hvorfor bakte han boller?",
+        "en": "Why did he bake buns?",
+        "options": [
+          "Kona hans gjorde det i førti år",
+          "Han var bakemester",
+          "Han ville selge dem"
+        ],
+        "answer": 0
+      }
+    ]
+  }
+]
