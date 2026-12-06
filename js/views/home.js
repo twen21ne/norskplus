@@ -4,7 +4,10 @@ import { S, settings, setSetting, today, streak, bestStreak, counts, level, dayK
 import { plan } from '../session.js';
 import { speak, norVoices, canListen } from '../speech.js';
 import { wordSheet, tappable } from '../tap.js';
-import { listModels, clearCache } from '../ai.js';
+import { listModels, clearCache, aiMode } from '../ai.js';
+import { nextUp, courseStats } from './kurs.js';
+import { nextRead } from './read.js';
+import { isUnlocked, lock } from '../vault.js';
 
 function greet() {
   const hr = new Date().getHours();
@@ -45,7 +48,9 @@ export function home(v) {
   v.append(
     h('div', { class: 'head' },
       h('div', { class: 'title' }, h('h1', null, greet()), h('div', { class: 'small muted' }, new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }))),
-      h('a', { class: 'iconbtn', href: '#/scan', 'aria-label': 'Scan' }, icon('camera'))),
+      h('div', { class: 'row gap6' },
+        h('a', { class: 'iconbtn', href: '#/scan', 'aria-label': 'Scan' }, icon('camera')),
+        h('a', { class: 'iconbtn', href: '#/me', 'aria-label': 'Progress' }, icon('me')))),
 
     h('div', { class: 'hero col gap16' },
       h('div', { class: 'row gap16' },
@@ -58,6 +63,8 @@ export function home(v) {
         h('a', { class: 'btn', href: '#/session?mode=daily' }, icon('bolt'), startLabel),
         h('div', { class: 'small muted center' }, sub))),
 
+    continueCards(),
+
     wotd ? h('div', { class: 'sect' },
       h('div', { class: 'label' }, 'Word of the day'),
       h('div', { class: 'card tap wotd col gap6', onclick: () => wordSheet(wotd) },
@@ -69,7 +76,7 @@ export function home(v) {
       h('div', { class: 'grid2' },
         tile('#/scan', 'camera', 'Scan', 'Point at things, learn their names'),
         tile('#/talk', 'talk', 'Talk', 'Chat with an AI native'),
-        tile('#/read', 'read', 'Read', 'Stories, tap any word'),
+        tile('#/drill', 'shuffle', 'Sentences', 'Listen, build, understand'),
         tile('#/phrases', 'quote', 'Native talk', 'How Norwegians really speak'))),
 
     pod ? h('div', { class: 'sect' },
@@ -86,11 +93,26 @@ export function home(v) {
         h('div', { class: 'grow' }, h('b', null, nextG.title), h('div', { class: 'small muted' }, nextG.summary || '')),
         h('span', { class: 'pill' }, nextG.level))) : null,
   );
-  if (!S().settings.geminiKey && !S().settings.groqKey) {
+  if (!S().settings.geminiKey) {
     v.append(h('div', { class: 'sect' }, h('a', { class: 'card tap col gap6', href: '#/settings' },
-      h('b', null, 'Turn on AI features (free)'),
-      h('div', { class: 'small muted' }, 'Scan, chat, tap-translate any word and custom stories need a free Google Gemini key. Takes 1 minute.'))));
+      h('b', null, 'Turn on full AI (free, 1 minute)'),
+      h('div', { class: 'small muted' }, 'Add a free Google Gemini key on this phone: instant chat, speaking with your voice, scan, natural voice for AI stories. Works with your laptop off.'))));
   }
+}
+
+function continueCards() {
+  const nx = nextUp();
+  const rd = nextRead();
+  const st = courseStats();
+  return h('div', { class: 'sect col gap12' },
+    nx ? h('a', { class: 'card tap row', href: '#/sec/' + nx.s.id },
+      h('div', { class: 'unit-n ac' }, String(nx.u.n)),
+      h('div', { class: 'grow' }, h('div', { class: 'tiny', style: { color: 'var(--ac)', fontWeight: 650 } }, `COURSE · ${st.done}/${st.total}`), h('b', null, nx.s.title), h('div', { class: 'small muted' }, nx.u.title)),
+      icon('send')) : D.bookLocked ? h('a', { class: 'card tap row', href: '#/kurs' }, h('div', { class: 'unit-n' }, '🔒'), h('div', { class: 'grow' }, h('b', null, 'Unlock your course book'), h('div', { class: 'small muted' }, 'Enter your code once'))) : null,
+    rd ? h('a', { class: 'card tap row', href: rd.href },
+      h('div', { class: 'unit-n' }, rd.level),
+      h('div', { class: 'grow' }, h('div', { class: 'tiny', style: { color: 'var(--ac)', fontWeight: 650 } }, 'READ NEXT'), h('b', null, rd.title), h('div', { class: 'small muted' }, rd.titleEn || '')),
+      icon('send')) : null);
 }
 
 function tile(href, ic, title, sub) {
@@ -102,7 +124,7 @@ export function me(v) {
   const c = counts();
   const lv = level();
   const s = settings();
-  v.append(header('Progress', { right: h('a', { class: 'iconbtn', href: '#/settings' }, icon('gear')) }));
+  v.append(header('Progress', { back: () => (location.hash = '#/'), right: h('a', { class: 'iconbtn', href: '#/settings' }, icon('gear')) }));
 
   v.append(h('div', { class: 'hero col gap12' },
     h('div', { class: 'row between' },
@@ -184,6 +206,7 @@ export function settingsView(v) {
   v.append(h('div', { class: 'sect' }, h('div', { class: 'label' }, 'Learning'), h('div', { class: 'setgroup' },
     row('Daily goal', seg('goal', [5, 10, 15, 20], (x) => x + 'm')),
     row('New words per day', seg('newPerDay', [3, 5, 7, 10, 15])),
+    row('My level', seg('level', ['A1', 'A2', 'B1', 'B2']), 'AI stories and chats use this (or higher if the app sees you know more)'),
     row('Auto-play audio', sw('autoplay')),
     row('Speaking exercises', sw('speaking'), canListen() ? 'Uses your microphone' : 'Speech recognition is not available in this browser'),
   )));
@@ -194,7 +217,8 @@ export function settingsView(v) {
     ...vs.map((x) => h('option', { value: x.name, selected: x.name === s.voice }, x.name)));
   v.append(h('div', { class: 'sect' }, h('div', { class: 'label' }, 'Voice'), h('div', { class: 'setgroup' },
     row('Speech speed', seg('rate', [0.7, 0.9, 1], (x) => (x === 0.7 ? 'Slow' : x === 0.9 ? 'Normal' : 'Fast'))),
-    row('Voice', voiceSel, vs.length ? null : 'On iPhone: Settings → Accessibility → Spoken Content → Voices → Norwegian'),
+    row('Natural voice for AI text', sw('aiVoice'), 'Built-in texts use a recorded native voice. AI-made text (chat, new stories) uses Gemini’s natural voice when you have a key.'),
+    row('Backup device voice', voiceSel, vs.length ? 'Used only when offline. Best: iPhone Settings → Accessibility → Spoken Content → Voices → Norwegian → Nora (Enhanced)' : 'On iPhone: Settings → Accessibility → Spoken Content → Voices → Norwegian → Nora (Enhanced)'),
     row('Test', h('button', { class: 'btn sm ghost', onclick: () => speak('Hei! Hyggelig å møte deg.') }, icon('sound'), 'Play')),
   )));
 
@@ -207,6 +231,8 @@ export function settingsView(v) {
     h('div', { class: 'small muted' }, 'Powers scan, chat, writing coach, tap-to-translate any word and custom stories. Get a free key at aistudio.google.com → Get API key. The key stays only on this device.'),
     h('a', { class: 'btn sm ghost', href: 'https://aistudio.google.com/app/apikey', target: '_blank', rel: 'noopener' }, 'Open Google AI Studio'),
     key, gkey,
+    h('div', { class: 'setrow', style: { padding: 0, border: 0 } }, h('div', { class: 'grow' }, h('div', null, 'Free backup AI (no key)'), h('div', { class: 'tiny dim' }, 'If no key works: slow, 1 answer per ~45 s, text only')), sw('freeAI')),
+    h('div', { class: 'tiny dim' }, 'Now using: ' + ({ gemini: 'Gemini', groq: 'Groq', free: 'free backup AI', none: 'no AI' })[aiMode()]),
     h('div', { class: 'row' },
       h('button', { class: 'btn sm', onclick: async () => {
         setSetting('geminiKey', key.value.trim()); setSetting('groqKey', gkey.value.trim()); setSetting('model', '');
@@ -220,6 +246,11 @@ export function settingsView(v) {
     about,
     h('button', { class: 'btn sm ghost', onclick: () => { setSetting('about', about.value.trim()); toast('Saved'); } }, 'Save'),
   )));
+
+  // course
+  v.append(h('div', { class: 'sect' }, h('div', { class: 'label' }, 'Course book'), h('div', { class: 'card col gap6' },
+    h('div', { class: 'small muted' }, isUnlocked() ? 'Unlocked on this device ✓' : 'Locked. Open the Course tab to enter your code.'),
+    isUnlocked() ? h('button', { class: 'btn sm ghost', onclick: () => { lock(); toast('Locked'); setTimeout(() => location.reload(), 500); } }, 'Lock on this device') : h('a', { class: 'btn sm ghost', href: '#/kurs' }, 'Unlock')))); 
 
   // data
   const file = h('input', { type: 'file', accept: 'application/json,.json', class: 'hide', onchange: async (e) => {

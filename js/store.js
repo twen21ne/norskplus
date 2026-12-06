@@ -19,6 +19,9 @@ const defaults = () => ({
     model: '',
     about: '',
     level: 'A0',
+    aiVoice: true,      // natural Gemini voice for AI-made text
+    freeAI: true,       // no-key backup AI (slow, rate limited)
+    handsFree: false,   // Talk: listen again after each reply
   },
   cards: {},          // id -> { r, i, e, d, l, s, c, w }
   custom: {},         // id -> word object added by the user
@@ -28,6 +31,10 @@ const defaults = () => ({
   myStories: [],      // AI-generated stories
   trophies: {},       // id -> ts
   chats: {},          // scenario -> [{role, ...}]
+  book: {},           // course section id -> { d: ts, sc: 0..1 }
+  bookLast: '',       // last opened course section
+  fold: {},           // UI fold state
+  scans: [],          // recent scans
   lastSeen: 0,
 });
 

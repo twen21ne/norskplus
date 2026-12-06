@@ -14,6 +14,7 @@ export function learn(v) {
   v.append(h('div', { class: 'grid2' },
     mode('#/session?mode=review', 'repeat', 'Review', c.due ? `${c.due} due now` : 'Refresh old words'),
     mode('#/session?mode=hard', 'bolt', 'Hard words', hard ? `${hard} tricky words` : 'None yet'),
+    mode('#/drill', 'shuffle', 'Sentences', 'Listen, build, understand'),
     mode('#/session?mode=listen', 'sound', 'Listening', 'Train your ear'),
     canListen() ? mode('#/session?mode=speak', 'mic', 'Speaking', 'Say words out loud') : mode('#/write', 'pen', 'Writing', 'AI checks your text'),
     mode('#/grammar', 'layers', 'Grammar', `${D.grammar.length} short lessons`),

@@ -1,5 +1,7 @@
 // Content loading + lookups.
 import { S } from './store.js';
+import { openBook, unlock as vaultUnlock, isUnlocked } from './vault.js';
+import { addPrivateAudio } from './speech.js';
 
 export const TOPICS = [
   { id: 'essentials', name: 'Essentials', em: '⭐' },
@@ -37,6 +39,8 @@ export const topic = (id) => TOPICS.find((t) => t.id === id) || { id, name: id, 
 export const D = {
   words: [], byId: new Map(), byTopic: new Map(), path: [],
   grammar: [], stories: [], dialogues: [], phrases: [],
+  book: null,         // { units: [...] } once unlocked
+  bookLocked: false,  // book exists but this device has no code yet
   index: new Map(),   // form -> Set(ids)
   gloss: new Map(),   // form -> {base, en}
   ready: false,
@@ -49,13 +53,17 @@ async function j(url) {
 }
 
 export async function loadAll() {
-  const [vocab, grammar, stories, dialogues, phrases] = await Promise.all([
+  const [vocab, grammar, stories0, dialogues0, phrases, extra] = await Promise.all([
     j('data/vocab.json').catch(() => []),
     j('data/grammar.json').catch(() => []),
     j('data/stories.json').catch(() => []),
     j('data/dialogues.json').catch(() => []),
     j('data/phrases.json').catch(() => []),
+    j('data/stories-extra.json').catch(() => []),
+    loadBook(),
   ]);
+  const stories = [...stories0, ...extra.filter((x) => x.kind !== 'dialogue')];
+  const dialogues = [...dialogues0, ...extra.filter((x) => x.kind === 'dialogue')];
   D.words = vocab;
   D.grammar = grammar; D.stories = stories; D.dialogues = dialogues; D.phrases = phrases;
   rebuild();
@@ -64,6 +72,41 @@ export async function loadAll() {
     if (k && !D.gloss.has(k)) D.gloss.set(k, { base: g.base, en: g.en });
   }
   D.ready = true;
+}
+
+let bookBuf = null;
+async function fetchBook() {
+  if (bookBuf) return bookBuf;
+  const r = await fetch('data/book.bin');
+  if (!r.ok) return null;
+  bookBuf = await r.arrayBuffer();
+  return bookBuf;
+}
+function setBook(plain) {
+  const b = JSON.parse(new TextDecoder().decode(plain));
+  D.book = b;
+  D.bookLocked = false;
+  addPrivateAudio(b.audio);
+  for (const u of b.units) for (const s of u.sections) for (const w of s.words || []) {
+    const k = norm(w.no);
+    if (k && !D.gloss.has(k)) D.gloss.set(k, { base: w.no, en: w.en });
+  }
+}
+export async function loadBook() {
+  try {
+    const buf = await fetchBook();
+    if (!buf) return;
+    if (!isUnlocked()) { D.bookLocked = true; return; }
+    const plain = await openBook(buf);
+    if (plain) setBook(plain); else D.bookLocked = true;
+  } catch (e) { console.warn('book', e); D.bookLocked = true; }
+}
+export async function unlockBook(code) {
+  const buf = await fetchBook();
+  if (!buf) throw new Error('Course not found');
+  let plain;
+  try { plain = await vaultUnlock(code, buf); } catch { throw new Error('Wrong code. Check it and try again.'); }
+  setBook(plain);
 }
 
 export function rebuild() {

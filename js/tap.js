@@ -40,9 +40,9 @@ export function wordPopup(raw, sentence, onClose) {
   const body = h('div', { class: 'col gap16' });
   const head = h('div', { class: 'row between' },
     h('div', { class: 'col gap4 grow' }, h('h1', null, raw), h('div', { class: 'small dim' }, sentence && sentence !== raw ? '' : '')),
-    h('button', { class: 'speakbtn', onclick: () => speak(raw) }, icon('sound')));
+    h('button', { class: 'speakbtn', onclick: () => speak(raw.toLowerCase()) }, icon('sound')));
   body.appendChild(head);
-  speak(raw);
+  speak(raw.toLowerCase());
 
   if (res && res.words.length) {
     for (const w of res.words.slice(0, 3)) body.appendChild(wordBlock(w));
@@ -100,7 +100,7 @@ function addCustomBtn(base, en, sentence, ai) {
   } }, icon('plus'), 'Add to my words');
 }
 
-export function addCustom({ base, en, ex, exEn, pos, forms, art }) {
+export function addCustom({ base, en, ex, exEn, pos, forms, art, silent }) {
   let w = String(base || '').trim();
   let a = art;
   const m = w.match(/^(en|ei|et)\s+(.+)$/i);
@@ -111,7 +111,7 @@ export function addCustom({ base, en, ex, exEn, pos, forms, art }) {
   S().custom[id] = { id, w, en: en || '', pos: pos || 'other', art: a || undefined, forms: forms || '', lvl: 2, ex: ex || '', exEn: exEn || '', cloze: hasCloze ? (ex.match(new RegExp(escRe(w), 'i')) || [w])[0] : '', t: 'mine', _i: Date.now() };
   queueNew(id);
   rebuild();
-  toast('Added to My words');
+  if (!silent) toast('Added to My words');
   return id;
 }
 const escRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

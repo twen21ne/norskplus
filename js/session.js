@@ -337,7 +337,7 @@ const EX = {
         ans.replaceChildren(...picked.map((p, k) => h('button', { class: 'tile-w', onclick: () => { p.btn.classList.remove('used'); picked.splice(k, 1); render(); } }, p.t)));
       };
       shuffle(toks.map((t, k) => ({ t, k }))).forEach((o) => {
-        const b = h('button', { class: 'tile-w', onclick: () => { if (b.classList.contains('used')) return; b.classList.add('used'); picked.push({ t: o.t, btn: b }); render(); speak(o.t.replace(/[,]/g, ''), { rate: 1 }); } }, o.t);
+        const b = h('button', { class: 'tile-w', onclick: () => { if (b.classList.contains('used')) return; b.classList.add('used'); picked.push({ t: o.t, btn: b }); render(); speak(o.t.replace(/[^\p{L}\p{N}'-]/gu, '').toLowerCase(), { rate: 1 }); } }, o.t);
         bank.appendChild(b);
       });
       const chk = h('button', { class: 'btn', onclick: () => {
@@ -485,6 +485,7 @@ function specialKeys(inp) {
 }
 
 // Standalone mini quiz runner used by grammar lessons.
+export { pickPraise, frame, continueBtn };
 export function runQuiz(root, quiz, { onDone, title }) {
   let i = 0, score = 0;
   const top = h('div', { class: 'sess-top' }, h('button', { class: 'back', onclick: () => onDone(null) }, icon('close')), h('div', { class: 'bar' }, h('i', { style: { width: '0%' } })));

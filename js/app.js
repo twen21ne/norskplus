@@ -6,25 +6,31 @@ import * as Learn from './views/learn.js';
 import * as Read from './views/read.js';
 import * as Talk from './views/talk.js';
 import * as Scan from './views/scan.js';
+import * as Kurs from './views/kurs.js';
+import * as Drill from './views/drill.js';
+import { initAudio } from './speech.js';
 
 const TABS = [
   ['#/', 'home', 'Today'],
-  ['#/learn', 'learn', 'Learn'],
+  ['#/kurs', 'book', 'Course'],
   ['#/read', 'read', 'Read'],
   ['#/talk', 'talk', 'Talk'],
-  ['#/me', 'me', 'Me'],
+  ['#/learn', 'learn', 'Learn'],
 ];
 
 const routes = [
   [/^#?\/?$/, Home.home, 0],
-  [/^#\/me$/, Home.me, 4],
-  [/^#\/settings$/, Home.settingsView, 4],
-  [/^#\/learn$/, Learn.learn, 1],
-  [/^#\/topic\/(.+)$/, Learn.topicView, 1],
-  [/^#\/words$/, Learn.words, 1],
-  [/^#\/grammar$/, Learn.grammarList, 1],
-  [/^#\/grammar\/(.+)$/, Learn.lesson, 1],
-  [/^#\/phrases$/, Learn.phrases, 1],
+  [/^#\/me$/, Home.me, 0],
+  [/^#\/settings$/, Home.settingsView, 0],
+  [/^#\/kurs$/, Kurs.kurs, 1],
+  [/^#\/unit\/(.+)$/, Kurs.unit, 1],
+  [/^#\/sec\/(.+)$/, Kurs.section, 1],
+  [/^#\/learn$/, Learn.learn, 4],
+  [/^#\/topic\/(.+)$/, Learn.topicView, 4],
+  [/^#\/words$/, Learn.words, 4],
+  [/^#\/grammar$/, Learn.grammarList, 4],
+  [/^#\/grammar\/(.+)$/, Learn.lesson, 4],
+  [/^#\/phrases$/, Learn.phrases, 4],
   [/^#\/session(?:\?(.*))?$/, Learn.session, -1],
   [/^#\/read$/, Read.read, 2],
   [/^#\/story\/(.+)$/, Read.story, 2],
@@ -34,6 +40,7 @@ const routes = [
   [/^#\/talk$/, Talk.talk, 3],
   [/^#\/chat\/(.+)$/, Talk.chat, -1],
   [/^#\/write$/, Talk.write, 3],
+  [/^#\/drill(?:\?(.*))?$/, Drill.drill, -1],
   [/^#\/scan$/, Scan.scan, 0],
 ];
 
@@ -67,12 +74,16 @@ function route() {
 
 async function boot() {
   $('#view').replaceChildren(h('div', { class: 'empty' }, 'Laster…'));
-  await loadAll();
+  await Promise.all([loadAll(), initAudio()]);
   window.addEventListener('hashchange', route);
   route();
   S().lastSeen = Date.now(); save();
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    navigator.serviceWorker.register('sw.js').catch(() => {});
+    const hadSW = !!navigator.serviceWorker.controller;
+    navigator.serviceWorker.register('sw.js').then((reg) => reg.update()).catch(() => {});
+    // new version installed -> reload once so you always run the latest app
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadSW && !reloaded) { reloaded = true; location.reload(); } });
   }
 }
 boot();
