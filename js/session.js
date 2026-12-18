@@ -384,7 +384,7 @@ const EX = {
       let left = ws.length, sel = null;
       const t0 = Date.now();
       const clock = h('div', { class: 'small dim center' }, '0 s');
-      const tick = setInterval(() => { clock.textContent = Math.round((Date.now() - t0) / 1000) + ' s'; }, 500);
+      const tick = setInterval(() => { if (Date.now() - t0 > 1500 && !clock.isConnected) return clearInterval(tick); clock.textContent = Math.round((Date.now() - t0) / 1000) + ' s'; }, 500);
       const colA = h('div', { class: 'col gap8' }), colB = h('div', { class: 'col gap8' });
       const btn = (txt, key, side) => {
         const b = h('button', { class: 'opt match', 'data-k': key, onclick: () => {

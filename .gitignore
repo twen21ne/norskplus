@@ -8,3 +8,4 @@ TEST_REPORT.md
 docs/
 gen/
 __pycache__/
+*.part

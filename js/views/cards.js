@@ -3,7 +3,7 @@
 //   swipe down = I know it · swipe up = again (comes back in this round) · swipe left = almost
 import { h, icon, header, haptic, shuffle, sheet, closeSheet } from '../ui.js';
 import { D, TOPICS, topic, disp, word } from '../data.js';
-import { S, settings, card, introduce, grade, save, counts, addXp } from '../store.js';
+import { S, settings, card, introduce, grade, save, counts, addXp, today } from '../store.js';
 import { plan, buildSession, runSession } from '../session.js';
 import { speak } from '../speech.js';
 import { tappable } from '../tap.js';
@@ -40,10 +40,10 @@ export function cards(v) {
       h('a', { class: 'tile', href: '#/deck?src=hard' }, h('div', { class: 'ic' }, icon('bolt')), h('b', null, 'Hard words'), h('div', { class: 'small muted' }, 'Ones you keep missing'))),
     h('div', { class: 'card col gap8 mt16 small muted' },
       h('b', { style: { color: 'var(--tx)' } }, 'How to swipe'),
-      h('div', null, '👆 Tap: flip the card'),
-      h('div', null, '👇 Swipe down: I know it'),
-      h('div', null, '👈 Swipe left: almost (comes back soon)'),
-      h('div', null, '👆 Swipe up: don’t know (comes back in this round)'),
+      h('div', null, '👉 Tap: flip the card'),
+      h('div', null, '⬇️ Swipe down: I know it (without flipping = easy, it comes back much later)'),
+      h('div', null, '⬅️ Swipe left: almost (comes back soon)'),
+      h('div', null, '⬆️ Swipe up: don’t know (comes back in this round)'),
       h('div', null, 'After the round you practice the same words: match, listen and type, fill the gap.')));
 
   function pickTopic() {
@@ -83,7 +83,7 @@ export function deck(v, qs) {
   const queue = ids.map((id) => ({ id, again: 0 }));
   const seen = new Map(); // id -> last result
   const undo = [];
-  let flipped = false, done = 0;
+  let flipped = false, done = 0, pending = 0;
   const total = ids.length;
   const onExit = () => { location.hash = '#/cards'; };
 
@@ -109,6 +109,8 @@ export function deck(v, qs) {
   }
 
   const keys = (e) => {
+    // only while the deck is on screen (not in the practice round, not while typing)
+    if (!v.classList.contains('deck-view') || !queue.length || e.target.closest?.('input,textarea,select')) return;
     if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); flip(); }
     else if (e.key === 'ArrowDown') act('know');
     else if (e.key === 'ArrowUp') act('again');
@@ -158,7 +160,7 @@ export function deck(v, qs) {
     if (!el) return;
     flipped = !flipped;
     el.classList.toggle('flipped', flipped);
-    if (flipped) { const w = word(queue[0].id); introduce(w.id); }
+    if (flipped) introduce(queue[0].id, false);
   }
 
   function act(kind, el = area.querySelector('.fcard')) {
@@ -166,10 +168,13 @@ export function deck(v, qs) {
     el.dataset.gone = '1';
     const it = queue[0];
     const before = card(it.id) ? { ...card(it.id) } : undefined;
-    undo.push({ it: { ...it }, before, queue: queue.map((x) => ({ ...x })), done, seen: new Map(seen) });
+    const d = today();
+    undo.push({ it: { ...it }, before, day: { n: d.n, rv: d.rv, xp: d.xp }, queue: queue.map((x) => ({ ...x })), done, seen: new Map(seen) });
+    introduce(it.id, false);
     const c = card(it.id);
-    const isNew = !c || c.r === 0;
-    if (kind === 'know') grade(it.id, isNew && !flipped ? 3 : 2);
+    // "Easy" only for a brand-new word known at first sight (not flipped, not missed earlier in this round)
+    const firstSight = c.r === 0 && !c.l && !flipped && !seen.has(it.id);
+    if (kind === 'know') grade(it.id, firstSight ? 3 : 2);
     else if (kind === 'almost') grade(it.id, 1);
     else grade(it.id, 0);
     seen.set(it.id, kind);
@@ -180,13 +185,16 @@ export function deck(v, qs) {
     addXp(kind === 'know' ? 1 : 0);
     haptic();
     el.classList.add('fly-' + kind);
-    setTimeout(show, 220);
+    undoBtn.disabled = true;
+    pending = setTimeout(() => { pending = 0; show(); }, 220);
   }
 
   function doUndo() {
+    if (pending) return; // the last card is still flying out
     const u = undo.pop();
     if (!u) return;
     if (u.before) S().cards[u.it.id] = u.before; else delete S().cards[u.it.id];
+    Object.assign(today(), u.day);
     save();
     queue.length = 0; queue.push(...u.queue);
     done = u.done;
@@ -244,6 +252,7 @@ export function deck(v, qs) {
       h('p', { class: 'center muted' }, 'Now use them right away. This is what makes them stick.'),
       h('button', { class: 'btn', onclick: () => {
         v.classList.remove('deck-view');
+        document.removeEventListener('keydown', keys);
         const sess = buildSession({ mode: 'practice', ids: practiceIds });
         runSession(v, sess, { onExit });
       } }, icon('bolt'), `Practice these ${practiceIds.length} words`),

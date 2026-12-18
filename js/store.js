@@ -131,10 +131,11 @@ export function isLearned(id) { const c = state.cards[id]; return !!(c && c.r > 
 export function isMastered(id) { const c = state.cards[id]; return !!(c && c.i >= 21); }
 export function isDue(id, now = Date.now()) { const c = state.cards[id]; return !!(c && c.r > 0 && c.d <= now); }
 
-export function introduce(id) {
+// count = false: words met on Cards (an extra, chosen by the learner) don't use up the daily lesson's new words
+export function introduce(id, count = true) {
   if (!state.cards[id]) {
     state.cards[id] = { r: 0, i: 0, e: 2.5, d: Date.now(), l: 0, s: Date.now(), c: 0, w: 0 };
-    today().n++;
+    if (count) today().n++;
   }
   save();
 }
@@ -161,6 +162,13 @@ export function grade(id, g) {
   const wasDue = c.r > 0 && c.d <= now;
   fsrsInit(c);
   const elapsed = Math.max(0, (now - (c.s || now)) / DAY);
+  if (G > 1 && c.r > 0 && !wasDue && elapsed < 0.5) {
+    // right again the same day (practice, late recall): no extra credit, the schedule stays
+    c.c++; c.s = now;
+    if (!c.i) { c.i = 1; c.d = startOfDay(now) + DAY + 3 * 3600000; }
+    save();
+    return c;
+  }
   c.s = now;
   if (G === 1) { c.w++; c.l++; } else c.c++;
   if (c.r === 0) {
@@ -177,7 +185,7 @@ export function grade(id, g) {
       c.fs = c.fs * (Math.exp(W[8]) * (11 - D) * Math.pow(c.fs, -W[9]) * (Math.exp(W[10] * (1 - R)) - 1) * hard * easy + 1);
     }
     const nd = D - W[6] * (G - 3);
-    c.fd = clampD(W[7] * d0(4) + (1 - W[7]) * nd);
+    c.fd = clampD(W[7] * d0(3) + (1 - W[7]) * nd); // FSRS-4.5: mean reversion to D0(3) = w4
   } else if (G === 1) {
     // forgot it again the same day: memory shrinks
     c.fs = Math.max(0.2, c.fs * 0.5);
