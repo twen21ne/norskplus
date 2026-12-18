@@ -75,7 +75,7 @@ export function home(v) {
     h('div', { class: 'sect' },
       h('div', { class: 'grid2' },
         tile('#/scan', 'camera', 'Scan', 'Point at things, learn their names'),
-        tile('#/talk', 'talk', 'Talk', 'Chat with an AI native'),
+        tile('#/cards', 'cards', 'Cards', 'Swipe new words, then use them'),
         tile('#/drill', 'shuffle', 'Sentences', 'Listen, build, understand'),
         tile('#/phrases', 'quote', 'Native talk', 'How Norwegians really speak'))),
 
@@ -96,7 +96,7 @@ export function home(v) {
   if (!S().settings.geminiKey) {
     v.append(h('div', { class: 'sect' }, h('a', { class: 'card tap col gap6', href: '#/settings' },
       h('b', null, 'Turn on full AI (free, 1 minute)'),
-      h('div', { class: 'small muted' }, 'Add a free Google Gemini key on this phone: instant chat, speaking with your voice, scan, natural voice for AI stories. Works with your laptop off.'))));
+      h('div', { class: 'small muted' }, 'Add a free Google Gemini key on this phone: speaking with your voice, scan, natural voice for AI stories. Works with your laptop off.'))));
   }
 }
 
@@ -131,7 +131,7 @@ export function me(v) {
       h('div', { class: 'col gap4' }, h('span', { class: 'small muted' }, 'Estimated level'), h('h1', null, lv.level)),
       lv.next ? h('div', { class: 'small muted', style: { textAlign: 'right' } }, `${Math.round(lv.pct * 100)}% to ${lv.next}`) : null),
     bar(lv.pct * 100),
-    h('div', { class: 'tiny dim' }, 'Based on words you remember and grammar lessons passed. Real fluency also needs listening and speaking, so use Talk and Read too.')));
+    h('div', { class: 'tiny dim' }, 'Based on words you remember and grammar lessons passed. Real fluency also needs listening and speaking, so use Read, Listening and Speaking too.')));
 
   v.append(h('div', { class: 'stats3 mt12' },
     statCard(streak(), 'day streak'), statCard(bestStreak(), 'best streak'), statCard(c.learned, 'words learned')));
@@ -205,8 +205,8 @@ export function settingsView(v) {
 
   v.append(h('div', { class: 'sect' }, h('div', { class: 'label' }, 'Learning'), h('div', { class: 'setgroup' },
     row('Daily goal', seg('goal', [5, 10, 15, 20], (x) => x + 'm')),
-    row('New words per day', seg('newPerDay', [3, 5, 7, 10, 15])),
-    row('My level', seg('level', ['A1', 'A2', 'B1', 'B2']), 'AI stories and chats use this (or higher if the app sees you know more)'),
+    row('New words per day', seg('newPerDay', [5, 10, 15, 20, 30])),
+    row('My level', seg('level', ['A1', 'A2', 'B1', 'B2']), 'AI stories use this (or higher if the app sees you know more)'),
     row('Auto-play audio', sw('autoplay')),
     row('Speaking exercises', sw('speaking'), canListen() ? 'Uses your microphone' : 'Speech recognition is not available in this browser'),
   )));
@@ -217,7 +217,7 @@ export function settingsView(v) {
     ...vs.map((x) => h('option', { value: x.name, selected: x.name === s.voice }, x.name)));
   v.append(h('div', { class: 'sect' }, h('div', { class: 'label' }, 'Voice'), h('div', { class: 'setgroup' },
     row('Speech speed', seg('rate', [0.7, 0.9, 1], (x) => (x === 0.7 ? 'Slow' : x === 0.9 ? 'Normal' : 'Fast'))),
-    row('Natural voice for AI text', sw('aiVoice'), 'Built-in texts use a recorded native voice. AI-made text (chat, new stories) uses Gemini’s natural voice when you have a key.'),
+    row('Natural voice for AI text', sw('aiVoice'), 'Built-in texts use a recorded native voice. AI-made text (new stories, scans) uses Gemini’s natural voice when you have a key.'),
     row('Backup device voice', voiceSel, vs.length ? 'Used only when offline. Best: iPhone Settings → Accessibility → Spoken Content → Voices → Norwegian → Nora (Enhanced)' : 'On iPhone: Settings → Accessibility → Spoken Content → Voices → Norwegian → Nora (Enhanced)'),
     row('Test', h('button', { class: 'btn sm ghost', onclick: () => speak('Hei! Hyggelig å møte deg.') }, icon('sound'), 'Play')),
   )));
@@ -228,7 +228,7 @@ export function settingsView(v) {
   const status = h('div', { class: 'small muted' });
   const about = h('textarea', { class: 'field', placeholder: 'E.g. I am Ukrainian, I work in AI automation, I like fitness and travel. I want to move to Norway.' }, s.about);
   v.append(h('div', { class: 'sect' }, h('div', { class: 'label' }, 'AI (free)'), h('div', { class: 'card col gap12' },
-    h('div', { class: 'small muted' }, 'Powers scan, chat, writing coach, tap-to-translate any word and custom stories. Get a free key at aistudio.google.com → Get API key. The key stays only on this device.'),
+    h('div', { class: 'small muted' }, 'Powers scan, tap-to-translate any word and custom stories. Get a free key at aistudio.google.com → Get API key. The key stays only on this device.'),
     h('a', { class: 'btn sm ghost', href: 'https://aistudio.google.com/app/apikey', target: '_blank', rel: 'noopener' }, 'Open Google AI Studio'),
     key, gkey,
     h('div', { class: 'setrow', style: { padding: 0, border: 0 } }, h('div', { class: 'grow' }, h('div', null, 'Free backup AI (no key)'), h('div', { class: 'tiny dim' }, 'If no key works: slow, 1 answer per ~45 s, text only')), sw('freeAI')),

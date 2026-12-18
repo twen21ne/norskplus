@@ -57,10 +57,11 @@ for (const file of files) {
     }
     if (typeof e.w === 'string') {
       if (e.w !== e.w.trim()) err('w has surrounding whitespace');
-      if (local.has(e.w)) err('duplicate w within file');
-      local.add(e.w);
-      if (seen.has(e.w) && seen.get(e.w) !== topic) err(`duplicate w also in "${seen.get(e.w)}"`);
-      else seen.set(e.w, topic);
+      const key = e.w + '|' + e.pos; // same spelling with another part of speech is a different word
+      if (local.has(key)) err('duplicate word within file');
+      local.add(key);
+      if (seen.has(key) && seen.get(key) !== topic) err(`duplicate word also in "${seen.get(key)}"`);
+      else seen.set(key, topic);
     }
     if (e.pos === 'verb' && /^å /.test(e.w)) err('verb lemma must not start with "å"');
   });

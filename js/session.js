@@ -4,6 +4,7 @@ import { D, disp, norm, word } from './data.js';
 import { S, settings, card, introduce, grade, cardStage, newToday, addXp, award, checkTrophies, streak, save, today } from './store.js';
 import { speak, canListen, listen, canSpeak } from './speech.js';
 import { tappable } from './tap.js';
+import { pic } from './pics.js';
 
 // ---------- building ----------
 export function plan() {
@@ -33,7 +34,7 @@ export function buildSession(opts = {}) {
   const learned = Object.entries(st.cards).filter(([id, c]) => c.r > 0 && D.byId.has(id));
   if (mode === 'daily') {
     const p = plan();
-    reviews = p.due.slice(0, 20);
+    reviews = p.due.slice(0, 40);
     news = p.newIds.slice(0, opts.extraNew || p.newIds.length);
     if (opts.extraNew) news = pickNew(opts.extraNew);
     if (!reviews.length && !news.length) reviews = learned.sort((a, b) => a[1].s - b[1].s).slice(0, 10).map(([id]) => id);
@@ -54,22 +55,39 @@ export function buildSession(opts = {}) {
   } else if (mode === 'ids') {
     reviews = (opts.ids || []).filter((id) => st.cards[id] && st.cards[id].r > 0);
     news = (opts.ids || []).filter((id) => !(st.cards[id] && st.cards[id].r > 0));
+  } else if (mode === 'practice') {
+    return buildPractice(opts.ids || []);
   }
   const items = [];
   for (const id of shuffle(reviews)) items.push({ id, type: forceType || chooseType(id) });
-  // interleave new words: intro, then a recognition check a couple of items later
+  // interleave new words: intro, a quick check 3 items later, then active recall near the end
   let pos = Math.min(2, items.length);
   for (const id of news) {
     items.splice(pos, 0, { id, type: 'intro' });
-    items.splice(Math.min(items.length, pos + 3), 0, { id, type: pickFrom(['mcNoEn', 'listen'], id) });
+    items.splice(Math.min(items.length, pos + 3), 0, { id, type: pickFrom(['mcEnNo', 'listen'], id) });
     pos += 2;
   }
+  for (const id of news) items.push({ id, type: pickFrom(['type', 'clozeType', 'listenType'], id), late: true });
+  if (news.length >= 4) items.splice(Math.floor(items.length / 2), 0, { id: news[0], type: 'match', ids: shuffle(news).slice(0, 6) });
   return { items, mode, newCount: news.length };
+}
+
+/** Right after the cards: use every word at once (match round), then recall each one twice in new ways. */
+export function buildPractice(ids) {
+  ids = ids.filter((id) => word(id));
+  const items = [];
+  for (let k = 0; k < ids.length; k += 6) {
+    const grp = ids.slice(k, k + 6);
+    if (grp.length >= 3) items.push({ id: grp[0], type: 'match', ids: grp });
+  }
+  const a = shuffle(ids).map((id) => ({ id, type: pickFrom(['listenType', 'type', 'clozeChoice'], id) }));
+  const b = shuffle(ids).map((id) => ({ id, type: pickFrom(['clozeType', 'build', 'type'], id) }));
+  return { items: [...items, ...a, ...b], mode: 'practice', newCount: 0 };
 }
 
 function available(type, w) {
   if (!w) return false;
-  if (type === 'listen') return canSpeak();
+  if (type === 'listen' || type === 'listenType') return canSpeak();
   if (type === 'speak') return canListen() && settings().speaking;
   if (type === 'clozeChoice' || type === 'clozeType') return !!(w.ex && w.cloze && w.ex.includes(w.cloze));
   if (type === 'build') { const n = (w.ex || '').split(/\s+/).length; return n >= 3 && n <= 10; }
@@ -81,14 +99,15 @@ function pickFrom(list, id) {
   const ok = list.filter((t) => available(t, w));
   return ok.length ? ok[Math.floor(Math.random() * ok.length)] : 'mcNoEn';
 }
+// Harder by design: recall (typing, dictation, gap-fill) as soon as possible; choices only for brand-new words.
 function chooseType(id) {
   const s = cardStage(id);
-  if (s <= 0) return pickFrom(['mcNoEn', 'listen'], id);
-  if (s === 1) return pickFrom(['mcEnNo', 'mcNoEn', 'listen', 'clozeChoice', 'clozeChoice'], id);
-  if (s === 2) return pickFrom(['type', 'clozeChoice', 'build', 'listen', 'mcEnNo', 'type'], id);
-  return pickFrom(['type', 'clozeType', 'build', 'speak', 'type'], id);
+  if (s <= 0) return pickFrom(['mcEnNo', 'listen', 'clozeChoice'], id);
+  if (s === 1) return pickFrom(['type', 'listenType', 'clozeChoice', 'clozeType', 'mcEnNo'], id);
+  if (s === 2) return pickFrom(['type', 'clozeType', 'listenType', 'build', 'type'], id);
+  return pickFrom(['type', 'clozeType', 'listenType', 'build', 'speak'], id);
 }
-const easier = { type: 'mcEnNo', clozeType: 'clozeChoice', build: 'clozeChoice', speak: 'mcNoEn', listen: 'mcNoEn', mcEnNo: 'mcNoEn', clozeChoice: 'mcEnNo', mcNoEn: 'mcNoEn' };
+const easier = { type: 'mcEnNo', clozeType: 'clozeChoice', build: 'clozeChoice', speak: 'mcNoEn', listen: 'mcNoEn', listenType: 'listen', mcEnNo: 'mcNoEn', clozeChoice: 'mcEnNo', mcNoEn: 'mcNoEn', match: 'mcEnNo' };
 
 function distractors(w, key, n = 3) {
   const val = (x) => (key === 'en' ? x.en : key === 'cloze' ? x.cloze : disp(x));
@@ -148,6 +167,7 @@ export function runSession(root, sess, { onExit }) {
   let i = 0, correct = 0, answered = 0, learnedNew = 0;
   const t0 = Date.now();
   const retried = new Set();
+  const misses = {};
   const top = h('div', { class: 'sess-top' },
     h('button', { class: 'back', onclick: () => onExit() }, icon('close')),
     h('div', { class: 'bar' }, h('i', { style: { width: '0%' } })));
@@ -167,7 +187,12 @@ export function runSession(root, sess, { onExit }) {
     const w = word(it.id);
     if (!w) { i++; return next(); }
     const res = await EX[it.type](stage, w, it);
-    if (it.type === 'intro') {
+    if (it.type === 'match') {
+      // res = { ok: [ids], bad: [ids] }
+      for (const id of res.bad) { retried.add(id); misses[id] = (misses[id] || 0) + 1; if (misses[id] <= 2) sess.items.splice(Math.min(sess.items.length, i + 2), 0, { id, type: 'mcEnNo', retry: true }); }
+      answered += res.ok.length + res.bad.length; correct += res.ok.length;
+      addXp(res.ok.length);
+    } else if (it.type === 'intro') {
       if (res === 'known') {
         // remove the follow-up check, mark as known
         const j = sess.items.findIndex((x, k) => k > i && x.id === it.id);
@@ -192,7 +217,8 @@ export function runSession(root, sess, { onExit }) {
       } else {
         if (firstTime) grade(it.id, 0);
         retried.add(it.id);
-        sess.items.splice(Math.min(sess.items.length, i + 3), 0, { id: it.id, type: easier[it.type] || 'mcNoEn', retry: true });
+        misses[it.id] = (misses[it.id] || 0) + 1;
+        if (misses[it.id] <= 2) sess.items.splice(Math.min(sess.items.length, i + 3), 0, { id: it.id, type: easier[it.type] || 'mcNoEn', retry: true });
         addXp(0);
       }
     }
@@ -238,6 +264,7 @@ function auto(text) { if (settings().autoplay) setTimeout(() => speak(text), 150
 
 function feedback(ok, w, extra) {
   return h('div', { class: 'feedback ' + (ok ? 'ok' : 'bad') },
+    pic(w, 'pic fb-pic'),
     h('b', null, ok === 'typo' ? 'Almost! Watch the spelling' : ok ? pickPraise() : 'Not quite'),
     h('div', { class: 'tx' }, h('b', null, disp(w)), ' — ', w.en),
     extra ? h('div', { class: 'tx small' }, extra) : null);
@@ -261,6 +288,7 @@ const EX = {
         h('button', { class: 'btn line', onclick: () => resolve('known') }, 'I already know this'));
       frame(stage, 'New word',
         h('div', { class: 'intro-card' },
+          pic(w, 'pic intro-pic'),
           h('div', { class: 'row between' }, h('div', { class: 'big' }, disp(w)), sayBtn(disp(w))),
           h('div', { style: { fontSize: '20px' } }, w.en),
           w.forms ? h('div', { class: 'forms' }, formsLabel(w)) : null,
@@ -319,6 +347,73 @@ const EX = {
         w.pos === 'noun' ? h('div', { class: 'small dim' }, 'Noun — you can include en / ei / et') : w.pos === 'verb' ? h('div', { class: 'small dim' }, 'Verb — infinitive') : null,
         inp, specialKeys(inp), foot);
       setTimeout(() => inp.focus(), 80);
+    });
+  },
+
+  // Dictation: hear the word, type it.
+  listenType(stage, w) {
+    return new Promise((resolve) => {
+      const inp = h('input', { class: 'input', placeholder: 'Type what you hear', autocapitalize: 'off', autocomplete: 'off', autocorrect: 'off', spellcheck: 'false', lang: 'nb' });
+      const foot = h('div', { class: 'exfoot' });
+      let done = false;
+      const submit = (giveUp) => {
+        if (done || (!giveUp && !inp.value.trim())) return;
+        done = true;
+        const r = giveUp ? 'bad' : check(inp.value, accepted(w));
+        inp.classList.add(r === 'bad' ? 'bad' : 'ok');
+        inp.disabled = true;
+        foot.before(feedback(r === 'bad' ? false : r === 'typo' ? 'typo' : true, w, r === 'bad' && !giveUp ? 'You wrote: ' + inp.value : null));
+        continueBtn(resolve, r, foot);
+        haptic();
+      };
+      foot.append(h('button', { class: 'btn', onclick: () => submit(false) }, 'Check'), h('button', { class: 'btn line', onclick: () => resolve('skip') }, "Can't listen now"));
+      inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); if (!done) submit(false); else foot.querySelector('.btn')?.click(); } });
+      frame(stage, 'Write what you hear',
+        h('div', { class: 'row', style: { justifyContent: 'center', padding: '12px 0' } }, sayBtn(disp(w), true),
+          h('button', { class: 'iconbtn', title: 'slow', onclick: () => speak(disp(w), { rate: 0.6 }) }, '🐢')),
+        inp, specialKeys(inp), foot);
+      setTimeout(() => { speak(disp(w)); inp.focus(); }, 200);
+    });
+  },
+
+  // Match pairs against the clock: Norwegian <-> English. Resolves { ok, bad } (ids).
+  match(stage, w, it) {
+    return new Promise((resolve) => {
+      const ws = (it.ids || [w.id]).map(word).filter(Boolean);
+      const bad = new Set();
+      let left = ws.length, sel = null;
+      const t0 = Date.now();
+      const clock = h('div', { class: 'small dim center' }, '0 s');
+      const tick = setInterval(() => { clock.textContent = Math.round((Date.now() - t0) / 1000) + ' s'; }, 500);
+      const colA = h('div', { class: 'col gap8' }), colB = h('div', { class: 'col gap8' });
+      const btn = (txt, key, side) => {
+        const b = h('button', { class: 'opt match', 'data-k': key, onclick: () => {
+          if (b.disabled) return;
+          if (side === 'no') speak(txt);
+          if (!sel || sel.side === side) { if (sel) sel.b.classList.remove('sel'); sel = { b, key, side }; b.classList.add('sel'); return; }
+          if (sel.key === key) {
+            for (const x of [b, sel.b]) { x.classList.remove('sel'); x.classList.add('ok'); x.disabled = true; }
+            sel = null; left--;
+            haptic();
+            if (!left) {
+              clearInterval(tick);
+              const secs = Math.round((Date.now() - t0) / 1000);
+              foot.before(h('div', { class: 'feedback ok' }, h('b', null, `${pickPraise()} ${secs} s`), bad.size ? h('div', { class: 'tx small' }, 'Mixed up: ' + [...bad].map((id) => disp(word(id))).join(', ')) : null));
+              continueBtn(resolve, { ok: ws.filter((x) => !bad.has(x.id)).map((x) => x.id), bad: [...bad] }, foot);
+            }
+          } else {
+            bad.add(key); bad.add(sel.key);
+            for (const x of [b, sel.b]) { x.classList.add('bad'); setTimeout(() => x.classList.remove('bad', 'sel'), 450); }
+            sel = null;
+            haptic();
+          }
+        } }, txt);
+        return b;
+      };
+      for (const x of shuffle(ws.slice())) colA.append(btn(disp(x), x.id, 'no'));
+      for (const x of shuffle(ws.slice())) colB.append(btn(x.en, x.id, 'en'));
+      const foot = h('div', { class: 'exfoot' });
+      frame(stage, 'Match the pairs, fast', clock, h('div', { class: 'grid2 match-grid' }, colA, colB), foot);
     });
   },
 

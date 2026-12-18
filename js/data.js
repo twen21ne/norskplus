@@ -32,6 +32,15 @@ export const TOPICS = [
   { id: 'animals', name: 'Animals & plants', em: '🦌' },
   { id: 'nature', name: 'Nature & environment', em: '🏔️' },
   { id: 'money', name: 'Economy & finance', em: '💰' },
+  { id: 'health', name: 'Health & doctor', em: '🩺' },
+  { id: 'housing', name: 'Housing & renting', em: '🔑' },
+  { id: 'society', name: 'Society, NAV & law', em: '🏛️' },
+  { id: 'relationships', name: 'Friends & relationships', em: '❤️' },
+  { id: 'opinions', name: 'Opinions & ideas', em: '💭' },
+  { id: 'media', name: 'News, books & film', em: '📰' },
+  { id: 'car', name: 'Car & driving', em: '🚗' },
+  { id: 'actions', name: 'More verbs', em: '🛠️' },
+  { id: 'describing', name: 'Describing things', em: '✨' },
   { id: 'mine', name: 'My words', em: '📌' },
 ];
 export const topic = (id) => TOPICS.find((t) => t.id === id) || { id, name: id, em: '•' };
@@ -122,7 +131,8 @@ export function rebuild() {
     for (const f of forms) addIdx(f, w.id);
   }
   const order = new Map(TOPICS.map((t, i) => [t.id, i]));
-  D.path = D.words.slice().sort((a, b) => (a.lvl - b.lvl) || (order.get(a.t) - order.get(b.t)) || (a._i - b._i));
+  // most useful first: level, then how often Norwegians use the word (subtitle frequency rank)
+  D.path = D.words.slice().sort((a, b) => (a.lvl - b.lvl) || ((a.rank || 1e6) - (b.rank || 1e6)) || (order.get(a.t) - order.get(b.t)) || (a._i - b._i));
 }
 function addIdx(f, id) { if (!D.index.has(f)) D.index.set(f, new Set()); D.index.get(f).add(id); }
 

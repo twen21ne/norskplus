@@ -1,3 +1,10 @@
 book-src/
 stories-src/
 audio-src/
+SPEC.md
+SPEND.md
+STATE.md
+TEST_REPORT.md
+docs/
+gen/
+__pycache__/

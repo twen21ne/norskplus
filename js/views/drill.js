@@ -81,7 +81,7 @@ function dictation(stage, it) {
       foot.replaceChildren();
       continueBtn(resolve, res, foot);
     };
-    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); sub(); } });
+    inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); if (!done) sub(); else foot.querySelector('.btn')?.click(); } });
     foot.append(h('button', { class: 'btn', onclick: sub }, 'Check'), h('button', { class: 'btn line', onclick: () => { done = true; resolve('skip'); } }, "Can't listen now"));
     frame(stage, 'Write what you hear',
       h('div', { class: 'row gap12', style: { justifyContent: 'center', margin: '18px 0' } },

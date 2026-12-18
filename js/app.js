@@ -4,17 +4,18 @@ import { S, save } from './store.js';
 import * as Home from './views/home.js';
 import * as Learn from './views/learn.js';
 import * as Read from './views/read.js';
-import * as Talk from './views/talk.js';
+import * as Cards from './views/cards.js';
 import * as Scan from './views/scan.js';
 import * as Kurs from './views/kurs.js';
 import * as Drill from './views/drill.js';
 import { initAudio } from './speech.js';
+import { loadPics } from './pics.js';
 
 const TABS = [
   ['#/', 'home', 'Today'],
   ['#/kurs', 'book', 'Course'],
   ['#/read', 'read', 'Read'],
-  ['#/talk', 'talk', 'Talk'],
+  ['#/cards', 'cards', 'Cards'],
   ['#/learn', 'learn', 'Learn'],
 ];
 
@@ -37,9 +38,8 @@ const routes = [
   [/^#\/dialogue\/(.+)$/, Read.dialogue, 2],
   [/^#\/mystory\/(.+)$/, Read.myStory, 2],
   [/^#\/paste$/, Read.paste, 2],
-  [/^#\/talk$/, Talk.talk, 3],
-  [/^#\/chat\/(.+)$/, Talk.chat, -1],
-  [/^#\/write$/, Talk.write, 3],
+  [/^#\/cards$/, Cards.cards, 3],
+  [/^#\/deck(?:\?(.*))?$/, Cards.deck, -1],
   [/^#\/drill(?:\?(.*))?$/, Drill.drill, -1],
   [/^#\/scan$/, Scan.scan, 0],
 ];
@@ -74,7 +74,7 @@ function route() {
 
 async function boot() {
   $('#view').replaceChildren(h('div', { class: 'empty' }, 'Laster…'));
-  await Promise.all([loadAll(), initAudio()]);
+  await Promise.all([loadAll(), initAudio(), loadPics()]);
   window.addEventListener('hashchange', route);
   route();
   S().lastSeen = Date.now(); save();

@@ -16,7 +16,7 @@ export function learn(v) {
     mode('#/session?mode=hard', 'bolt', 'Hard words', hard ? `${hard} tricky words` : 'None yet'),
     mode('#/drill', 'shuffle', 'Sentences', 'Listen, build, understand'),
     mode('#/session?mode=listen', 'sound', 'Listening', 'Train your ear'),
-    canListen() ? mode('#/session?mode=speak', 'mic', 'Speaking', 'Say words out loud') : mode('#/write', 'pen', 'Writing', 'AI checks your text'),
+    canListen() ? mode('#/session?mode=speak', 'mic', 'Speaking', 'Say words out loud') : mode('#/cards', 'cards', 'Cards', 'Swipe new words'),
     mode('#/grammar', 'layers', 'Grammar', `${D.grammar.length} short lessons`),
     mode('#/phrases', 'quote', 'Native talk', 'Slang, fillers, culture'),
     mode('#/scan', 'camera', 'Scan', 'Learn what you see'),
