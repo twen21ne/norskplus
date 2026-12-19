@@ -1,6 +1,6 @@
 import { h, icon, ring, bar, header, toast, sheet, closeSheet, spinner } from '../ui.js';
-import { D, disp, TOPICS, topicWords } from '../data.js';
-import { S, settings, setSetting, today, streak, bestStreak, counts, level, dayKey, isActive, TROPHIES, exportData, importData, resetAll, card } from '../store.js';
+import { D, disp, TOPICS, topicWords, topic } from '../data.js';
+import { S, settings, setSetting, today, streak, bestStreak, counts, level, dayKey, isActive, TROPHIES, exportData, importData, resetAll, card, activityLog } from '../store.js';
 import { plan } from '../session.js';
 import { speak, norVoices, canListen } from '../speech.js';
 import { wordSheet, tappable } from '../tap.js';
@@ -52,16 +52,14 @@ export function home(v) {
         h('a', { class: 'iconbtn', href: '#/scan', 'aria-label': 'Scan' }, icon('camera')),
         h('a', { class: 'iconbtn', href: '#/me', 'aria-label': 'Progress' }, icon('me')))),
 
-    h('div', { class: 'hero col gap16' },
-      h('div', { class: 'row gap16' },
-        ring(Math.min(1, mins / s.goal), goalDone ? '✓' : `${Math.floor(mins)}/${s.goal}`, goalDone ? 'var(--ok)' : 'var(--ac)'),
-        h('div', { class: 'grow col gap4' },
-          h('div', { class: 'row gap6' }, icon('fire'), h('b', null, st + (st === 1 ? ' day' : ' days')), h('span', { class: 'dim small' }, 'streak')),
-          h('div', { class: 'small muted' }, goalDone ? 'Daily goal reached. Fantastisk!' : `${Math.max(1, Math.ceil(s.goal - mins))} min to today’s goal`)),
-        h('a', { href: '#/me', class: 'pill ac', style: { fontSize: '14px', padding: '6px 12px' } }, lv.level)),
-      h('div', { class: 'col gap6' },
-        h('a', { class: 'btn', href: '#/session?mode=daily' }, icon('bolt'), startLabel),
-        h('div', { class: 'small muted center' }, sub))),
+    h('div', { class: 'hero lesson row gap12' },
+      ring(Math.min(1, mins / s.goal), goalDone ? '✓' : `${Math.floor(mins)}/${s.goal}`, goalDone ? 'var(--ok)' : 'var(--ac)'),
+      h('div', { class: 'grow col gap2' },
+        h('b', null, 'Daily lesson'),
+        h('div', { class: 'tiny muted' }, sub)),
+      h('a', { class: 'btn sm', href: '#/session?mode=daily' }, icon('bolt'), reviews + news === 0 ? 'Practice' : 'Start')),
+
+    consistency(st, lv, mins, s.goal),
 
     continueCards(),
 
@@ -98,6 +96,113 @@ export function home(v) {
       h('b', null, 'Turn on full AI (free, 1 minute)'),
       h('div', { class: 'small muted' }, 'Add a free Google Gemini key on this phone: speaking with your voice, scan, natural voice for AI stories. Works with your laptop off.'))));
   }
+}
+
+// Skool-style consistency grid (green), right on the home screen
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+export function heatGrid(weeks) {
+  const goal = settings().goal;
+  const now = new Date();
+  const dow = (now.getDay() + 6) % 7;
+  const start = new Date(); start.setHours(12, 0, 0, 0); start.setDate(start.getDate() - dow - (weeks - 1) * 7);
+  const months = h('div', { class: 'heat-m', style: { gridTemplateColumns: `repeat(${weeks}, 1fr)` } });
+  const grid = h('div', { class: 'heat2', style: { gridTemplateColumns: `repeat(${weeks}, 1fr)` } });
+  let lastM = -1;
+  for (let w = 0; w < weeks; w++) {
+    const first = new Date(start.getTime() + w * 7 * 864e5);
+    const m = first.getMonth();
+    months.appendChild(h('span', null, m !== lastM && (w > 0 || first.getDate() <= 7) ? MON[m] : ''));
+    lastM = m;
+  }
+  for (let i = 0; i < weeks * 7; i++) {
+    const t = new Date(start.getTime() + i * 864e5);
+    const k = dayKey(t);
+    const dd = S().days[k];
+    const min = (dd?.sec || 0) / 60;
+    const fut = t > now;
+    const lvl = fut || !dd || !isActive(k) ? 0 : min < goal / 2 ? 1 : min < goal ? 2 : min < goal * 2 ? 3 : 4;
+    grid.appendChild(h('i', { class: (fut ? 'fut' : 'h' + lvl) + (k === dayKey() ? ' now' : ''), title: `${k}: ${Math.round(min)} min` }));
+  }
+  const days = h('div', { class: 'heat-d' }, ...['Mon', '', 'Wed', '', 'Fri', '', ''].map((x) => h('span', null, x)));
+  return h('div', { class: 'heatwrap' }, h('span'), months, days, grid);
+}
+
+function consistency(st, lv, mins, goal) {
+  let active30 = 0;
+  for (let i = 0; i < 30; i++) if (isActive(dayKey(Date.now() - i * 864e5))) active30++;
+  return h('div', { class: 'sect' },
+    h('div', { class: 'row between label-row' }, h('div', { class: 'label', style: { margin: 0 } }, 'Consistency'), h('a', { class: 'small linkish', href: '#/history' }, 'History', icon('send'))),
+    h('a', { class: 'card col gap12 consist', href: '#/history' },
+      h('div', { class: 'row between' },
+        h('div', { class: 'row gap6' }, icon('fire'), h('b', null, st + (st === 1 ? ' day' : ' days')), h('span', { class: 'dim small' }, 'streak')),
+        h('span', { class: 'pill okp' }, lv.level)),
+      heatGrid(17),
+      h('div', { class: 'row between tiny muted' },
+        h('span', null, `Today ${Math.round(mins)}/${goal} min`),
+        h('span', null, `${active30}/30 days active · best ${bestStreak()}`))));
+}
+
+// ---------------- History ----------------
+const KIND_IC = { daily: '⚡', practice: '🎯', cards: '🃏', course: '📘', read: '📖', dialogue: '💬', drill: '🧩', topic: '🗂️', review: '🔁', hard: '💪', listen: '🎧', speak: '🗣️', ids: '🎯' };
+export function history(v) {
+  v.append(header('History', { back: () => (location.hash = '#/') }));
+  const log = activityLog();
+  if (!log.length) {
+    v.append(h('div', { class: 'empty col' }, h('div', { class: 'done-big' }, '🗓️'), h('h2', null, 'Nothing here yet'), h('p', { class: 'muted' }, 'Every lesson, card round, course part and story you finish shows up here with the date and time.')));
+    return;
+  }
+  // totals
+  const tot = log.reduce((a, e) => { a.n += e.n && e.kind !== 'read' && e.kind !== 'dialogue' ? e.n : 0; a.min += e.min || 0; return a; }, { n: 0, min: 0 });
+  v.append(h('div', { class: 'stats3' },
+    h('div', { class: 'card stat' }, h('b', null, String(log.length)), h('span', null, 'activities')),
+    h('div', { class: 'card stat' }, h('b', null, String(tot.n)), h('span', null, 'words')),
+    h('div', { class: 'card stat' }, h('b', null, String(Object.values(S().days).reduce((a, d) => a + Math.round((d.sec || 0) / 60), 0))), h('span', null, 'minutes'))));
+  v.append(h('div', { class: 'card mt12' }, heatGrid(17)));
+
+  const byDay = new Map();
+  for (const e of log.slice().reverse()) { const k = dayKey(e.t); if (!byDay.has(k)) byDay.set(k, []); byDay.get(k).push(e); }
+  const box = h('div', { class: 'col' });
+  let shown = 0;
+  const more = h('button', { class: 'btn ghost sm mt12' }, 'Show older');
+  const keys = [...byDay.keys()];
+  const draw = (upto) => {
+    for (; shown < Math.min(upto, keys.length); shown++) {
+      const k = keys[shown];
+      const es = byDay.get(k);
+      const d = S().days[k];
+      const words = es.reduce((a, e) => a + (e.kind !== 'read' && e.kind !== 'dialogue' ? e.n || 0 : 0), 0);
+      const dt = new Date(k + 'T12:00:00');
+      box.append(h('div', { class: 'sect' },
+        h('div', { class: 'row between label-row' },
+          h('div', { class: 'label', style: { margin: 0 } }, k === dayKey() ? 'Today' : dt.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: dt.getFullYear() !== new Date().getFullYear() ? 'numeric' : undefined })),
+          h('span', { class: 'tiny dim' }, [d ? Math.round(d.sec / 60) + ' min' : '', words ? words + ' words' : '', d?.n ? d.n + ' new' : ''].filter(Boolean).join(' · '))),
+        h('div', { class: 'card hist' }, ...es.map(row))));
+    }
+    if (shown < keys.length) box.append(more); else more.remove();
+  };
+  more.onclick = () => { more.remove(); draw(shown + 14); };
+  v.append(box);
+  draw(14);
+}
+function row(e) {
+  const tm = new Date(e.t).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+  const tp = e.topic ? topic(e.topic) : null;
+  const bits = [];
+  if (e.kind === 'cards') bits.push(`${e.n} cards${e.ph ? ` (${e.ph} phrases)` : ''}`, `knew ${e.know}`);
+  else if (e.kind === 'course') bits.push(e.sub || '');
+  else if (e.kind === 'read' || e.kind === 'dialogue') bits.push(e.n ? e.n + ' sentences' : '');
+  else if (e.kind === 'drill') bits.push(e.n + ' sentences');
+  else bits.push(`${e.n} words${e.nw ? `, ${e.nw} new` : ''}${e.ph ? `, ${e.ph} phrases` : ''}`);
+  if (tp) bits.push(tp.em + ' ' + tp.name);
+  if (e.lvl) bits.push(e.lvl);
+  if (e.acc != null) bits.push(e.acc + '%');
+  if (e.min) bits.push(e.min + ' min');
+  if (e.part) bits.push('stopped early');
+  if (e.again) bits.push('again');
+  return h('div', { class: 'hrow' },
+    h('span', { class: 'tm' }, tm),
+    h('span', { class: 'ic' }, KIND_IC[e.kind] || '•'),
+    h('div', { class: 'grow' }, h('div', { class: 'hl' }, e.title), h('div', { class: 'tiny muted' }, bits.filter(Boolean).join(' · '))));
 }
 
 function continueCards() {
@@ -154,18 +259,7 @@ export function me(v) {
   v.append(h('div', { class: 'sect' }, h('div', { class: 'label' }, 'This week'),
     h('div', { class: 'card col gap12' }, h('div', { class: 'row between' }, h('b', null, Math.round(weekMin) + ' min'), h('span', { class: 'small muted' }, `goal ${s.goal} min / day`)), wk)));
 
-  // heatmap: last 20 weeks
-  const heat = h('div', { class: 'heat' });
-  const weeks = 20;
-  const start = new Date(); start.setHours(12); start.setDate(start.getDate() - dow - (weeks - 1) * 7);
-  for (let i = 0; i < weeks * 7; i++) {
-    const t = new Date(start.getTime() + i * 864e5);
-    const dd = S().days[dayKey(t)];
-    const m = (dd?.sec || 0) / 60;
-    const lvl = !dd || !isActive(dayKey(t)) ? 0 : m < s.goal / 2 ? 1 : m < s.goal ? 2 : m < s.goal * 2 ? 3 : 4;
-    heat.appendChild(h('i', { class: t > new Date() ? '' : 'h' + lvl, title: dayKey(t), style: t > new Date() ? { opacity: 0.25 } : null }));
-  }
-  v.append(h('div', { class: 'sect' }, h('div', { class: 'label' }, 'Consistency'), h('div', { class: 'card' }, heat)));
+  v.append(h('div', { class: 'sect' }, h('div', { class: 'row between label-row' }, h('div', { class: 'label', style: { margin: 0 } }, 'Consistency'), h('a', { class: 'small linkish', href: '#/history' }, 'History', icon('send'))), h('div', { class: 'card' }, heatGrid(17))));
 
   // topics
   const tl = h('div', { class: 'list' });

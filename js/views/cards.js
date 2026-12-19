@@ -3,8 +3,8 @@
 //   swipe down = I know it · swipe up = again (comes back in this round) · swipe left = almost
 import { h, icon, header, haptic, shuffle, sheet, closeSheet } from '../ui.js';
 import { D, TOPICS, topic, disp, word } from '../data.js';
-import { S, settings, card, introduce, grade, save, counts, addXp, today } from '../store.js';
-import { plan, buildSession, runSession } from '../session.js';
+import { S, settings, card, introduce, grade, save, counts, addXp, today, logActivity } from '../store.js';
+import { plan, buildSession, runSession, levelSpan } from '../session.js';
 import { speak } from '../speech.js';
 import { tappable } from '../tap.js';
 import { pic } from '../pics.js';
@@ -85,6 +85,7 @@ export function deck(v, qs) {
   const undo = [];
   let flipped = false, done = 0, pending = 0;
   const total = ids.length;
+  const t0 = Date.now();
   const onExit = () => { location.hash = '#/cards'; };
 
   const bar = h('i', { style: { width: '0%' } });
@@ -242,6 +243,14 @@ export function deck(v, qs) {
     const list = [...seen.entries()];
     const know = list.filter(([, k]) => k === 'know').length;
     const practiceIds = shuffle(list.map(([id]) => id)).slice(0, 18);
+    const opt = S().cardOpts || {};
+    logActivity({
+      kind: 'cards', title: 'Cards: ' + ({ new: 'new words', due: 'review', weak: 'weakest words', hard: 'hard words' }[src] || src),
+      topic: src === 'new' && opt.topic ? opt.topic : undefined,
+      lvl: src === 'new' && opt.lvl && opt.lvl !== 'all' ? ['', 'A1-A2', 'B1', 'B2'][+opt.lvl] : levelSpan(list.map(([id]) => id)),
+      n: list.length, know, ph: list.filter(([id]) => word(id)?.pos === 'phrase').length,
+      min: Math.max(1, Math.round((Date.now() - t0) / 60000)),
+    });
     area.replaceChildren(h('div', { class: 'col gap16', style: { paddingTop: '24px' } },
       h('div', { class: 'done-big' }, '🃏'),
       h('h1', { class: 'center' }, 'Round done'),

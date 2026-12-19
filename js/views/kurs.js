@@ -1,7 +1,7 @@
 // Kurs: the course book, unit by unit, section by section. Progress saves automatically.
 import { h, icon, header, toast, spinner, md, bar, haptic } from '../ui.js';
 import { D, norm, unlockBook } from '../data.js';
-import { S, save, addXp, ping, award } from '../store.js';
+import { S, save, addXp, ping, award, logActivity } from '../store.js';
 import { speak, stopSpeaking, preload } from '../speech.js';
 import { tappable, addCustom } from '../tap.js';
 import { hasAI, checkAnswer, explain } from '../ai.js';
@@ -40,7 +40,9 @@ function markDone(id, sc) {
   const was = S().book[id];
   S().book[id] = { d: Date.now(), sc: sc ?? was?.sc ?? null };
   if (!was) addXp(3); else ping();
-  save();
+  const u = units().find((x) => (x.sections || []).some((s) => s.id === id));
+  const s = u?.sections.find((x) => x.id === id);
+  logActivity({ kind: 'course', title: s?.title || 'Course part', sub: u ? (u.n >= 1 && u.n <= 16 ? 'Unit ' + u.n : u.title) : undefined, acc: sc != null ? Math.round(sc * 100) : null, again: was ? true : undefined });
 }
 
 // ---------------- overview ----------------

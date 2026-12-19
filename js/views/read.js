@@ -1,6 +1,6 @@
 import { h, icon, header, toast, spinner, sheet, closeSheet } from '../ui.js';
 import { D } from '../data.js';
-import { S, save, addXp, award, ping } from '../store.js';
+import { S, save, addXp, award, ping, logActivity } from '../store.js';
 import { speak, stopSpeaking, preload } from '../speech.js';
 import { tappable } from '../tap.js';
 import { hasAI, makeStory, translateSentence, userLevel, aiMode } from '../ai.js';
@@ -175,6 +175,7 @@ function reader(v, { id, title, titleEn, level, sentences, questions, notes, bac
   const foot = h('div', { class: 'mt24 col gap12' });
   const finish = () => {
     if (!S().stories[id]) addXp(5);
+    logActivity({ kind: dialogue ? 'dialogue' : 'read', title, lvl: level || undefined, n: (sentences || []).length || undefined, again: S().stories[id] ? true : undefined });
     S().stories[id] = Date.now(); save();
     award('read1');
     const nx = back === '#/read' ? nextRead(level && LEVELS.includes(level) ? level : undefined) : null;

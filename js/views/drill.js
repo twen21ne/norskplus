@@ -2,7 +2,7 @@
 // Types: listen & type (dictation), build the sentence from tiles, hear it & pick the meaning.
 import { h, icon, shuffle, haptic } from '../ui.js';
 import { D, norm } from '../data.js';
-import { S, addXp, save, streak } from '../store.js';
+import { S, addXp, save, streak, logActivity } from '../store.js';
 import { speak, stopSpeaking } from '../speech.js';
 import { EX, pickPraise, frame, continueBtn } from '../session.js';
 import { userLevel } from '../ai.js';
@@ -32,6 +32,7 @@ export function drill(v) {
   const pool = shuffle(sentencePool());
   const items = pool.slice(0, 10).map((x, i) => ({ ...x, type: ['listenType', 'build', 'meaning'][i % 3] }));
   let i = 0, ok = 0;
+  const t0 = Date.now();
   const exit = () => { stopSpeaking(); if (history.length > 1) history.back(); else location.hash = '#/learn'; };
   const top = h('div', { class: 'sess-top' }, h('button', { class: 'back', onclick: exit }, icon('close')), h('div', { class: 'bar' }, h('i', { style: { width: '0%' } })));
   const stage = h('div');
@@ -53,7 +54,7 @@ export function drill(v) {
   };
   const finish = () => {
     top.classList.add('hide');
-    save(true);
+    logActivity({ kind: 'drill', title: 'Sentences', n: items.length, acc: Math.round((ok / items.length) * 100), min: Math.max(1, Math.round((Date.now() - t0) / 60000)) });
     stage.replaceChildren(h('div', { class: 'col gap16', style: { paddingTop: '40px' } },
       h('div', { class: 'done-big' }, ok >= 8 ? '🎉' : ok >= 5 ? '💪' : '🌱'),
       h('h1', { class: 'center' }, `${ok} / ${items.length}`),

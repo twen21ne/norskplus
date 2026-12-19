@@ -22,6 +22,7 @@ const TABS = [
 const routes = [
   [/^#?\/?$/, Home.home, 0],
   [/^#\/me$/, Home.me, 0],
+  [/^#\/history$/, Home.history, 0],
   [/^#\/settings$/, Home.settingsView, 0],
   [/^#\/kurs$/, Kurs.kurs, 1],
   [/^#\/unit\/(.+)$/, Kurs.unit, 1],

@@ -113,6 +113,15 @@ export function bestStreak() {
 }
 export function isActive(k) { return activeDay(state.days[k]); }
 
+// ---------- history: one short line per activity ----------
+export function logActivity(e) {
+  const log = state.log || (state.log = []);
+  log.push({ t: Date.now(), ...e });
+  if (log.length > 3000) log.splice(0, log.length - 3000);
+  save(true);
+}
+export const activityLog = () => state.log || [];
+
 // ---------- activity timer ----------
 let lastPing = 0;
 export function ping() {

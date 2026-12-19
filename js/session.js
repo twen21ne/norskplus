@@ -1,7 +1,7 @@
 // Lesson engine: builds a mixed session and runs the exercises.
 import { h, icon, shuffle, toast, haptic, header } from './ui.js';
 import { D, disp, norm, word } from './data.js';
-import { S, settings, card, introduce, grade, cardStage, newToday, addXp, award, checkTrophies, streak, save, today } from './store.js';
+import { S, settings, card, introduce, grade, cardStage, newToday, addXp, award, checkTrophies, streak, save, today, logActivity } from './store.js';
 import { speak, canListen, listen, canSpeak } from './speech.js';
 import { tappable } from './tap.js';
 import { pic } from './pics.js';
@@ -69,7 +69,7 @@ export function buildSession(opts = {}) {
   }
   for (const id of news) items.push({ id, type: pickFrom(['type', 'clozeType', 'listenType'], id), late: true });
   if (news.length >= 4) items.splice(Math.floor(items.length / 2), 0, { id: news[0], type: 'match', ids: shuffle(news).slice(0, 6) });
-  return { items, mode, newCount: news.length };
+  return { items, mode, newCount: news.length, topic: opts.topic };
 }
 
 /** Right after the cards: use every word at once (match round), then recall each one twice in new ways. */
@@ -161,6 +161,16 @@ export function check(input, answers) {
   return 'bad';
 }
 
+const SESS_TITLE = { daily: 'Daily lesson', practice: 'Practice', topic: 'Topic lesson', review: 'Review', hard: 'Hard words', listen: 'Listening', speak: 'Speaking', ids: 'Practice' };
+const LV = ['', 'A1-A2', 'B1', 'B2'];
+/** "A1-A2", "A1-A2 to B1" ... the level range of a set of words */
+export function levelSpan(ids) {
+  const ls = ids.map((id) => word(id)?.lvl || 1);
+  if (!ls.length) return '';
+  const lo = Math.min(...ls), hi = Math.max(...ls);
+  return lo === hi ? LV[lo] : LV[lo] + ' to ' + LV[hi];
+}
+
 // ---------- running ----------
 export function runSession(root, sess, { onExit }) {
   const total = () => sess.items.length;
@@ -168,8 +178,20 @@ export function runSession(root, sess, { onExit }) {
   const t0 = Date.now();
   const retried = new Set();
   const misses = {};
+  let logged = false;
+  const log = (part) => {
+    if (logged || (part && answered < 3)) return;
+    logged = true;
+    const ids = [...new Set(sess.items.flatMap((x) => x.ids || [x.id]).filter((id) => word(id)))];
+    logActivity({
+      kind: sess.mode, title: SESS_TITLE[sess.mode] || 'Lesson', topic: sess.topic || undefined,
+      n: ids.length, nw: learnedNew, ph: ids.filter((id) => word(id).pos === 'phrase').length,
+      lvl: levelSpan(ids), acc: answered ? Math.round((correct / answered) * 100) : null,
+      q: answered, min: Math.max(1, Math.round((Date.now() - t0) / 60000)), part: part || undefined,
+    });
+  };
   const top = h('div', { class: 'sess-top' },
-    h('button', { class: 'back', onclick: () => onExit() }, icon('close')),
+    h('button', { class: 'back', onclick: () => { log(true); onExit(); } }, icon('close')),
     h('div', { class: 'bar' }, h('i', { style: { width: '0%' } })));
   const stage = h('div');
   root.replaceChildren(top, stage);
@@ -233,6 +255,7 @@ export function runSession(root, sess, { onExit }) {
     const got = checkTrophies();
     const acc = answered ? Math.round((correct / answered) * 100) : 100;
     top.classList.add('hide');
+    log(false);
     const d = today();
     stage.replaceChildren(h('div', { class: 'col gap16', style: { paddingTop: '40px' } },
       h('div', { class: 'done-big' }, acc >= 90 ? '🎉' : acc >= 70 ? '💪' : '🌱'),
