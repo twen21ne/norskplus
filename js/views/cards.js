@@ -139,7 +139,7 @@ export function deck(v, qs) {
         h('div', { class: 'cw' }, disp(w)),
         h('div', { class: 'small dim center' }, posName(w))),
       h('div', { class: 'small dim center' }, 'Tap to flip'));
-    const back = h('div', { class: 'face back' },
+    const back = h('div', { class: 'face rear' },
       pic(w, 'pic card-pic'),
       h('div', { class: 'cw-sm' }, disp(w)),
       h('div', { class: 'cen' }, w.en),
